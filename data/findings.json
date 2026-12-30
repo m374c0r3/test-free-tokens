@@ -2644,5 +2644,65 @@
    "zcode (локальный ZCode app-server)"
   ],
   "note": "Хост-сервисы без ключа: duckduckgo-web, cloudflare-playground, bilibili-index-translate, veoaifree-web"
+ },
+ "shodan_pass4_2026_12_31": {
+  "queries": [
+   "\"llama.cpp\" gzip is not supported",
+   "ollama \"Ollama is running\"",
+   "\"llama-server\"",
+   "\"llama.cpp\" port:8080",
+   "\"vllm\" \"v1/models\""
+  ],
+  "ips_collected": 28,
+  "total_ips_in_repo": "219",
+  "ports_scanned": "8080,8081,11434,11435,8000,8001,1234,4000,3000,5000,5001,8008,9000,5002,7000 по 28 IP",
+  "open_v1_200": [
+   {
+    "host": "13.140.32.49:8080",
+    "models": [
+     "Qwen/Qwen2.5-0.5B-Instruct-GGUF:Q4_K_M",
+     "bartowski/SmolLM2-135M-Instruct-GGUF:Q8_0",
+     "LiquidAI/LFM2.5-VL-450M-GGUF:Q8_0"
+    ],
+    "chat": "200 OK"
+   },
+   {
+    "host": "141.148.58.13:8080 и :1234",
+    "models": [
+     "unsloth/Qwen3.5-0.8B-GGUF:Q4_K_M",
+     "bartowski/SmolLM2-360M-Instruct-GGUF:Q8_0",
+     "LiquidAI/LFM2-700M-GGUF:Q6_K",
+     "Jayang/Qwopus3.5-0.8B-v3"
+    ],
+    "chat": "200 OK (оба порта)"
+   },
+   {
+    "host": "72.210.35.241:8080",
+    "models": [
+     "llama-3.1-8b-instruct",
+     "mistral-nemo-12b",
+     "qwen2.5-coder-7b-q4"
+    ],
+    "chat": "200 OK на llama-3.1-8b-instruct и qwen2.5-coder-7b-q4"
+   },
+   {
+    "host": "187.87.177.153:8080",
+    "models": [
+     "qwen-moe-engram (работает)",
+     "qwen-dense / qwen-moe / inkling-general -> 400 'model is not loaded'"
+    ],
+    "chat": "200 OK на qwen-moe-engram"
+   },
+   {
+    "host": "133.4.188.22:8080",
+    "models": [
+     "model-id-0",
+     "model-id-1",
+     "model-id-2"
+    ],
+    "chat": "200 OK, но всегда каноничное 'Hello! How can I assist you today?' — похоже на заглушку"
+   }
+  ],
+  "other": "119.45.152.192:8080/8081 404; 163.15.177.33:8081, 208.122.193.148:8081, 78.141.211.96:8081, 95.216.194.100:8081 — 401; 208.122.193.148:9000, 209.145.61.152:9000 — 400; 95.216.194.100:8080 — 404"
  }
 }
