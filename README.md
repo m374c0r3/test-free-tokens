@@ -17,6 +17,25 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### Keyless-маршруты из LLM-Fusion (проверено 2026-12-31)
+
+Источник: [ShreyanDasINFG/LLM-Fusion](https://github.com/ShreyanDasINFG/LLM-Fusion) `providers.json` (74 провайдера, 16 keyless) — он же скрипт `scripts/verify-providers.mjs --keyless`.
+
+| Маршрут | Base URL | Лимиты | Живой результат | Особенности |
+|---|---|---|---|---|
+| **Free.ai** | `https://api.free.ai/v1` | ~6 000 токенов/сутки на IP | **200 OK** на `mistral`, `qwen3-coder`, `auto-coding`, `qwen3-8b` | 14 id (`auto`, `auto-coding`, `auto-reasoning`, `auto-fast`, `auto-chat`, `qwen7b`, `qwen3-8b`, `qwen-coder`, `qwen3-coder`, `mistral`, `qwen-vl`, `qwen25-vl`, `deepseek-r1`, `deepseek-r1-7b`), но **все исполняются на `Qwen/Qwen3-30B-A3B-Instruct`** (в ответе поле `model`) |
+| **flm** | `https://flm.stonech.at/v1` | 60 req/min, 20 000/сутки, 10M токенов/сутки (`GET /limits`) | **200 OK** (`auto`) | community-run, один сервер, промпты читают |
+| **APIsFreeLLM** | `https://api.apisfreellm.com/v1` | 10 000 запросов или 10M токенов/сутки на IP, 1 req/s | **200 OK** (`free-ai`) | одна размещённая 35B-модель |
+| **Omni Hub** | `https://omni-hub-api.vercel.app/v1` | не опубликовано, 8 подряд — ок | **200 OK** (`llama3.1-8B`, `auto`) | в каталоге **2 224 id** (`@cf/*` Cloudflare, `airforce/*` claude/gpt/gemini, `airforce/deepseek-v4.1-flash` …), но фактически всегда исполняет `llama3.1-8B` или `free-ai` — в ответе поля `executed_model`, `provider`, `queue_info`; релеит 15 кластеров |
+| **murakumo** | `https://api.murakumo.cloud/v1` | без лимита запросов; 16K контекст | **200 OK** `qwen4-35b-a3b` | `qwen3.8-27b-uncensored` — таймаут 60 s; `murakumo/free` — 502 `mishima_unreachable`; `qwen3-vl-2b-instruct` — 503 `fleet_capacity_unavailable`; community-ноды могут видеть промпты |
+| **JarvisClaw** | `https://api.jarvisclaw.ai/v1` | не опубликовано, 9 подряд — ок | **200 OK** `auto/free` | фактически исполняет **`glm-4-flash`** (поле `model` в ответе); остальные id — за USDC; `/v1/models` → 401 |
+| **TensorNet** | `https://api.tensornet.app/v1` | 6 req/min, 2 одновременно; дневной лимит на IP | первый запрос 200 → затем `429 All free requests of today are used up` | единственная модель `qwen/qwen3-14b` |
+| **Vireonix** | `https://vireonix.ai/v1` | 20M input tokens/час на IP | 502 `temporarily unavailable` (на момент проверки) | только `auto` |
+| **GrexLabs** | `https://www.grexlabs.in/api/v1` | 20 req/10 s, 60/min, 100/day на IP | 403 Cloudflare `Just a moment` | `auto:free` |
+| **VLM Run** | `https://gateway.vlm.run/openai` | 10/min, 30/hr, 100/day на IP | 403 с нашего IP | OCR/документные модели (qwen3.5-0.8b, paddleocr-vl, granite-docling, lightonocr) |
+
+Плюс локальные рантаймы (бесплатно, но нужна своя машина): `ollama` `http://127.0.0.1:11434`, `lmstudio` `http://127.0.0.1:1234`, `llamacpp` `http://127.0.0.1:8080`, `vllm`.
+
 ### OVH anonymous — уточнения каталога (проверено 2-м проходом)
 | Эндпоинт | Результат |
 |---|---|
@@ -199,8 +218,17 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
   — программные платформы; публичных бесплатных инференс-endpoint'ов без установки клиента нет.
 - Локальные клиенты: Exo, LocalAI, llama.cpp (`--rpc`), KoboldCpp, web-llm, transformers.js.
 
+### Китайские релеи-агрегаторы (новые, 2026-12-31): 48 штук
+
+- **Impact Relay** `https://impact-relay.com/v1` — `/models` 200, 48 моделей (`gpt-6.2-sol`, `gpt-6.3-astra`, `claude-opus-5-6`, `claude-fable-5-2`, `gemini-4-neon/hydrogen/carbon`, `grok-4.7`, `glm-5.3-abliterated`, `kimi-k3.1-pro-abliterated`, `deepseek-v4.1-flash`), чат → 401 `Present a live Impact API key` (регистрация).
+- Новые New API / One API панели с бесплатной группой (401 `Invalid token` до регистрации): `vsllm.cc`, `kuaipao.ai`, `api.cocoapi.top`, `api.honglin.asia`, `api.aizzz.xyz`, `znbcode.com`, `api.12zx.net`, `teamorouter.com`, `redapi.vip`, `api.linktoagi.com`, `primerelay.online`, `beeapi.ai`, `llmlux.com`, `ai.huaibao.top`, `x666.me`, `www.fastaitoken.com`, `sub.omniai.cc`, `matrix.mzsjai.com`, `hezu.ink`, `api.yhlxj.ai`, плюс из прошлого прохода `apikey.fun`, `docode.cc`, `anyrouter.top`, `agentrouter.org`, `velunqi.asia`, `nova.vcrauo.com`, `api456.me`, `api.jiuzhan.top`, `xingchiapi.com`, `go.toter.me`, `ai.dahanxingbang.dpdns.org`, `free.camila.qzz.io`.
+- `openminds.one/v1` — 503 «暂停服务中, вернётся в начале следующего месяца».
+- `/v1` 404 (API-база не там): `www.zerouter.ai`, `mirasim.ai`, `muyuan.do`, `www.cun.ai`, `www.12zx.net`.
+- Навигаторы по этим станциям: [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) ★1730, [wynx1123/ai-welfare-hub](https://github.com/wynx1123/ai-welfare-hub) ★172, [1sh1ro/ai-api-zhongzhuan](https://github.com/1sh1ro/ai-api-zhongzhuan) ★99, [ClawLabsAI/free-ai-models](https://github.com/ClawLabsAI/free-ai-models) ★347, [lifejx/free-llm-api-list](https://github.com/lifejx/free-llm-api-list), [tokenforfree/free-llm](https://github.com/tokenforfree/free-llm).
+
 ## 5. Каталоги-источники
 
+- https://github.com/ShreyanDasINFG/LLM-Fusion + `providers.json` — 74 провайдера, 16 keyless, со скриптом верификации; копия в `data/llm-fusion-providers.json`
 - https://free-llm.com/catalog.json — машиночитаемый каталог: 103 провайдера, 580 моделей, `generated_at` 2026-12-30 (лучший источник)
 - https://raw.githubusercontent.com/for-the-zero/Free-LLM-Collection/main/flc.json — 29 провайдеров с ratelimits/ctx/vision
 - https://github.com/nejib1/Free-LLM — тот же каталог в виде README
@@ -227,6 +255,9 @@ Bilibili Index-Translate (11, перевод), Pollinations classic (1)** — э
 без авторизации и один Ollama с 19 моделями.
 
 Приоритет для продакшн-использования: Kilo `kilo-auto/free` (tools, 256K, 200 req/h) →
-BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-oss-20b`/`Qwen3.8-27B`
+BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-4o-mini`-аналог `gpt-oss-20b`/`Qwen3.8-27B`
 (2 RPM/модель, можно распараллелить по моделям) → AI Horde `Qwen3.8-Flash-Next` (tools,
-очередь) → deRouter `default` (10 сообщений/сут).
+очередь) → deRouter `default` (10 сообщений/сут) → flm/APIsFreeLLM/Free.ai (большие объёмы,
+но промпты видны операторам) → открытые Ollama-хосты `95.216.194.135:11434`, `207.148.73.210:11434`,
+`157.245.193.55:11434` (локальные + `:cloud`-теги) и LiteLLM-пулы `192.12.*:8000` (Claude/GPT/Gemini
+без ключа) — но за их доступом никто не следит, для приватных данных не годится.
