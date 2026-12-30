@@ -255,7 +255,7 @@ Bilibili Index-Translate (11, перевод), Pollinations classic (1)** — э
 без авторизации и один Ollama с 19 моделями.
 
 Приоритет для продакшн-использования: Kilo `kilo-auto/free` (tools, 256K, 200 req/h) →
-BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-4o-mini`-аналог `gpt-oss-20b`/`Qwen3.8-27B`
+BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-oss-20b` / `Qwen3.8-27B`
 (2 RPM/модель, можно распараллелить по моделям) → AI Horde `Qwen3.8-Flash-Next` (tools,
 очередь) → deRouter `default` (10 сообщений/сут) → flm/APIsFreeLLM/Free.ai (большие объёмы,
 но промпты видны операторам) → открытые Ollama-хосты `95.216.194.135:11434`, `207.148.73.210:11434`,
