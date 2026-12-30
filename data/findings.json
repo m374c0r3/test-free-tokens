@@ -1725,7 +1725,12 @@
    "https://github.com/1sh1ro/ai-api-zhongzhuan",
    "https://github.com/tokenforfree/free-llm",
    "https://www.grexlabs.in/api/v1 (auto:free)",
-   "https://itsfree.ai/"
+   "https://itsfree.ai/",
+   "https://models.dev/api.json (330 провайдеров, cost-поля; 73 с нулевой ценой)",
+   "https://github.com/cheaper-inference/OmniRoute (11 no-auth провайдеров)",
+   "https://github.com/msmarkgu/RelayFreeLLM",
+   "https://github.com/LandmineHQ/duckai-cpa (X-VQD-HASH-1 analysis)",
+   "https://github.com/aurora-develop/Duck2api"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -2482,5 +2487,162 @@
    "name": "www.zerouter.ai, mirasim.ai, muyuan.do, www.cun.ai, www.12zx.net",
    "status": "/v1 404 (Next.js/nginx, API-база не /v1)"
   }
- ]
+ ],
+ "modelsdev_zero_cost_scan_2026_12_31": {
+  "source": "https://models.dev/api.json (7.5 MB, 330 провайдеров)",
+  "result": "61 уникальный base_url с cost.input==0 && cost.output==0; /v1/models 200 у 30; /v1/chat/completions без ключа — 401 у всех, кроме уже известных keyless-маршрутов",
+  "http_200_models_but_401_chat": [
+   "zenmux.ai/api/v1",
+   "cheapllm.shop/v1",
+   "api.commandcode.ai/provider/v1",
+   "api.empiriolabs.ai/v1",
+   "api.inferall.ai/v1",
+   "api.meganova.ai/v1",
+   "obscurify.ai/v1",
+   "kenari.id/v1",
+   "api.orcarouter.ai/v1",
+   "api.unorouter.com/v1",
+   "api.code.umans.ai/v1",
+   "api.cortecs.ai/v1",
+   "api.llmgateway.io/v1",
+   "api.poe.com/v1",
+   "api.edenai.run/v3",
+   "nano-gpt.com/api/v1",
+   "tokenharbor.ai/v1",
+   "openai.bothub.ru/v1",
+   "api.nan.builders/v1",
+   "apihub.agnes-ai.com/v1",
+   "api.zeldoc.ai/v1",
+   "api.tokenrouter.com/v1",
+   "api.reflection.ai/openai/v1",
+   "inference.poolside.ai/v1",
+   "coding-intl.dashscope.aliyuncs.com/v1",
+   "open.bigmodel.cn/api/paas/v4",
+   "api.z.ai/api/paas/v4",
+   "api.siliconflow.cn/v1",
+   "api.kimi.com/coding/v1",
+   "token-plan-sgp.xiaomimimo.com/v1",
+   "token.sensenova.cn/v1",
+   "api.scnet.cn/api/llm/v1",
+   "developer.amd.com.cn/radeon/api/v1",
+   "api.tokenlab.amd.com/v1",
+   "api-inference.modelscope.cn/v1",
+   "token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
+   "integrate.api.nvidia.com/v1",
+   "api.qnaigc.com/v1"
+  ]
+ },
+ "free_catalog_signup_no_scan_2026_12_31": {
+  "note": "30 провайдеров из free-llm.com/catalog.json со signup_requirement=no",
+  "http_200_models": "api.bf16.ai/v1 (11, все uncensored), api.clod.io/v1 (81), api.flopmesh.com/v1 (5, стал ключесным — см flopmesh), api.inferbase.ai/v1 (156), api.infercom.ai/v1 (6), api.plugsky.com/v1 (44), api.runcrate.ai/v1 (113), llm.trueopen.ai/v1 (1), vaaya.ai/api/llm/v1 (345), api.jina.ai/v1 (32), gen.pollinations.ai/v1 (551, теперь требует ключ), api.tensornet.app/v1 (1), api.orcarouter.ai/v1 (220)",
+  "errors": "api.dl.new 401, inferaft 401, std.ai.id 401, ai-gateway.edgeone.link 404, api.inola.ai/v1/infer 404, gateway.vlm.run/v1/openai 403"
+ },
+ "flopmesh_broker_keyless_key": {
+  "base": "https://flopmesh.com/v1",
+  "key_endpoint": "POST https://flopmesh.com/v1/free/keys  body {} -> {'agent_id','api_key':'flop_...'}, HTTP 201 — БЕЗ аккаунта и регистрации",
+  "models": [
+   "qwen/qwen3-14b",
+   "qwen/qwen2.5-14b-instruct",
+   "qwen/qwen3-4b",
+   "qwen/qwen3-8b",
+   "qwen/qwen3-32b-fp8"
+  ],
+  "verified_chat": [
+   "qwen/qwen3-14b -> 200 OK",
+   "qwen/qwen2.5-14b-instruct -> 200 OK",
+   "qwen/qwen3-32b-fp8 -> 429 BrokerOverloadedError",
+   "qwen/qwen3-4b -> timeout 60s"
+  ],
+  "limits": "ctx 32768, pricing 0/0; промпты/ответы оставляют публичные следы на тестнете (fingerprints)"
+ },
+ "duckduckgo_ai_chat_keyless": {
+  "base": "https://duckduckgo.com/duckchat/v1/chat",
+  "models_endpoint": "https://duckduckgo.com/duckchat/v1/models",
+  "models": [
+   "gpt-6.1-terra",
+   "gpt-6-luna",
+   "gpt-5.4-mini",
+   "gpt-6.2-sol",
+   "claude-sonnet-5-5",
+   "claude-haiku-5-5",
+   "claude-opus-5-5",
+   "mistral-small-2603",
+   "tinfoil/gpt-oss-120b",
+   "tinfoil/gemma4-31b"
+  ],
+  "verified_200": [
+   "gpt-6-luna",
+   "gpt-5.4-mini",
+   "claude-haiku-5-5",
+   "mistral-small-2603",
+   "tinfoil/gemma4-31b"
+  ],
+  "restricted_404_ERR_MODEL_RESTRICTED": [
+   "gpt-6.1-terra",
+   "gpt-6.2-sol",
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
+  ],
+  "bad_request_400": [
+   "tinfoil/gpt-oss-120b"
+  ],
+  "gate": "Заголовок X-Vqd-Hash-1 из GET /v1/status — это base64(async function(){...}()), её НУЖНО исполнить (в браузере). eval(atob(vh)) -> await fn() -> {server_hashes,client_hashes,signals,meta}; затем btoa(JSON.stringify(payload)) в X-Vqd-Hash-1. Без обработки — 418 ERR_CHALLENGE. Скрипты: scripts/ddg_chat.js, scripts/ddg_probe.py",
+  "body": {
+   "model": "gpt-6-luna",
+   "messages": [
+    {
+     "role": "user",
+     "content": [
+      {
+       "type": "text",
+       "text": "Reply with exactly: OK"
+      }
+     ]
+    }
+   ],
+   "canUseTools": false,
+   "reasoningEffort": "none"
+  },
+  "response_format": "SSE: data: {'id':'msg_...','action':'success','model':'gpt-6-luna','role':'assistant','message':'OK'}\\n\\ndata: [DONE]",
+  "note": "Доступность моделей различается по IP/аккаунту. Капча на duck.ai (9 тайлов с утками) решается кликами по тайлам 1,2,6 (проверено)."
+ },
+ "api_airforce": {
+  "base": "https://api.airforce/v1",
+  "models": "665 id, но все tier:paid, access_tiers:[paid_only], price>0; чат gemini-3.5-flash-lite/glm-5.3/claude-opus-5.5 -> 402 'requires an active subscription or a positive Pay-As-You-Go balance'",
+  "note": "Хороший ключ после регистрации; анонимно — нет"
+ },
+ "hackclub_ai": {
+  "base": "https://ai.hackclub.com/proxy/v1",
+  "site": "https://ai.hackclub.com/",
+  "key": "sk-hc-v1-... (Sign in with Hack Club)",
+  "desc": "Free AI APIs for Hack Clubbers: every model on OpenRouter + images + embeddings + web search (Exa) + OCR (Mistral) + Replicate",
+  "note": "/chat/completions без токена отдаёт HTML — нужен ключ"
+ },
+ "routeway": {
+  "base": "https://api.routeway.ai/v1",
+  "models": "191 id, 6 :free (gemma-4-26b-a4b-it-{chimerax,darksoul,luminous,moonlight,musica,meromero}:free)",
+  "chat": "403 Cloudflare HTML-челлендж на /chat/completions с нашего IP; /models открыт"
+ },
+ "dreamprompting": {
+  "base": "https://dreamprompting.com/api/v1",
+  "models": "401 Missing API key, free key at https://dreamprompting.com/account — без карты"
+ },
+ "relayfreellm_roster": "msmarkgu/RelayFreeLLM: Groq, Gemini, Requesty, Kilo, DreamPrompting, Inferbase, Routeway, NVIDIA, Mistral, Cerebras, DeepSeek, Cloudflare, Ollama, SambaNova — все бесплатно без карты, но по ключу",
+ "omniroute_11_no_auth_providers": {
+  "source": "cheaper-inference/OmniRoute docs/reference/PROVIDER_REFERENCE.md",
+  "list": [
+   "aihorde",
+   "auggie (Auggie CLI)",
+   "bilibili-index-translate",
+   "cloudflare-playground (анонимный cf_agent WebSocket через Playwright)",
+   "codex-app-server (OAuth ChatGPT локально)",
+   "devin-cli-agentic",
+   "duckduckgo-web (реализовано, см выше)",
+   "minimax-code (локальный профиль)",
+   "rosebud (локальный CLI)",
+   "veoaifree-web (видео, 6 req/час/IP)",
+   "zcode (локальный ZCode app-server)"
+  ],
+  "note": "Хост-сервисы без ключа: duckduckgo-web, cloudflare-playground, bilibili-index-translate, veoaifree-web"
+ }
 }
