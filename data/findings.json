@@ -867,7 +867,17 @@
    "https://github.com/KhairallahA/awesome-free-ai",
    "https://github.com/mnfst/awesome-free-llm-apis",
    "https://github.com/mvalentsev/awesome-free-ai-coding",
-   "https://github.com/RitOnchain/awesome-free-ai-apis"
+   "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "https://free-llm.com/catalog.json (103 провайдера, 580 моделей, machine-readable, generated 2026-12-30)",
+   "https://github.com/nejib1/Free-LLM",
+   "https://raw.githubusercontent.com/for-the-zero/Free-LLM-Collection/main/flc.json (29 провайдеров, flc.json)",
+   "https://github.com/chatanywhere/GPT_API_free",
+   "https://github.com/kirito8/free-newapi",
+   "https://github.com/kkkunny/free-llm-collect",
+   "https://github.com/kiwigeorgemini/checkin-garden (21 китайский 公益站, data/sites.json)",
+   "https://github.com/haha0510/llm-api-public-stations",
+   "https://github.com/HughPython/free-llm-api-cn",
+   "https://github.com/jtig37/free-llm-api-resources (актуальный форк cheahjs)"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -895,5 +905,88 @@
    "https://github.com/ggml-org/llama.cpp",
    "https://github.com/LostRuins/koboldcpp"
   ]
- }
+ },
+ "extra_key_required_2026_12_31": [
+  {
+   "base": "https://g4f.space/v1",
+   "models": 128,
+   "note": "anonymous access disabled -> 401 'Sign in required'; free account at g4f.dev"
+  },
+  {
+   "base": "https://api.hanzo.ai/v1",
+   "models": 622,
+   "note": "models public, chat 502/401 without key"
+  },
+  {
+   "base": "https://api.freeaiapikey.com/v1",
+   "models": 14,
+   "note": "401 Bearer sk-xxx"
+  },
+  {
+   "base": "https://api.iteracompute.com/v1",
+   "models": 77,
+   "note": "models public; chat 401 invalid_api_key"
+  },
+  {
+   "base": "https://opencode.ai/inference/openai/v1",
+   "models": 144,
+   "note": "429 FreeUsageLimitError: free models work only inside OpenCode app"
+  },
+  {
+   "base": "https://api.orcarouter.ai/v1",
+   "models": 220,
+   "note": "orcarouter/free exists, 401 invalid key"
+  },
+  {
+   "base": "https://router.requesty.ai/v1",
+   "models": 843,
+   "note": "401 Unauthorized"
+  },
+  {
+   "base": "https://router.huggingface.co/v1",
+   "models": 108,
+   "note": "401 html (HF router needs HF token)"
+  },
+  {
+   "base": "https://apihub.agnes-ai.com/v1",
+   "note": "401 Token not provided"
+  },
+  {
+   "base": "https://ai.bbs.lc/v1",
+   "note": "401 API_KEY_REQUIRED; free group in CN panel"
+  },
+  {
+   "base": "https://api.chatanywhere.tech/v1",
+   "note": "401 wrong api key; free tier via key from chatanywhere"
+  },
+  {
+   "base": "https://www.dxnt.com/v1",
+   "note": "401 Missing API key"
+  },
+  {
+   "base": "https://chat.intern-ai.org.cn/api/v1",
+   "note": "401 login expired (key valid 6 months)"
+  },
+  {
+   "base": "https://token.sensenova.cn/v1",
+   "note": "401 Authorization Not Found"
+  },
+  {
+   "base": "https://spark-api-open.xf-yun.com/v1",
+   "note": "401 Unauthorized"
+  },
+  {
+   "base": "https://aiapi-pro.com/v1",
+   "models": 112,
+   "note": "models public (glm-4.7-flash и др.), chat 401"
+  },
+  {
+   "base": "https://api.cohere.ai/compatibility/v1",
+   "note": "401 no api key"
+  },
+  {
+   "base": "https://free.camila.qzz.io/v1",
+   "note": "New API панель,免注册直用 по описанию, но /v1/models -> 401 Invalid token"
+  }
+ ]
 }

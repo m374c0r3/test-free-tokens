@@ -51,6 +51,20 @@
 `api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
 `api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
 
+### Ключ нужен (каталог публичный, чат 401/429) — новые, найденные 2026-12-31
+| Base URL | Моделей | Примечание |
+|---|---|---|
+| `https://g4f.space/v1` | 128 | анонимный доступ отключён → 401 `Sign in required`; бесплатный аккаунт на g4f.dev |
+| `https://api.hanzo.ai/v1` | 622 | каталог публичный, чат 502 |
+| `https://api.iteracompute.com/v1` | 77 | reasoning-модели требуют max_tokens ≥ 128, затем 401 |
+| `https://opencode.ai/inference/openai/v1` | 144 | 429 `FreeUsageLimitError` — free-модели только внутри приложения OpenCode |
+| `https://api.orcarouter.ai/v1` | 220 | есть `orcarouter/free` |
+| `https://router.requesty.ai/v1` | 843 | самый большой каталог из проверенных |
+| `https://router.huggingface.co/v1` | 108 | нужен HF-токен |
+| `https://api.freeaiapikey.com/v1` | 14 | 401 `Bearer sk-xxx` |
+| `https://aiapi-pro.com/v1` | 112 | `glm-4.7-flash` и др., чат 401 |
+| `https://apihub.agnes-ai.com/v1`, `https://ai.bbs.lc/v1` (免费 group), `https://api.chatanywhere.tech/v1`, `https://www.dxnt.com/v1`, `https://chat.intern-ai.org.cn/api/v1`, `https://token.sensenova.cn/v1`, `https://spark-api-open.xf-yun.com/v1`, `https://api.cohere.ai/compatibility/v1`, `https://free.camila.qzz.io/v1` (New API, 免注册直用 in CN-панели) | — | 401 без ключа |
+
 ## 3. Открытые порты с инференсом (Shodan, без авторизации)
 
 Поиск: `https://www.shodan.io/search?query=ollama`, `?query=llm`, `?query=llama`,
@@ -101,11 +115,19 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 
 ## 5. Каталоги-источники
 
-- https://github.com/mnfst/awesome-free-llm-apis (самый актуальный, со сносками по лимитам)
+- https://free-llm.com/catalog.json — машиночитаемый каталог: 103 провайдера, 580 моделей, `generated_at` 2026-12-30 (лучший источник)
+- https://raw.githubusercontent.com/for-the-zero/Free-LLM-Collection/main/flc.json — 29 провайдеров с ratelimits/ctx/vision
+- https://github.com/nejib1/Free-LLM — тот же каталог в виде README
+- https://github.com/mnfst/awesome-free-llm-apis (самый актуальный из awesome-списков, со сносками по лимитам)
 - https://github.com/mvalentsev/awesome-free-ai-coding
 - https://github.com/Vaibhavs25/free-ai-apis-llm
 - https://github.com/KhairallahA/awesome-free-ai
 - https://github.com/RitOnchain/awesome-free-ai-apis
+- https://github.com/jtig37/free-llm-api-resources — актуальный форк cheahjs/free-llm-api-resources
+- https://github.com/chatanywhere/GPT_API_free ★48k — китайский бесплатный GPT/DeepSeek шлюз
+- https://github.com/kirito8/free-newapi, https://github.com/kkkunny/free-llm-collect — навигаторы по 公益站 (промо-станции с бесплатными группами)
+- https://github.com/kiwigeorgemini/checkin-garden + `data/sites.json` — 21 китайский 公益站 с ежедневным чек-ином
+- https://github.com/haha0510/llm-api-public-stations, https://github.com/HughPython/free-llm-api-cn
 - https://github.com/cheahjs/free-llm-api-resources (README отдаётся 404 в main — проверять ветку/сайт)
 - https://github.com/CYBIRD-D/FREE-LLM-API-Provider (404)
 
@@ -117,3 +139,8 @@ Bilibili Index-Translate (11, перевод), Pollinations classic (1)** — э
 вплоть до 1M контекста и 550B параметров.
 Плюс **45 открытых портов** (41 с рабочего чата), включая 4 LiteLLM-прокси с Claude/GPT/Gemini
 без авторизации и один Ollama с 19 моделями.
+
+Приоритет для продакшн-использования: Kilo `kilo-auto/free` (tools, 256K, 200 req/h) →
+BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-oss-20b`/`Qwen3.8-27B`
+(2 RPM/модель, можно распараллелить по моделям) → AI Horde `Qwen3.8-Flash-Next` (tools,
+очередь) → deRouter `default` (10 сообщений/сут).
