@@ -1,0 +1,1708 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-26T18:29:08.602Z",
+  "providers": [
+    {
+      "id": "ollama",
+      "label": "Ollama (local)",
+      "base_url": "http://127.0.0.1:11434/v1/chat/completions",
+      "model": "llama3.2",
+      "tier": "permanent",
+      "priority": 1,
+      "cooldown_seconds": 30,
+      "keyless": true,
+      "free": {
+        "notes": "local model, no quota"
+      },
+      "notes": "Local runtime. Enable it when Ollama is running.",
+      "enabled": false,
+      "kind": "local"
+    },
+    {
+      "id": "lmstudio",
+      "label": "LM Studio (local)",
+      "base_url": "http://127.0.0.1:1234/v1/chat/completions",
+      "model": "local-model",
+      "tier": "permanent",
+      "priority": 2,
+      "cooldown_seconds": 30,
+      "keyless": true,
+      "free": {
+        "notes": "local model, no quota"
+      },
+      "notes": "Local runtime. Enable it when LM Studio's server is running.",
+      "enabled": false,
+      "kind": "local"
+    },
+    {
+      "id": "llamacpp",
+      "label": "llama.cpp (local)",
+      "base_url": "http://127.0.0.1:8080/v1/chat/completions",
+      "model": "local-model",
+      "tier": "permanent",
+      "priority": 3,
+      "cooldown_seconds": 30,
+      "keyless": true,
+      "free": {
+        "notes": "local model, no quota"
+      },
+      "notes": "Local runtime. Enable it when llama-server is running.",
+      "enabled": false,
+      "kind": "local"
+    },
+    {
+      "id": "vllm",
+      "label": "vLLM (local)",
+      "base_url": "http://127.0.0.1:8000/v1/chat/completions",
+      "model": "local-model",
+      "tier": "permanent",
+      "priority": 4,
+      "cooldown_seconds": 30,
+      "keyless": true,
+      "free": {
+        "notes": "local model, no quota"
+      },
+      "notes": "Local runtime. Enable it when a vLLM OpenAI server is running.",
+      "enabled": false,
+      "kind": "local"
+    },
+    {
+      "id": "gemini",
+      "label": "Google AI Studio (Gemini)",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+      "model": "gemini-2.5-flash",
+      "tier": "permanent",
+      "priority": 10,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_GEMINI",
+      "free": {
+        "requests_per_day": 250,
+        "requests_per_minute": 10,
+        "notes": "free API key tier"
+      },
+      "notes": "Free key from aistudio.google.com, no card.",
+      "docs_url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 400,
+        "reachable": true
+      }
+    },
+    {
+      "id": "groq",
+      "label": "Groq",
+      "base_url": "https://api.groq.com/openai/v1/chat/completions",
+      "model": "openai/gpt-oss-120b",
+      "tier": "permanent",
+      "priority": 20,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_GROQ",
+      "free": {
+        "requests_per_day": 1000,
+        "notes": "per-model daily cap; 1000 used as a ceiling"
+      },
+      "notes": "Free key from console.groq.com.",
+      "docs_url": "https://console.groq.com/docs/rate-limits",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "cerebras",
+      "label": "Cerebras",
+      "base_url": "https://api.cerebras.ai/v1/chat/completions",
+      "model": "gpt-oss-120b",
+      "tier": "trial",
+      "priority": 30,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_CEREBRAS",
+      "free": {
+        "credits_usd": 5,
+        "credit_valid_days": 30,
+        "notes": "one-time $5 credit, card required"
+      },
+      "notes": "Temporary credit, not a recurring free tier.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter (:free)",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "model": "meta-llama/llama-3.3-70b-instruct:free",
+      "tier": "permanent",
+      "priority": 40,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_OPENROUTER",
+      "free": {
+        "requests_per_day": 50,
+        "notes": "50/day on :free models without a top-up"
+      },
+      "notes": "Only :free model ids are used.",
+      "docs_url": "https://openrouter.ai/docs/api-reference/limits",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "nvidia",
+      "label": "NVIDIA NIM",
+      "base_url": "https://integrate.api.nvidia.com/v1/chat/completions",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "tier": "permanent",
+      "priority": 50,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_NVIDIA",
+      "free": {
+        "requests_per_minute": 40,
+        "notes": "free developer tier, ~40 rpm"
+      },
+      "notes": "Free key from build.nvidia.com. Model ids rotate: check /v1/models.",
+      "docs_url": "https://build.nvidia.com",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "zai",
+      "label": "Z.AI GLM Flash",
+      "base_url": "https://api.z.ai/api/paas/v4/chat/completions",
+      "model": "glm-4.5-flash",
+      "tier": "permanent",
+      "priority": 60,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_ZAI",
+      "free": {
+        "notes": "flash models free, no published cap"
+      },
+      "notes": "Free key from z.ai.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "zai-cn",
+      "label": "Zhipu (mainland)",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "model": "glm-4-flash",
+      "tier": "permanent",
+      "priority": 61,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_ZHIPU",
+      "free": {
+        "notes": "glm-4-flash free, no published cap"
+      },
+      "notes": "Needs a mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "llm7",
+      "label": "LLM7",
+      "base_url": "https://api.llm7.io/v1/chat/completions",
+      "model": "gpt-oss:20b",
+      "api_key_env": "LLMFUSION_KEY_LLM7",
+      "tier": "permanent",
+      "priority": 15,
+      "cooldown_seconds": 30,
+      "free": {
+        "requests_per_minute": 1,
+        "requests_per_day": null,
+        "notes": "Keyless works now, with a tiny anonymous allowance: measured 2026-12-26, gpt-oss:20b answered 200, the next call returned 429 'free token allowance has been reached, retry in 55 seconds'. So roughly one small completion a minute per IP. The 80 ids it lists (claude, gpt, gemini) are the paid catalogue behind a key."
+      },
+      "docs_url": "https://dash.llm7.io",
+      "notes": "No account, no key for gpt-oss:20b. Allowance is about one small request a minute, so it is a last-resort route, not a workhorse.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      },
+      "keyless": true,
+      "models": [
+        "gpt-oss:20b"
+      ],
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 429,
+        "answered": true
+      }
+    },
+    {
+      "id": "kilo",
+      "label": "Kilo Gateway",
+      "base_url": "https://api.kilo.ai/api/openrouter/v1/chat/completions",
+      "model": "kilo-auto/free",
+      "tier": "permanent",
+      "priority": 66,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_KILO",
+      "free": {
+        "notes": "Kilo Auto Free, no published token cap"
+      },
+      "notes": "Free models via Kilo; limits per third-party catalogue.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 200,
+        "reachable": true
+      }
+    },
+    {
+      "id": "opencode-zen",
+      "label": "OpenCode Zen",
+      "base_url": "https://opencode.ai/zen/v1/chat/completions",
+      "model": "grok-code",
+      "tier": "permanent",
+      "priority": 67,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_OPENCODE",
+      "free": {
+        "notes": "free coding models listed"
+      },
+      "notes": "Free coding models; per third-party catalogue.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 400,
+        "reachable": true
+      }
+    },
+    {
+      "id": "cloudflare",
+      "label": "Cloudflare Workers AI",
+      "base_url": "https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1/chat/completions",
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "tier": "permanent",
+      "priority": 70,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_CLOUDFLARE",
+      "free": {
+        "requests_per_day": null,
+        "notes": "10,000 Neurons/day free"
+      },
+      "notes": "Replace ACCOUNT_ID in base_url with the Cloudflare account id.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 404,
+        "reachable": true
+      }
+    },
+    {
+      "id": "cohere",
+      "label": "Cohere",
+      "base_url": "https://api.cohere.ai/compatibility/v1/chat/completions",
+      "model": "command-a-03-2025",
+      "tier": "permanent",
+      "priority": 80,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_COHERE",
+      "free": {
+        "tokens_per_month": 800000,
+        "notes": "about 800K tokens/month free"
+      },
+      "notes": "Free trial key from dashboard.cohere.com.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "github-models",
+      "label": "GitHub Models",
+      "base_url": "https://models.github.ai/inference/chat/completions",
+      "model": "gpt-4o-mini",
+      "tier": "permanent",
+      "priority": 90,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_GITHUB",
+      "free": {
+        "requests_per_day": 50,
+        "notes": "free with a GitHub account, rate-limited by tier"
+      },
+      "notes": "Uses a GitHub token with models:read. His own account already exists; no card.",
+      "docs_url": "https://docs.github.com/en/github-models",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 200,
+        "reachable": true
+      }
+    },
+    {
+      "id": "siliconflow",
+      "label": "SiliconFlow",
+      "base_url": "https://api.siliconflow.cn/v1/chat/completions",
+      "model": "Qwen/Qwen3-8B",
+      "tier": "permanent",
+      "priority": 100,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_SILICONFLOW",
+      "free": {
+        "notes": "several $0 models"
+      },
+      "notes": "Free models after identity verification.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "modelscope",
+      "label": "ModelScope",
+      "base_url": "https://api-inference.modelscope.cn/v1/chat/completions",
+      "model": "Qwen/Qwen3-8B",
+      "tier": "permanent",
+      "priority": 110,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_MODELSCOPE",
+      "free": {
+        "requests_per_day": 2000,
+        "notes": "daily free quota"
+      },
+      "notes": "Needs an Alibaba Cloud binding; mainland-China identity check.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "arli",
+      "label": "Arli AI",
+      "base_url": "https://api.arliai.com/v1/chat/completions",
+      "model": "Llama-3.3-70B-Instruct",
+      "tier": "permanent",
+      "priority": 120,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_ARLI",
+      "free": {
+        "requests_per_day": 300,
+        "notes": "free tier with daily limits"
+      },
+      "notes": "Free tier key from arliai.com.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "chutes",
+      "label": "Chutes",
+      "base_url": "https://llm.chutes.ai/v1/chat/completions",
+      "model": "deepseek-ai/DeepSeek-V3-0324",
+      "tier": "permanent",
+      "priority": 120,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_CHUTES",
+      "free": {
+        "requests_per_minute": 5,
+        "notes": "free tier is small"
+      },
+      "notes": "Free tier key from chutes.ai.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "sambanova",
+      "label": "SambaNova",
+      "base_url": "https://api.sambanova.ai/v1/chat/completions",
+      "model": "Meta-Llama-3.3-70B-Instruct",
+      "tier": "permanent",
+      "priority": 130,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_SAMBANOVA",
+      "free": {
+        "notes": "free developer tier, rate-limited"
+      },
+      "notes": "Free key from cloud.sambanova.ai.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "ovh",
+      "label": "OVHcloud AI Endpoints",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+      "model": "Meta-Llama-3_3-70B-Instruct",
+      "tier": "permanent",
+      "priority": 140,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_OVH",
+      "free": {
+        "requests_per_minute": 12,
+        "notes": "free beta tier"
+      },
+      "notes": "Free endpoints, no card.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 429,
+        "reachable": true
+      }
+    },
+    {
+      "id": "scaleway",
+      "label": "Scaleway Generative APIs",
+      "base_url": "https://api.scaleway.ai/v1/chat/completions",
+      "model": "llama-3.3-70b-instruct",
+      "tier": "permanent",
+      "priority": 150,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_SCALEWAY",
+      "free": {
+        "notes": "free tier with per-minute limits"
+      },
+      "notes": "Free tier key from console.scaleway.com.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "requesty",
+      "label": "Requesty",
+      "base_url": "https://router.requesty.ai/v1/chat/completions",
+      "model": "gpt-oss-120b",
+      "tier": "permanent",
+      "priority": 160,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_REQUESTY",
+      "free": {
+        "requests_per_day": 200,
+        "notes": "about 200 requests/day"
+      },
+      "notes": "Router with a free daily allowance.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "label": "Vercel AI Gateway",
+      "base_url": "https://ai-gateway.vercel.sh/v1/chat/completions",
+      "model": "openai/gpt-oss-20b",
+      "tier": "trial",
+      "priority": 170,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_VERCEL",
+      "free": {
+        "credits_usd": 5,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "nebius",
+      "label": "Nebius AI Studio",
+      "base_url": "https://api.studio.nebius.ai/v1/chat/completions",
+      "model": "meta-llama/Llama-3.3-70B-Instruct",
+      "tier": "trial",
+      "priority": 180,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_NEBIUS",
+      "free": {
+        "credits_usd": 1,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "novita",
+      "label": "Novita",
+      "base_url": "https://api.novita.ai/v3/openai/chat/completions",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "tier": "trial",
+      "priority": 190,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_NOVITA",
+      "free": {
+        "credits_usd": 0.5,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 403,
+        "reachable": true
+      }
+    },
+    {
+      "id": "deepinfra",
+      "label": "DeepInfra",
+      "base_url": "https://api.deepinfra.com/v1/openai/chat/completions",
+      "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "tier": "trial",
+      "priority": 200,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_DEEPINFRA",
+      "free": {
+        "credits_usd": 1,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "fireworks",
+      "label": "Fireworks",
+      "base_url": "https://api.fireworks.ai/inference/v1/chat/completions",
+      "model": "accounts/fireworks/models/gpt-oss-120b",
+      "tier": "trial",
+      "priority": 210,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_FIREWORKS",
+      "free": {
+        "credits_usd": 1,
+        "credit_valid_days": 30,
+        "notes": "starter credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 404,
+        "reachable": true
+      }
+    },
+    {
+      "id": "together",
+      "label": "Together",
+      "base_url": "https://api.together.xyz/v1/chat/completions",
+      "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
+      "tier": "trial",
+      "priority": 220,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_TOGETHER",
+      "free": {
+        "credits_usd": 1,
+        "credit_valid_days": 30,
+        "notes": "starter credit; the -Free model is rate-limited"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "base_url": "https://api.deepseek.com/v1/chat/completions",
+      "model": "deepseek-chat",
+      "tier": "trial",
+      "priority": 240,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_DEEPSEEK",
+      "free": {
+        "tokens_per_month": 5000000,
+        "credit_valid_days": 30,
+        "notes": "5M signup tokens, then paid"
+      },
+      "notes": "Signup tokens only; paid after.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "featherless",
+      "label": "Featherless",
+      "base_url": "https://api.featherless.ai/v1/chat/completions",
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "tier": "trial",
+      "priority": 250,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_FEATHERLESS",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "free plan is concurrency-limited"
+      },
+      "notes": "Free plan exists but is heavily limited.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen (DashScope intl)",
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "model": "qwen-plus",
+      "tier": "trial",
+      "priority": 260,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_QWEN",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 180,
+        "notes": "free quota per model, then paid"
+      },
+      "notes": "Free quota on new accounts.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "hunyuan",
+      "label": "Tencent Hunyuan",
+      "base_url": "https://api.hunyuan.cloud.tencent.com/v1/chat/completions",
+      "model": "hunyuan-turbos-latest",
+      "tier": "trial",
+      "priority": 270,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_HUNYUAN",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 365,
+        "notes": "free quota per model"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "doubao",
+      "label": "ByteDance Doubao (Volcengine)",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+      "model": "doubao-1-5-lite-32k-250115",
+      "tier": "trial",
+      "priority": 280,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_DOUBAO",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "free tokens per model"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "baidu",
+      "label": "Baidu ERNIE",
+      "base_url": "https://qianfan.baidubce.com/v2/chat/completions",
+      "model": "ernie-4.0-8k",
+      "tier": "permanent",
+      "priority": 290,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_BAIDU",
+      "free": {
+        "notes": "per catalogue: free with no published cap"
+      },
+      "notes": "Mainland-China account; limits per third-party catalogue.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "spark",
+      "label": "iFlytek Spark",
+      "base_url": "https://spark-api-open.xf-yun.com/v1/chat/completions",
+      "model": "lite",
+      "tier": "trial",
+      "priority": 300,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_SPARK",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 365,
+        "notes": "free tokens per model"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "yi",
+      "label": "01.AI Yi",
+      "base_url": "https://api.lingyiwanwu.com/v1/chat/completions",
+      "model": "yi-lightning",
+      "tier": "trial",
+      "priority": 310,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_YI",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 180,
+        "notes": "free quota"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 400,
+        "reachable": true
+      }
+    },
+    {
+      "id": "baichuan",
+      "label": "Baichuan",
+      "base_url": "https://api.baichuan-ai.com/v1/chat/completions",
+      "model": "Baichuan4",
+      "tier": "trial",
+      "priority": 320,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_BAICHUAN",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 180,
+        "notes": "free quota"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "upstage",
+      "label": "Upstage",
+      "base_url": "https://api.upstage.ai/v1/solar/chat/completions",
+      "model": "solar-pro2",
+      "tier": "trial",
+      "priority": 330,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_UPSTAGE",
+      "free": {
+        "credits_usd": 10,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "friendli",
+      "label": "Friendli",
+      "base_url": "https://api.friendli.ai/serverless/v1/chat/completions",
+      "model": "meta-llama-3.3-70b-instruct",
+      "tier": "trial",
+      "priority": 340,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_FRIENDLI",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "trial credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "ai21",
+      "label": "AI21",
+      "base_url": "https://api.ai21.com/studio/v1/chat/completions",
+      "model": "jamba-large-1.7",
+      "tier": "trial",
+      "priority": 350,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_AI21",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "trial credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 400,
+        "reachable": true
+      }
+    },
+    {
+      "id": "reka",
+      "label": "Reka",
+      "base_url": "https://api.reka.ai/v1/chat/completions",
+      "model": "reka-core",
+      "tier": "trial",
+      "priority": 360,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_REKA",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "trial credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "writer",
+      "label": "Writer",
+      "base_url": "https://api.writer.com/v1/chat/completions",
+      "model": "palmyra-x5",
+      "tier": "trial",
+      "priority": 370,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_WRITER",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "trial credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "nineteen",
+      "label": "Nineteen",
+      "base_url": "https://api.nineteen.ai/v1/chat/completions",
+      "model": "unsloth/Qwen3-32B-unsloth-bnb-4bit",
+      "tier": "permanent",
+      "priority": 380,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_NINETEEN",
+      "free": {
+        "notes": "free models listed"
+      },
+      "notes": "Free models, limits per third-party catalogue.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 403,
+        "reachable": true
+      }
+    },
+    {
+      "id": "moonshot",
+      "label": "Moonshot (Kimi)",
+      "base_url": "https://api.moonshot.ai/v1/chat/completions",
+      "model": "kimi-k2-0905-preview",
+      "tier": "trial",
+      "priority": 400,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_MOONSHOT",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 90,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "minimax",
+      "label": "MiniMax",
+      "base_url": "https://api.minimax.io/v1/text/chatcompletion_v2",
+      "model": "MiniMax-Text-01",
+      "tier": "trial",
+      "priority": 401,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_MINIMAX",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 90,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit; response shape is MiniMax's own.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 200,
+        "reachable": true
+      }
+    },
+    {
+      "id": "stepfun",
+      "label": "StepFun",
+      "base_url": "https://api.stepfun.com/v1/chat/completions",
+      "model": "step-2-16k",
+      "tier": "trial",
+      "priority": 402,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_STEPFUN",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 90,
+        "notes": "free quota"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "sensetime",
+      "label": "SenseNova",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v1/chat/completions",
+      "model": "SenseChat-5",
+      "tier": "trial",
+      "priority": 403,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_SENSETIME",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 90,
+        "notes": "free quota"
+      },
+      "notes": "Mainland-China account.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "aimlapi",
+      "label": "AI/ML API",
+      "base_url": "https://api.aimlapi.com/v1/chat/completions",
+      "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "tier": "trial",
+      "priority": 406,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_AIMLAPI",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "free tier with limits"
+      },
+      "notes": "Free tier exists; limits per provider docs.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "electronhub",
+      "label": "Electron Hub",
+      "base_url": "https://api.electronhub.ai/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "tier": "trial",
+      "priority": 408,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_ELECTRONHUB",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "community free tier"
+      },
+      "notes": "Community provider; treat as trial.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "naga",
+      "label": "NagaAI",
+      "base_url": "https://api.naga.ac/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "tier": "trial",
+      "priority": 409,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_NAGA",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "community free tier"
+      },
+      "notes": "Community provider; treat as trial.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "voidai",
+      "label": "VoidAI",
+      "base_url": "https://api.voidai.app/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "tier": "trial",
+      "priority": 410,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_VOIDAI",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "community free tier"
+      },
+      "notes": "Community provider; treat as trial.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "pawan",
+      "label": "Pawan.krd",
+      "base_url": "https://api.pawan.krd/v1/chat/completions",
+      "model": "gpt-3.5-turbo",
+      "tier": "trial",
+      "priority": 412,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_PAWAN",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "free key, shared pool"
+      },
+      "notes": "Free key on request; shared capacity.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "airforce",
+      "label": "Airforce",
+      "base_url": "https://api.airforce/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "tier": "trial",
+      "priority": 413,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_AIRFORCE",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "free tier, paid for premium models"
+      },
+      "notes": "Free tier only for its own model list.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 402,
+        "reachable": true
+      }
+    },
+    {
+      "id": "gmicloud",
+      "label": "GMI Cloud",
+      "base_url": "https://api.gmi-serving.com/v1/chat/completions",
+      "model": "deepseek-ai/DeepSeek-V3",
+      "tier": "trial",
+      "priority": 414,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_GMI",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "signup credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 404,
+        "reachable": true
+      }
+    },
+    {
+      "id": "infermatic",
+      "label": "Infermatic",
+      "base_url": "https://api.infermatic.ai/v1/chat/completions",
+      "model": "Llama-3.3-70B",
+      "tier": "trial",
+      "priority": 415,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_INFERMATIC",
+      "free": {
+        "credits_usd": 0,
+        "credit_valid_days": 30,
+        "notes": "trial credit"
+      },
+      "notes": "Temporary credit.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "base_url": "https://api.perplexity.ai/chat/completions",
+      "model": "sonar",
+      "tier": "trial",
+      "priority": 416,
+      "cooldown_seconds": 60,
+      "api_key_env": "LLMFUSION_KEY_PERPLEXITY",
+      "free": {
+        "credits_usd": 5,
+        "credit_valid_days": 30,
+        "notes": "monthly credit on some plans"
+      },
+      "notes": "Temporary credit only; paid after.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 401,
+        "reachable": true
+      }
+    },
+    {
+      "id": "pollinations",
+      "label": "Pollinations",
+      "base_url": "https://text.pollinations.ai/openai",
+      "model": "openai-fast",
+      "tier": "permanent",
+      "priority": 14,
+      "cooldown_seconds": 45,
+      "keyless": true,
+      "free": {
+        "notes": "anonymous tier, best effort, about one reply per 45s per network"
+      },
+      "notes": "Keyless: works with no account at all. Model aliases openai, gpt-oss, gpt-oss-20b and ovh-reasoning resolve to the same backend.",
+      "verification": {
+        "checked_at": "2026-12-25T10:27:27.901Z",
+        "status": 200,
+        "reachable": true
+      },
+      "models": [
+        "openai-fast"
+      ],
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "max_concurrent": 1
+    },
+    {
+      "id": "kilo-anon",
+      "label": "Kilo Gateway (anonymous)",
+      "base_url": "https://ai-gateway.kilo.ai/api/v1/chat/completions",
+      "model": "upstage/solar-mini-4-5-free",
+      "tier": "permanent",
+      "priority": 9,
+      "cooldown_seconds": 60,
+      "keyless": true,
+      "free": {
+        "requests_per_minute": 3,
+        "notes": "Keyless. Provider documents 200 requests/hour per IP; enforced here as 3/minute. Measured 2026-12-26: 9 rapid anonymous calls, all 200."
+      },
+      "notes": "No account, no key. Free model ids only; some routes log prompts. Model ids ending :free also work. `scaledown/toolcall:free` is not listed: it answers 400 to any request that carries no tools, so a plain chat call through it fails every time. Vision 2026-12-30: `particle-ai/particle-1:free` read 5184 and 7392 back from two different digit images and returned a tool call when handed one with an image, so this entry is a vision route with that id. Its two Nvidia VL ids were retried cold the same morning and still fail: nemotron-3.5-super-vl 503 from Nvidia's content-safety screening, nano-omni a timeout.",
+      "verification": {
+        "checked_at": "2026-12-26T03:26:19Z",
+        "status": 200,
+        "reachable": true
+      },
+      "models": [
+        "upstage/solar-mini-4-5-free",
+        "kilo-auto/small",
+        "~recursive/flint-latest:free",
+        "recursive/flint-v1.1:free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "kilo-auto/free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "prime-intellect/intellect-4:free",
+        "liquid/lfm-3-1.7b:free",
+        "particle-ai/particle-1:free",
+        "reflection/beam-contributor",
+        "openrouter/free",
+        "stealth/glyph-cluster"
+      ],
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "vision": true,
+      "vision_models": [
+        "particle-ai/particle-1:free"
+      ]
+    },
+    {
+      "id": "ovhcloud",
+      "label": "OVHcloud AI Endpoints",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+      "model": "Qwen3.8-27B",
+      "tier": "permanent",
+      "priority": 6,
+      "cooldown_seconds": 3600,
+      "keyless": true,
+      "free": {
+        "requests_per_minute": 2,
+        "notes": "Anonymous: 2 requests/min per IP AND per model, so each free model id is its own bucket (limits_per is 'model', so the router counts them separately rather than treating the entry as one pool). Measured 2026-12-26 23:54 IST: the lane is open again - seven of seven model ids tried answered 200 with no key (Qwen3.8-27B, gpt-oss-20b, Qwen2.5-VL-72B-Instruct, Mistral-Small-3.2-24B-Instruct-2506, nemotron3-nano-30b, gemma-4-26b-a4b, qwen3-vl-30b-a3b, nemotron3-omni-30b); gpt-oss-120b and Meta-Llama-3_3-70B-Instruct returned 429 on their own buckets at the same minute, which is the per-model split at work. It was 429 for days earlier the same day, so expect the lane to close again."
+      },
+      "notes": "Keyless and switched back on 2026-12-26 after a week of 429s: the anonymous lane answered every model tried that evening. Per-model buckets are the reason it is worth keeping: one exhausted model id does not close the others. EU-hosted, and OVHcloud says data is not stored. Image test 2026-12-27 13:18 IST: Qwen2.5-VL-72B-Instruct and qwen3-vl-30b-a3b both read the digits 7 3 9 2 back from a real PNG with no key. An image request uses the first of those two.",
+      "enabled": true,
+      "verification": {
+        "checked_at": "2026-12-26T03:26:19Z",
+        "status": 200,
+        "reachable": true
+      },
+      "models": [
+        "Qwen3.8-27B",
+        "gpt-oss-20b",
+        "Qwen2.5-VL-72B-Instruct",
+        "Mistral-Small-3.2-24B-Instruct-2506",
+        "Qwen3.6-27B",
+        "Qwen3.5-9B",
+        "Qwen3.5-397B-A17B",
+        "DeepSeek-V4.1-Flash-1017",
+        "nemotron3-nano-30b",
+        "gemma-4-26b-a4b",
+        "qwen3-vl-30b-a3b",
+        "nemotron3-omni-30b",
+        "Meta-Llama-3_3-70B-Instruct"
+      ],
+      "limits_per": "model",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "vision": true,
+      "vision_models": [
+        "Qwen2.5-VL-72B-Instruct",
+        "qwen3-vl-30b-a3b"
+      ]
+    },
+    {
+      "id": "aihorde",
+      "label": "AI Horde",
+      "base_url": "https://oai.aihorde.net/v1/chat/completions",
+      "model": "koboldcpp/Llama-3.2-3B-Instruct",
+      "tier": "permanent",
+      "priority": 13,
+      "cooldown_seconds": 120,
+      "keyless": true,
+      "free": {
+        "notes": "No fixed rate. Anonymous requests get the lowest queue priority, so a call can wait or expire. Measured 2026-12-26: two anonymous calls answered in about 7s each. Needs an explicit model id and max_tokens of at least 16."
+      },
+      "notes": "Volunteer-run workers, so model ids come and go; check /v1/models. Treat prompts as public.",
+      "verification": {
+        "checked_at": "2026-12-26T03:26:19Z",
+        "status": 200,
+        "reachable": true
+      },
+      "models": [
+        "koboldcpp/Llama-3.2-3B-Instruct",
+        "koboldcpp/Angelic_Eclipse_12B",
+        "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+        "koboldcpp/gemma-4-E4B-it",
+        "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+        "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+        "koboldcpp/L3-8B-Stheno-v3.2",
+        "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+        "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+        "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
+        "koboldcpp/mini-magnum-12b-v1.1",
+        "koboldcpp/Qwen2.5-0.5B-Instruct",
+        "koboldcpp/Qwen2.5-1.5B-Instruct",
+        "koboldcpp/Qwen3-0.6B",
+        "koboldcpp/Qwen3.5-4B",
+        "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
+        "koboldcpp/Qwen3-8B",
+        "koboldcpp/Qwen3-Coder-Next",
+        "koboldcpp/Qwen4-35B-A3B",
+        "koboldcpp/Qwen4-35B-A3B-Uncensored",
+        "Qwen/Qwen3.5-4B",
+        "Qwen/Qwen4-35B-A3B"
+      ],
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "id": "blockrun",
+      "label": "BlockRun (free models)",
+      "base_url": "https://blockrun.ai/api/v1/chat/completions",
+      "model": "nvidia/nemotron-3.5-lightning",
+      "models": [
+        "nvidia/nemotron-3.5-lightning",
+        "poolside/laguna-xs-2.1",
+        "nvidia/nemotron-3.5-bolt",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "nvidia/minimax-m3.1-flash",
+        "nvidia/nemotron-3-super-120b",
+        "nvidia/nemotron-3-ultra-550b"
+      ],
+      "tier": "permanent",
+      "priority": 10,
+      "cooldown_seconds": 300,
+      "keyless": true,
+      "free": {
+        "notes": "Keyless, free model ids only. Free capacity is shared and often exhausted. Measured 2026-12-26: 7 of the free ids answered 200 (nemotron-3.5-lightning, laguna-xs-2.1, nemotron-3.5-bolt, nemotron-3-nano-omni-30b-a3b-reasoning, minimax-m3.1-flash, nemotron-3-super-120b, nemotron-3-ultra-550b); stepfun/step-5-preview and thinkingmachines/inkling-2-small returned 429 'Free model capacity exhausted'. Paid models and wallets are never used."
+      },
+      "notes": "No account, no key, no wallet for the free ids. A 429 means someone else is using the free pool; retry later.",
+      "verification": {
+        "checked_at": "2026-12-26T03:42:10Z",
+        "status": 200,
+        "reachable": true
+      },
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "id": "freeai",
+      "label": "Free.ai",
+      "base_url": "https://api.free.ai/v1/chat/completions",
+      "model": "mistral",
+      "models": [
+        "mistral",
+        "auto",
+        "auto-chat",
+        "qwen3-8b",
+        "qwen-coder",
+        "auto-fast",
+        "auto-coding",
+        "qwen7b",
+        "qwen3-coder",
+        "deepseek-r1",
+        "qwen25-vl",
+        "auto-reasoning",
+        "qwen-vl",
+        "deepseek-r1-7b"
+      ],
+      "tier": "permanent",
+      "priority": 8,
+      "cooldown_seconds": 60,
+      "keyless": true,
+      "free": {
+        "tokens_per_day": 6000,
+        "notes": "Keyless, no account. The anonymous budget is about 6,000 tokens a DAY for the whole IP, not per request: the API reports it as daily_remaining and it fell from 5,374 to 2,644 across this session's probing. Their pricing page puts one chat reply at 500-2,000 tokens, so anonymous use is roughly 3-10 replies a day. Signing up raises it to 30,000 tokens/day, which we do not do. Measured 2026-12-26: all 14 chat ids answered; POST /v1/image/generate/ with flux-schnell produced a 1024x1024 PNG; /v1/tts/ returned a real WAV; /v1/translate/ and /v1/ocr/ answered; /v1/embeddings/, /v1/stt/ and /v1/image/describe/ return 429 requires_signup."
+      },
+      "notes": "No key, no account, small daily token pool. Chat works through this router; the same host also does image generation, TTS, OCR and translate on their own non-OpenAI paths (see free.notes). The 576-model directory on free.ai is their tool catalogue, not this API: /v1/models lists exactly the 14 chat ids. Image test 2026-12-30: mistral, auto, auto-coding and auto-reasoning all read 5184 back from a picture of those digits, and qwen-vl and qwen25-vl read 7392 on 2026-12-27, so every id here appears to sit in front of a vision-capable backend rather than only the two named vl ids.",
+      "verification": {
+        "checked_at": "2026-12-26T03:46:20Z",
+        "status": 200,
+        "reachable": true
+      },
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "vision": true,
+      "vision_models": [
+        "qwen-vl",
+        "qwen25-vl",
+        "auto",
+        "auto-coding",
+        "auto-reasoning"
+      ]
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "flm",
+      "label": "flm (community)",
+      "base_url": "https://flm.stonech.at/v1/chat/completions",
+      "model": "auto",
+      "models": [
+        "auto"
+      ],
+      "priority": 5,
+      "timeout_ms": 120000,
+      "free": {
+        "requests_per_minute": 60,
+        "requests_per_day": 20000,
+        "notes": "Measured 2026-12-26: GET /limits reports 60 requests/min (rolling), 20,000 requests/day, 10,000,000 tokens/day, 65,536 max input, 8,192 max output, per IP. Model id is always `auto`; anything else is ignored. If max_tokens is omitted the reply is capped at 2,048 tokens. Community-run single server: no company name or privacy page, so treat prompts as public."
+      },
+      "notes": "No account, no key: a bare POST answers. Two real completions on 2026-12-26. Keeps long answers alive with a space every 15 s, so a slow reply is not a hang. May answer repeated requests from a short-lived cache; vary the seed or temperature for a fresh sample.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "apisfreellm",
+      "label": "APIsFreeLLM",
+      "base_url": "https://api.apisfreellm.com/v1/chat/completions",
+      "model": "free-ai",
+      "models": [
+        "free-ai"
+      ],
+      "priority": 6,
+      "free": {
+        "requests_per_minute": 60,
+        "requests_per_day": 10000,
+        "notes": "10,000 requests or 10,000,000 tokens a day per IP, whichever comes first, reset 00:00 UTC; 1 request/s and 2 in parallel; 32,000 context. Measured 2026-12-26: two real completions, `usage` reported as 0/0 so token counting has to be client-side. Every reply body carries a `related_apis` advertising block: read choices[0].message.content, never the whole body."
+      },
+      "notes": "One hosted 35B model, no key, no signup. The operator says it keeps a technical record of each request and calls it a public service, so send nothing private.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "max_concurrent": 2
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "vireonix",
+      "label": "Vireonix",
+      "base_url": "https://vireonix.ai/v1/chat/completions",
+      "model": "auto",
+      "models": [
+        "auto"
+      ],
+      "priority": 7,
+      "free": {
+        "notes": "No request count: the budget is per-IP tokens per hour, 20,000,000 input and 200,000 output at the 1x burn rate, reported as a percentage in the X-RateLimit-* headers. Over the budget returns 429 rate_limit_exceeded. Measured 2026-12-26: two real completions on model `auto`."
+      },
+      "notes": "No account, no key. A relay: responses carry upstream_model and route_host fields showing the prompt passing to another host, so treat it as public. Commercial resale is expressly permitted, which is why it is worth keeping as a route.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "grexlabs",
+      "label": "GrexLabs",
+      "base_url": "https://www.grexlabs.in/api/v1/chat/completions",
+      "model": "auto:free",
+      "models": [
+        "auto:free",
+        "deepseek/deepseek-v4:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "moonshotai/kimi-k4:free"
+      ],
+      "priority": 11,
+      "free": {
+        "requests_per_minute": 60,
+        "requests_per_day": 100,
+        "notes": "Anonymous per IP: 20 requests per 10 s, 60/min and 100 per UTC day; an sk-gl- key raises it to 120/min. 304 ids listed, about 30 marked free. Measured 2026-12-26: four free ids each returned a real completion (auto:free, deepseek-v4:free, nemotron-3.5-lightning:free, kimi-k4:free); the rest were not tried."
+      },
+      "notes": "No account, no key for the :free ids. A relay: the response names the provider that served it in x-grexlabs-provider, so send nothing private. IPs flagged for failed key attempts drop to 10 requests/day. 2026-12-27 09:18 IST: the chat endpoint answers a Cloudflare 'Just a moment' challenge (403) to any client while /v1/models still answers 200, so anonymous chat is gated for this address for now; the cooldown is set to 15 minutes so a blocked attempt does not cost a slot on every request.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 429,
+        "answered": true
+      },
+      "max_concurrent": 5,
+      "cooldown_seconds": 900
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "vlmrun",
+      "label": "VLM Run Gateway",
+      "base_url": "https://gateway.vlm.run/openai/chat/completions",
+      "model": "qwen/qwen3.5-0.8b",
+      "models": [
+        "qwen/qwen3.5-0.8b",
+        "paddlepaddle/paddleocr-vl-1.8",
+        "ibm-granite/granite-docling-v2-2b",
+        "lightonai/lightonocr-3-4b",
+        "paddleocr/pp-ocrv6"
+      ],
+      "priority": 12,
+      "free": {
+        "requests_per_minute": 10,
+        "requests_per_day": 100,
+        "notes": "Anonymous per IP: 10 requests/min, 30/hour, 100/day plus a $2.00/day spend cap shared by chat, embeddings and transcriptions. Measured 2026-12-26: qwen/qwen3.5-0.8b answered a real completion; qwen/qwen3.8-27b returned 401 (needs a key), the OCR and parse ids returned 400/404 because they take image or document input, not chat messages. A request with no User-Agent is refused with 429 before it spends the bucket."
+      },
+      "notes": "34 ids are listed but only the small qwen chat model answers without a key; the rest are vision, OCR and document models that need their own request shape and, mostly, a key. Included as a small last-resort chat route, not for its catalogue size. Image test 2026-12-27 12:22 IST: sent a picture of the digits 7 3 9 2 and asked for the digits. qwen/qwen3.5-0.8b, paddlepaddle/paddleocr-vl-1.8, ibm-granite/granite-docling-v2-2b and lightonai/lightonocr-3-4b all answered 7392; paddleocr/pp-ocrv6 answered with OCR JSON whose text field was 7392, so a caller that wants plain text should not pin it. The rest of its 34 ids answer 401 'requires a credit card on file'.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      },
+      "vision": true,
+      "vision_models": [
+        "qwen/qwen3.5-0.8b",
+        "paddlepaddle/paddleocr-vl-1.8",
+        "ibm-granite/granite-docling-v2-2b",
+        "lightonai/lightonocr-3-4b",
+        "paddleocr/pp-ocrv6"
+      ]
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "tensornet",
+      "label": "TensorNet",
+      "base_url": "https://api.tensornet.app/v1/chat/completions",
+      "model": "qwen/qwen3-14b",
+      "models": [
+        "qwen/qwen3-14b"
+      ],
+      "priority": 16,
+      "timeout_ms": 120000,
+      "max_concurrent": 2,
+      "free": {
+        "requests_per_minute": 6,
+        "notes": "Anonymous per IP: 6 requests/minute and 2 at once, per the operator. Measured 2026-12-26 23:52 IST: four real completions with no Authorization header, 0.4 s when the machine is warm and 13.9 s when it is not; a burst of five hit the two-at-once cap and waited rather than failing."
+      },
+      "notes": "No account, no key: a bare POST answers. One model, qwen3-14b. A small donated fleet, so a cold machine shows up as a pause: streaming opens with a `: waiting for the machine` comment line before the first token, which the router skips like any SSE comment. Timeout set long because a queued reply is slow, not broken. Measured 2026-12-27 09:18 IST: with both slots busy a third call waits instead of refusing, so a short probe timeout reads as dead - /v1/models answered 200 in the same minute the chat call timed out, and the next call was refused with 429 'At most 2 requests at once per person'.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "omni-hub",
+      "label": "Omni Hub",
+      "base_url": "https://omni-hub-api.vercel.app/v1/chat/completions",
+      "model": "llama3.1-8B",
+      "models": [
+        "llama3.1-8B"
+      ],
+      "priority": 17,
+      "timeout_ms": 60000,
+      "free": {
+        "notes": "No published rate limit. Measured 2026-12-26 23:53 IST: eight back-to-back requests all answered 200 in 0.1-0.4 s. It advertises 2,186 model ids, but every id tried (llama3.1-8B, @cf/meta/llama-3.1-8b-instruct, gpt-4o-mini, google/gemini-4-hydrogen) was executed by llama3.1-8B through a worker it calls CJ2API, so only that id is listed here rather than the whole catalogue."
+      },
+      "notes": "No account, no key: authentication is switched off on the gateway, and its own page says to type any dummy word if a client insists on a key. A zero-key relay of relays: it fans a request across fifteen free clusters and returns the fastest answer, naming cj2api, kilo, llm7, g4f.space, g4f.dev, cloudflare, apifreeai, ovh, airforce, pollinations and ai-horde as the sources. Prompts therefore pass through more than one stranger, and the answer comes from a small model whatever id was asked for. Fast and reliable so far, but send nothing private.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "murakumo",
+      "label": "murakumo",
+      "base_url": "https://api.murakumo.cloud/v1/chat/completions",
+      "model": "qwen4-35b-a3b",
+      "models": [
+        "qwen4-35b-a3b"
+      ],
+      "priority": 18,
+      "timeout_ms": 120000,
+      "free": {
+        "notes": "No published request cap: the operator says the free capacity is donated and an unauthenticated request is the supported way to use it. Measured 2026-12-26 23:54 IST: three real completions on qwen4-35b-a3b, 5-6 s each, plus a stream that opens with a `: splash-keepalive` comment line. Its `murakumo/free` id (mishima) answered 502 destination_unavailable all evening, so only qwen4-35b-a3b is listed; /v1/models is the place to look for others as they come back."
+      },
+      "notes": "No account, no card, no key. A small owned fleet run by Awai Network LLC; /v1/models publishes measured decode rate and slot counts per model, and a full service answers 429 instead of queueing silently. qwen4-35b-a3b has a 16K context. Free-lane traffic can be served on community-run nodes, so a third-party host operator can read prompts: treat it as public.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    },
+    {
+      "tier": "permanent",
+      "keyless": true,
+      "kind": "cloud",
+      "id": "jarvisclaw",
+      "label": "JarvisClaw",
+      "base_url": "https://api.jarvisclaw.ai/v1/chat/completions",
+      "model": "auto/free",
+      "models": [
+        "auto/free"
+      ],
+      "priority": 19,
+      "timeout_ms": 60000,
+      "free": {
+        "notes": "No published number: the operator says free calls are rate limited per IP in gateway calls per minute, and that the free pool is shared. Measured 2026-12-26 23:58 IST: nine real completions with no credential (three single calls and six back to back, all 200), plus a stream. auto/free picks its own model per call - glm-4-flash, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning and nvidia/nemotron-3-super-120b all came back from the same id, so the model that answered is named in the response."
+      },
+      "notes": "No account, no key, no wallet: a bare POST with model auto/free is not billed. Any other model id answers 402 with a USDC price quote that has to be signed with a Base or Solana wallet, which Fusion never does - so only auto/free is listed. /v1/models needs a token, so the pool cannot be enumerated from here; the response names whichever open-weight model served the call. A pay-per-call marketplace with a free lane, so treat prompts as public.",
+      "verified_at": "2026-12-26",
+      "last_check": {
+        "at": "2026-12-26T18:29:08.602Z",
+        "status": 200,
+        "answered": true
+      }
+    }
+  ]
+}

@@ -1715,7 +1715,17 @@
    "https://github.com/FishBottle7/opencode2dsh",
    "https://github.com/jasonxu114514/opencode2api",
    "https://github.com/yu-wenchao/dsh-opencode-free-models",
-   "https://github.com/huermi/dsh-deepseek-web-adapter (DeepSeek 网页版 как бесплатный провайдер для DSH)"
+   "https://github.com/huermi/dsh-deepseek-web-adapter (DeepSeek 网页版 как бесплатный провайдер для DSH)",
+   "https://github.com/ShreyanDasINFG/LLM-Fusion + providers.json (74 провайдера, 16 keyless, machine-readable, verification script)",
+   "https://github.com/ShreyanDasINFG/LLM-Fusion/blob/main/providers.json",
+   "https://github.com/ClawLabsAI/free-ai-models",
+   "https://github.com/lifejx/free-llm-api-list",
+   "https://github.com/panxunying/ai-coding-welfare",
+   "https://github.com/wynx1123/ai-welfare-hub",
+   "https://github.com/1sh1ro/ai-api-zhongzhuan",
+   "https://github.com/tokenforfree/free-llm",
+   "https://www.grexlabs.in/api/v1 (auto:free)",
+   "https://itsfree.ai/"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -2351,5 +2361,126 @@
    "our_test": "POST /chat/completions с канонической сессией, stream=true, tools=[bash,read] → 429 FreeUsageLimitError (Retry-After 3777) на zen/v1, inference/openai/v1 и zen/v1/responses",
    "other_models": "в каталоге 144 записи; бесплатные — только 3 (big-pickle, mimo-v2.6-flash-free, deepseek-v4.1-flash-free); остальные платные (claude/gpt/gemini) и требуют настоящий ключ"
   }
- }
+ },
+ "keyless_routes_from_llm_fusion_2026_12_31": [
+  {
+   "id": "free.ai",
+   "base": "https://api.free.ai/v1",
+   "models": 14,
+   "verified": [
+    "mistral",
+    "qwen3-coder",
+    "auto-coding",
+    "qwen3-8b"
+   ],
+   "note": "200 OK, но ВСЕ id выполняются на Qwen/Qwen3-30B-A3B-Instruct (в ответе поле model). 14 id: auto, auto-coding, auto-reasoning, auto-fast, auto-chat, qwen7b, qwen3-8b, qwen-coder, qwen3-coder, mistral, qwen-vl, qwen25-vl, deepseek-r1, deepseek-r1-7b. Бюджет ~6000 токенов/сутки на IP."
+  },
+  {
+   "id": "flm",
+   "base": "https://flm.stonech.at/v1",
+   "models": 1,
+   "verified": [
+    "auto"
+   ],
+   "note": "200 OK. 60 req/min, 20 000/сутки, 10M токенов/сутки (GET /limits), community-run, логи читаются."
+  },
+  {
+   "id": "apisfreellm",
+   "base": "https://api.apisfreellm.com/v1",
+   "models": 1,
+   "verified": [
+    "free-ai"
+   ],
+   "note": "200 OK. 10 000 запросов или 10M токенов в сутки на IP; 1 req/s; одна размещённая 35B."
+  },
+  {
+   "id": "omni-hub",
+   "base": "https://omni-hub-api.vercel.app/v1",
+   "models": 2224,
+   "verified": [
+    "llama3.1-8B",
+    "auto"
+   ],
+   "note": "200 OK; в каталоге 2224 id (cloudflare/@cf/*, airforce/*, claude/gpt/gemini и т.д.), но фактически всегда исполняет llama3.1-8B (или free-ai) — отвечает поле executed_model/provider. Релеит 15 кластеров."
+  },
+  {
+   "id": "murakumo",
+   "base": "https://api.murakumo.cloud/v1",
+   "models": 12,
+   "verified": [
+    "qwen4-35b-a3b"
+   ],
+   "note": "200 OK на qwen4-35b-a3b; qwen3.8-27b-uncensored — таймаут 60s; murakumo/free — 502 mishima_unreachable; qwen3-vl-2b-instruct — 503 fleet_capacity_unavailable. Community-ноды могут видеть промпты."
+  },
+  {
+   "id": "jarvisclaw",
+   "base": "https://api.jarvisclaw.ai/v1",
+   "models": "n/a (/models 401)",
+   "verified": [
+    "auto/free"
+   ],
+   "note": "200 OK, но исполняет glm-4-flash (в ответе model=glm-4-flash). Остальные id — за USDC."
+  },
+  {
+   "id": "vireonix",
+   "base": "https://vireonix.ai/v1",
+   "models": "—",
+   "verified": [],
+   "note": "502 'temporarily unavailable' на момент проверки; заявлено 20M input tokens/час на IP, auto only"
+  },
+  {
+   "id": "grexlabs",
+   "base": "https://www.grexlabs.in/api/v1",
+   "models": "—",
+   "verified": [],
+   "note": "403 Cloudflare 'Just a moment'; заявлено 20 req/10s, 60/min, 100/day на IP, auto:free"
+  },
+  {
+   "id": "vlmrun",
+   "base": "https://gateway.vlm.run/openai",
+   "models": "—",
+   "verified": [],
+   "note": "403 Forbidden с нашего IP; по докам 10/min, 30/hr, 100/day анонимно"
+  },
+  {
+   "id": "tensornet",
+   "base": "https://api.tensornet.app/v1",
+   "models": 1,
+   "verified": [
+    "qwen/qwen3-14b"
+   ],
+   "note": "первый запрос 200, затем 429 'All free requests of today are used up' — дневной лимит на IP; 6/min 2 concurrent"
+  },
+  {
+   "id": "local runtimes",
+   "base": "ollama/lmstudio/llama.cpp/vLLM localhost",
+   "note": "в providers.json LLM-Fusion есть: ollama 127.0.0.1:11434, lmstudio 127.0.0.1:1234, llamacpp 127.0.0.1:8080, vllm — бесплатно, но нужна своя машина"
+  }
+ ],
+ "new_cn_relays_2026_12_31": [
+  {
+   "name": "Impact Relay",
+   "base": "https://impact-relay.com/v1",
+   "models": 48,
+   "status": "/models 200 (gpt-6.x, claude-opus-5-6, gemini-4-*, grok-4.7, glm-5.3-abliterated, kimi-k3.1-pro-abliterated...), чат 401 'Present a live Impact API key'"
+  },
+  {
+   "name": "apikey.fun",
+   "base": "https://apikey.fun/api/v1",
+   "status": "404 на /models; /pricing/groups 200 (см. сайт)"
+  },
+  {
+   "name": "vsllm.cc, kuaipao.ai, api.cocoapi.top, api.honglin.asia, api.aizzz.xyz, znbcode.com, api.12zx.net, teamorouter.com, redapi.vip, api.linktoagi.com, primerelay.online, beeapi.ai, llmlux.com, ai.huaibao.top, x666.me, www.fastaitoken.com, sub.omniai.cc, matrix.mzsjai.com, hezu.ink, api.yhlxj.ai, docode.cc, anyrouter.top, agentrouter.org, velunqi.asia, nova.vcrauo.com, api456.me, api.jiuzhan.top, xingchiapi.com, go.toter.me, ai.dahanxingbang.dpdns.org, free.camila.qzz.io",
+   "status": "401 Invalid token / API_KEY_REQUIRED (New API / One API панели с бесплатной группой после регистрации)"
+  },
+  {
+   "name": "openminds.one",
+   "base": "https://openminds.one/v1",
+   "status": "503 'openminds 暂停服务中, вернётся в начале следующего месяца'"
+  },
+  {
+   "name": "www.zerouter.ai, mirasim.ai, muyuan.do, www.cun.ai, www.12zx.net",
+   "status": "/v1 404 (Next.js/nginx, API-база не /v1)"
+  }
+ ]
 }
