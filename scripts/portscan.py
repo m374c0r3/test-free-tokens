@@ -1,6 +1,8 @@
 import json, urllib.request, concurrent.futures
 
-ips = [l.strip() for l in open('/tmp/freeai/ips3.txt') if l.strip()]
+import os
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ips = [l.strip() for l in open(os.path.join(BASE, 'data', 'shodan_ips.txt')) if l.strip()]
 
 def probe(ip, port):
     for scheme in ("http", "https"):
