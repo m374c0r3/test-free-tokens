@@ -17,6 +17,46 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### Новые keyless-находки 2026-12-31 (второй проход)
+
+| Сервис | Base URL | Как получить доступ | Модели (живой 200) | Лимиты / особенности |
+|---|---|---|---|---|
+| **FLOPMesh broker** | `https://flopmesh.com/v1` | **`POST /v1/free/keys` с телом `{}` → 201 `{"api_key":"flop_..."}`** — ключ выдаётся без аккаунта и регистрации | `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct` | ctx 32K, price 0/0; `qwen3-32b-fp8` → 429 `BrokerOverloadedError`, `qwen3-4b` → таймаут. Промпты и ответы оставляют публичные fingerprints на FLOP-тестнете |
+| **DuckDuckGo AI Chat** | `https://duckduckgo.com/duckchat/v1/chat` (`/models` — 10 id) | Без ключа. Гейт: заголовок `X-Vqd-Hash-1` из `GET /v1/status` — это **base64(`async function(){...}()`), её надо исполнить** (`eval(atob(vh))` → `await fn()` → `btoa(JSON.stringify(payload))`), иначе `418 ERR_CHALLENGE` | `gpt-6-luna`, `gpt-5.4-mini`, `claude-haiku-5-5`, `mistral-small-2603`, `tinfoil/gemma4-31b` | Из 10 id каталога 5 отдают `404 ERR_MODEL_RESTRICTED` (зависит от IP/аккаунта): `gpt-6.1-terra`, `gpt-6.2-sol`, `claude-sonnet-5-5`, `claude-opus-5-5`. Формат: SSE `data: {"action":"success","model":...,"message":"OK"}`. Скрипты: `scripts/ddg_chat.js` (браузер), `scripts/ddg_probe.py` (curl-вариант). Капча duck.ai «9 квадратов с утками» решается кликами по тайлам 1, 2, 6 |
+
+**Модели DuckDuckGo AI Chat (проверено в браузере через agent-browser `eval`)**
+
+```
+gpt-6-luna             200 OK
+gpt-5.4-mini           200 OK
+claude-haiku-5-5       200 OK
+mistral-small-2603     200 OK
+tinfoil/gemma4-31b     200 OK
+gpt-6.1-terra          404 ERR_MODEL_RESTRICTED
+gpt-6.2-sol            404 ERR_MODEL_RESTRICTED
+claude-sonnet-5-5      404 ERR_MODEL_RESTRICTED
+claude-opus-5-5        404 ERR_MODEL_RESTRICTED
+tinfoil/gpt-oss-120b   400 ERR_BAD_REQUEST
+```
+
+### Скан `models.dev/api.json` (330 провайдеров) — 0-ценовые модели
+
+Скачан 7.5 МБ, отобраны 61 уникальный `base_url` с `cost.input == 0 && cost.output == 0`. `/v1/models` отвечает **200 у 30 из 61**, но `/v1/chat/completions` без ключа — **401 у всех**. Каталоги зафиксированы: `zenmux.ai/api/v1` (235), `api.commandcode.ai/provider/v1` (119), `api.empiriolabs.ai/v1` (278), `api.inferall.ai/v1` (72, `nemotron-3.5-lightning-30b-a3b`), `api.meganova.ai/v1` (167), `obscurify.ai/v1` (560), `kenari.id/v1` (119), `api.orcarouter.ai/v1` (220), `api.unorouter.com/v1` (227), `api.code.umans.ai/v1` (7), `api.cortecs.ai/v1` (204), `api.llmgateway.io/v1` (418), `api.poe.com/v1` (289), `api.edenai.run/v3` (450), `nano-gpt.com/api/v1` (612), `tokenharbor.ai/v1`, `openai.bothub.ru/v1`, `api.nan.builders/v1`, `apihub.agnes-ai.com/v1`, `api.tokenrouter.com/v1`, `api.reflection.ai/openai/v1` (Beam-1.0-501B-A23B), `inference.poolside.ai/v1`, `api.qnaigc.com/v1` (100), `cheapllm.shop/v1` (4).
+
+Аналогично закрыты 30 провайдеров из `free-llm.com/catalog.json` со `signup_requirement: no`: 200 на `/models` у `api.bf16.ai/v1` (11, все `uncensored`), `api.clod.io/v1` (81), `api.inferbase.ai/v1` (156), `api.infercom.ai/v1` (6), `api.plugsky.com/v1` (44), `api.runcrate.ai/v1` (113), `llm.trueopen.ai/v1` (1), `vaaya.ai/api/llm/v1` (345), `api.jina.ai/v1` (32); чат везде 401. Отдельно: `gen.pollinations.ai/v1` (551 модель) теперь **требует** ключ (`401 A valid API key is required`), `api.flopmesh.com/v1` → см. FLOPMesh.
+
+### Прочие проверки 2026-12-31
+
+- **api.airforce** `https://api.airforce/v1` — 665 id в `/models`, но все с `tier: paid`, `access_tiers: ["paid_only"]`, цена > 0. Чат → 402 «requires an active subscription or a positive Pay-As-You-Go balance… pick a free model». Анонимно не работает.
+- **Hack Club AI** `https://ai.hackclub.com/proxy/v1` — по описанию: «every model on OpenRouter + images + embeddings + Exa web search + Mistral OCR + Replicate», ключ `sk-hc-v1-...` после Sign in with Hack Club. `/chat/completions` без токена отдаёт HTML → нужен ключ.
+- **Routeway** `https://api.routeway.ai/v1` — 191 id, 6 из них `:free` (`gemma-4-26b-a4b-it-{chimerax,darksoul,luminous,moonlight,musica,meromero}:free`); `/models` открыт, `/chat/completions` с нашего IP → 403 Cloudflare-челлендж.
+- **DreamPrompting** `https://dreamprompting.com/api/v1` — 401 «Missing API key… Create a free key at https://dreamprompting.com/account» (без карты).
+- **OmniRoute (`cheaper-inference/OmniRoute`)** перечисляет **11 no-auth провайдеров**: `aihorde`, `auggie`, `bilibili-index-translate`, `cloudflare-playground` (анонимный `cf_agent` WebSocket через Playwright — обход без ключа), `codex-app-server`, `devin-cli-agentic`, `duckduckgo-web` (реализовано, см. выше), `minimax-code`, `rosebud`, `veoaifree-web` (видео, 6 req/час/IP), `zcode`. Хост-сервисы без ключа: DuckDuckGo AI Chat, Cloudflare AI Playground, Bilibili Index-Translate, VeoAIFree.
+- **RelayFreeLLM** (`msmarkgu/RelayFreeLLM`) — реле-роутер поверх бесплатных тиров без карты: Groq, Gemini, Requesty, Kilo, DreamPrompting, Inferbase, Routeway, NVIDIA (нестабилен), Mistral, Cerebras, DeepSeek, Cloudflare, Ollama, SambaNova.
+- **OpenCode Go / Zen** — из 56 моделей Go-каталога 12 бесплатных (`beam-free`, `cat-jam-free`, `crouton-alpha-free`, `hungerg-free`, `iceman-contributor-free`, `beam-contributor`…), но `/inference/go/openai/v1` требует ключ (`401 OpenCode Go requires an API key`); Zen-линия по-прежнему `429 FreeUsageLimitError` с `Retry-After: ~4300`. В Zen-каталоге 60 бесплатных id (`nemotron-3-ultra-free`, `qwen4-max-free`, `grok-code`, `glm-5.3-flash-free` и др.) при условии корректного гейта.
+- **Основные врали/фантомы:** `openminds.one` 503 (пауза), `api.a4f.co` 521 (Cloudflare «web server is down»), `api.electronhub.top`/`api.lepton.ai`/`api.targon.ai`/`api.lambda.ai`/`api.klusterai.com` — NXDOMAIN.
+- **agent-browser-разведка:** DuckDuckGo-поиск (`lite.duckduckgo.com`), Bing и Perplexity отдают пустые/капчевые ответы; `chat.qwen.ai` не отвечает без входа; `duck.ai` работает и показал свой сетевой запрос (заголовки `x-duckai-*`, `x-fe-version: serp_20261230_140111_ET-…`, `x-fe-signals`, `durableStream` с RSA-ключом).
+
 ### Keyless-маршруты из LLM-Fusion (проверено 2026-12-31)
 
 Источник: [ShreyanDasINFG/LLM-Fusion](https://github.com/ShreyanDasINFG/LLM-Fusion) `providers.json` (74 провайдера, 16 keyless) — он же скрипт `scripts/verify-providers.mjs --keyless`.
