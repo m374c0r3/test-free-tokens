@@ -877,7 +877,11 @@
    "https://github.com/kiwigeorgemini/checkin-garden (21 китайский 公益站, data/sites.json)",
    "https://github.com/haha0510/llm-api-public-stations",
    "https://github.com/HughPython/free-llm-api-cn",
-   "https://github.com/jtig37/free-llm-api-resources (актуальный форк cheahjs)"
+   "https://github.com/jtig37/free-llm-api-resources (актуальный форк cheahjs)",
+   "https://free-llm.com/provider/<slug> — по каждому провайдеру лимиты и base_url",
+   "https://kiwigeorgemini.github.io/checkin-garden/data/sites.json",
+   "https://github.com/pokaboi09-stack/free-llm-api-endpoints-2026",
+   "https://github.com/xyzs996/free-llm-api (13 permanent free tiers, sources reviewed 2026-08-22)"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -987,6 +991,195 @@
   {
    "base": "https://free.camila.qzz.io/v1",
    "note": "New API панель,免注册直用 по описанию, но /v1/models -> 401 Invalid token"
+  },
+  {
+   "base": "https://gateway.vlm.run/v1/openai",
+   "note": "по документации анонимно 10/min, 30/hr, 100/day per IP (qwen/qwen3.8-27b, google/gemma4-26b-a4b-it); с нашего IP 403 Forbidden (гео/Cloudflare) — проверить из другой сети"
+  },
+  {
+   "base": "https://api.tensornet.app/v1",
+   "models": 1,
+   "note": "qwen/qwen3-14b; первый запрос прошёл (200), затем 429 'All free requests of today are used up' — общий дневной лимит на IP"
+  },
+  {
+   "base": "https://llm.trueopen.ai/v1",
+   "models": 1,
+   "note": "huihui-qwen3.8-27b-abliterated; каталог публичный, чат 401 Bearer sk-..."
+  },
+  {
+   "base": "https://droprouter.com/v1",
+   "models": 732,
+   "note": "каталог публичный (gpt-oss-120b, glm-5.3-flash-uncensored, ...), чат 401 'Use a DropRouter API key'"
+  },
+  {
+   "base": "https://router.inference.ai.exchange/v1",
+   "models": 750,
+   "note": "architect.free в каталоге; 50 req/day на zero-priced offers; чат 401"
+  },
+  {
+   "base": "https://api.aethercomputee.com/v1",
+   "models": 6,
+   "note": "5 RPM/5 concurrent, 5M tokens/day вручную в консоли; чат 401"
+  },
+  {
+   "base": "https://api.meganova.ai/v1",
+   "models": 167,
+   "note": "tier1 free 20-200 RPM; чат 401"
+  },
+  {
+   "base": "https://models.mixlayer.ai/v1",
+   "models": 7,
+   "note": "есть qwen/qwen3.5-4b-free; чат 401"
+  },
+  {
+   "base": "https://api.poixe.com/v1",
+   "models": 188,
+   "note": "large-model group 2 RPM; чат 400 'Incorrect API key'"
+  },
+  {
+   "base": "https://uncensoredlabs.dev/v1",
+   "models": 11,
+   "note": "free models 10 RPM, 1-2 concurrent; чат 401"
+  },
+  {
+   "base": "https://inference-api.nousresearch.com/v1",
+   "models": 436,
+   "note": "Nous Portal (card required); чат 400 Unknown model без ключа"
+  },
+  {
+   "base": "https://api.sarvam.ai/v1",
+   "models": 2,
+   "note": "sarvam-105b; 60 RPM free, phone verification; чат 403"
+  },
+  {
+   "base": "https://api.hackrouter.ai/v1",
+   "models": 7,
+   "note": "glm-5.3-flash, deepseek-v4.1-flash, ...; чат 401"
+  },
+  {
+   "base": "https://api.antirefusal.com/v1",
+   "note": "New API, 60 req/60s анонимно по описанию каталога; /v1/models 401 Invalid token"
+  },
+  {
+   "base": "https://api.tokenlab.amd.com/v1, https://ai-gateway.edgeone.link/v1, https://inference.baseten.co/v1, https://droprouter.com/v1, https://getheli.ru/v1, https://tokenharbor.ai/v1, https://api.simplellm.eu/v1, https://api.liquid.ai/openai/v1, https://api.coze.com/v1, https://dashscope-intl.aliyuncs.com/api/v1, https://ark.cn-beijing.volces.com/api/v3, https://api.scaleway.ai/v1, https://api.fireworks.ai/inference/v1, https://api.hpc-ai.com/inference/v1, https://api.bytez.com/models/v2/openai/v1, https://api.sailresearch.com/v1, https://api.baichuan-ai.com/v1, https://raon-api.krafton.ai/v1, https://inferaft.com/v1, https://api.builditomi.com/v1, https://api.inola.ai/v1/infer, https://maas-api.antdigital.com/v1 (TLS timeout)",
+   "note": "401/404/403 без ключа"
+  }
+ ],
+ "cn_gongyi_stations_2026_12_31": [
+  {
+   "name": "TokenForge",
+   "base": "https://tokenforge.ai.studio/v1",
+   "status": "models 200, chat 401 key required",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6-sol",
+    "gpt-6-astra",
+    "glm-5.3",
+    "deepseek-v4-flash",
+    "deepseek-v4-pro",
+    "claude-opus-5",
+    "qwen3.8-max",
+    "claude-fable-5.1",
+    "claude-sonnet-5.5",
+    "kimi-k3"
+   ]
+  },
+  {
+   "name": "AgentRouter",
+   "base": "https://agentrouter.org/v1",
+   "status": "401 unauthorized client detected",
+   "note": "$25/day check-in, GitHub/LinuxDO signup, $100 bonus"
+  },
+  {
+   "name": "jianzhile.vip",
+   "base": "https://jianzhile.vip/v1",
+   "status": "401 New API invalid token"
+  },
+  {
+   "name": "huancheng",
+   "base": "https://api.hcnsec.cn/v1",
+   "status": "522 Cloudflare origin down"
+  },
+  {
+   "name": "dahan",
+   "base": "https://ai.dahanxingbang.dpdns.org/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "kemeng",
+   "base": "https://api456.me/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "jiuzhan",
+   "base": "https://api.jiuzhan.top/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "xingchi",
+   "base": "https://xingchiapi.com/v1",
+   "status": "401 API_KEY_REQUIRED"
+  },
+  {
+   "name": "xiaon",
+   "base": "https://go.toter.me/v1",
+   "status": "401 key required (肖恩AI)"
+  },
+  {
+   "name": "nova",
+   "base": "https://nova.vcrauo.com/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "docode",
+   "base": "https://docode.cc/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "aiaiai",
+   "base": "https://api.aiaiai001.com/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "dawcode",
+   "base": "https://dawclaudecode.com/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "anyrouter",
+   "base": "https://anyrouter.top/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "velunqi",
+   "base": "https://velunqi.asia/v1",
+   "status": "401 invalid token"
+  },
+  {
+   "name": "camila",
+   "base": "https://free.camila.qzz.io/v1",
+   "status": "401 invalid token; описан как 免注册直用, 11 моделей 0-倍率"
+  },
+  {
+   "name": "seekai",
+   "base": "https://seekai.cc/v1",
+   "status": "526 invalid SSL",
+   "note": "$200/day check-in"
+  },
+  {
+   "name": "mrouter",
+   "base": "https://mrouter.cn/v1",
+   "status": "TLS hostname mismatch"
+  },
+  {
+   "name": "omniai",
+   "base": "https://omniai.cc/v1",
+   "status": "301 redirect"
+  },
+  {
+   "name": "uncensored-llm.sbs",
+   "base": "https://uncensored-llm.sbs/v1",
+   "status": "DNS не резолвится"
   }
  ]
 }

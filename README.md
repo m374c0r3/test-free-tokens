@@ -63,7 +63,28 @@
 | `https://router.huggingface.co/v1` | 108 | нужен HF-токен |
 | `https://api.freeaiapikey.com/v1` | 14 | 401 `Bearer sk-xxx` |
 | `https://aiapi-pro.com/v1` | 112 | `glm-4.7-flash` и др., чат 401 |
-| `https://apihub.agnes-ai.com/v1`, `https://ai.bbs.lc/v1` (免费 group), `https://api.chatanywhere.tech/v1`, `https://www.dxnt.com/v1`, `https://chat.intern-ai.org.cn/api/v1`, `https://token.sensenova.cn/v1`, `https://spark-api-open.xf-yun.com/v1`, `https://api.cohere.ai/compatibility/v1`, `https://free.camila.qzz.io/v1` (New API, 免注册直用 in CN-панели) | — | 401 без ключа |
+| `https://gateway.vlm.run/v1/openai` | — | по докам анонимно 10/min, 30/hr, 100/day на IP (`qwen/qwen3.8-27b`, `google/gemma4-26b-a4b-it`); с нашего IP 403 от Cloudflare — проверить из другой сети |
+| `https://api.tensornet.app/v1` | 1 | `qwen/qwen3-14b`, 6 RPM / 2 concurrent; первый запрос 200, затем `429 All free requests of today are used up` (дневной лимит на IP) |
+| `https://droprouter.com/v1` | 732 | каталог публичный (`gpt-oss-120b`, `glm-5.3-flash-uncensored`, …), чат 401 |
+| `https://router.inference.ai.exchange/v1` | 750 | `architect.free` в каталоге, 50 req/day на zero-priced offers, чат 401 |
+| `https://api.meganova.ai/v1` | 167 | tier1 free 20–200 RPM, чат 401 |
+| `https://api.poixe.com/v1` | 188 | large-model group 2 RPM, чат 400 без ключа |
+| `https://inference-api.nousresearch.com/v1` | 436 | Nous Portal (нужна карта) |
+| `https://api.aethercomputee.com/v1` (6), `https://models.mixlayer.ai/v1` (7, `qwen/qwen3.5-4b-free`), `https://uncensoredlabs.dev/v1` (11, 10 RPM), `https://api.hackrouter.ai/v1` (7), `https://llm.trueopen.ai/v1` (1), `https://api.sarvam.ai/v1` (2, 60 RPM), `https://api.antirefusal.com/v1` | — | каталог публичный, чат 401/403 |
+| `https://apihub.agnes-ai.com/v1`, `https://ai.bbs.lc/v1` (免费 group), `https://api.chatanywhere.tech/v1`, `https://www.dxnt.com/v1`, `https://chat.intern-ai.org.cn/api/v1`, `https://token.sensenova.cn/v1`, `https://spark-api-open.xf-yun.com/v1`, `https://api.cohere.ai/compatibility/v1`, `https://free.camila.qzz.io/v1` (New API, 免注册直用 in CN-панели), `https://api.tokenlab.amd.com/v1`, `https://ai-gateway.edgeone.link/v1`, `https://inference.baseten.co/v1`, `https://getheli.ru/v1`, `https://tokenharbor.ai/v1`, `https://api.simplellm.eu/v1`, `https://api.liquid.ai/openai/v1`, `https://api.coze.com/v1`, `https://dashscope-intl.aliyuncs.com/api/v1`, `https://ark.cn-beijing.volces.com/api/v3`, `https://api.scaleway.ai/v1`, `https://api.fireworks.ai/inference/v1`, `https://api.hpc-ai.com/inference/v1`, `https://api.bytez.com/models/v2/openai/v1`, `https://api.sailresearch.com/v1`, `https://api.baichuan-ai.com/v1`, `https://raon-api.krafton.ai/v1`, `https://inferaft.com/v1`, `https://api.builditomi.com/v1`, `https://api.inola.ai/v1/infer` | — | 401/404/403 без ключа |
+
+### Китайские 公益站 (бесплатные прокси-станции, чек-ин/регистрация) — проверено 2026-12-31
+| Станция | Base URL | Статус | Модели/условия |
+|---|---|---|---|
+| TokenForge | `https://tokenforge.ai.studio/v1` | `/models` 200, чат 401 `Send a TokenForge key` | 11: `claude-opus-5.5`, `gpt-6-sol`, `gpt-6-astra`, `glm-5.3`, `deepseek-v4-flash/pro`, `qwen3.8-max`, `kimi-k3`; бесплатный временной слот + чек-ин |
+| AgentRouter | `https://agentrouter.org/v1` | 401 `unauthorized client detected` | $25/день чек-ин, регистрация GitHub/LinuxDO, бонус $100 |
+| 简直了 `jianzhile.vip`, 幻城 `api.hcnsec.cn`, 大汉 `ai.dahanxingbang.dpdns.org`, 可萌 `api456.me`, 酒栈 `api.jiuzhan.top`, 星驰 `xingchiapi.com`, 肖恩 `go.toter.me`, Nova `nova.vcrauo.com`, DoCode `docode.cc`, AIAIAI `api.aiaiai001.com`, DawCode `dawclaudecode.com`, AnyRouter `anyrouter.top`, Velunqi `velunqi.asia`, Camila `free.camila.qzz.io` | `/v1` | 401 `Invalid token` (New API) — нужен ключ после регистрации/чек-ина | 11 «0-倍率» моделей у Camila; у остальных — ежедневный чек-ин от $0.01 до $25 |
+| SeekAI `seekai.cc` | `/v1` | 526 invalid SSL (Cloudflare origin down) | $200/день чек-ин |
+| Mrouter `mrouter.cn` | `/v1` | TLS hostname mismatch | 3 месяца Token Lite |
+| OmniAI `omniai.cc` | `/v1` | 301 redirect | бонус 1888 |
+| uncensored-llm.sbs | `/v1` | DNS не резолвится (из README pokaboi09-stack) | заявлен «no key, no signup» |
+
+Сводка по 21 станции: `https://kiwigeorgemini.github.io/checkin-garden/data/sites.json`.
 
 ## 3. Открытые порты с инференсом (Shodan, без авторизации)
 
