@@ -17,6 +17,17 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### OVH anonymous — уточнения каталога (проверено 2-м проходом)
+| Эндпоинт | Результат |
+|---|---|
+| `POST /v1/embeddings` `Qwen3-Embedding-8B` | 200, dim=4096 |
+| `POST /v1/embeddings` `bge-m3` | 200, dim=1024 |
+| `POST /v1/embeddings` `bge-multilingual-gemma2` | 200, dim=3584 |
+| `Qwen3Guard-Gen-8B`, `Qwen3Guard-Gen-0.6B` | 200, отвечают `Safety: Safe\nCategories: None` (готовый классификатор) |
+| `Olala-v1.0-summarise`, `Olala-v1.0-mini-7A1B`, `nemotron3-omni-30b` | 200, `content=None` + `reasoning` — нужен `max_tokens` побольше |
+| `Olala-v1.0-translate` | 400 `source_language field is required` — специализированный переводчик со схемой |
+| `clef-flash`, `solaria-3` | 404 `model_not_found` (есть только в листинге, в каталоге 33 записи — 2 фантома) |
+
 ### Хрупкие / с оговорками
 - **LLM7.io** `https://api.llm7.io/v1` — без ключа отвечает только turbo-пул; один запрос `gpt-oss:20b` прошёл (200), затем `429 free token allowance reached`. `gen.pollinations.ai` теперь требует ключ (401).
 - **BlockRun** free-модели часто отдают `429 Free model capacity exhausted` — это не поломка, а переполнение пула; повтор через пару секунд проходит.
@@ -87,6 +98,19 @@
 Сводка по 21 станции: `https://kiwigeorgemini.github.io/checkin-garden/data/sites.json`.
 
 ## 3. Открытые порты с инференсом (Shodan, без авторизации)
+
+### Третий проход: глубокий скан портов на найденных хостах (+31 эндпоинт)
+
+Проверено 35 дополнительных портов (`3001,3002,4000,5000,5001,7860,8001,8008,8081-8090,8188,8443,8888,9000,9001,9090,9200,10000,12345,11435,18789,1337,5002-5004,7777,6006`) на 12 лучших хостах. Схема повторяется — у каждого хоста не один порт, а целый набор:
+
+| Хост | Что открыто |
+|---|---|
+| `157.245.193.55`, `207.148.73.210`, `45.32.114.54` | `:3001`, `:4000`, `:9200` — те же пулы `gpt-6.x/claude/gemini` без ключа; `:5001` — koboldcpp (`MN-12B-Mag-Mell-R1`, `Llama-3.1-8B-Instruct`, `gemma-3-12b-it`); `:7860` — GGUF (`gemma-3-12b-it-Q4_K_M`, `Qwen2.5-14B`/`Qwen3-14B`) |
+| `192.12.16.116`, `192.12.198.19`, `192.12.199.68`, `192.12.201.208` | `:3001`, `:4000`, `:7860`, `:8888`, `:18789` — LiteLLM-пул (16 моделей) на **8 портах** на хост |
+| `95.216.194.135` | `:11435` — второй Ollama-демон (6 моделей) |
+| `217.77.11.55`, `84.247.153.104` | `:8188` — ещё один порт с теми же 6 моделями (итого 5 портов на хост) |
+
+Всего по трём проходам: **111 открытых `/v1` эндпоинтов**.
 
 ### Второй проход (2026-12-31, вечер): +104 IP, +53 эндпоинта, 42 с чатом 200 OK
 
