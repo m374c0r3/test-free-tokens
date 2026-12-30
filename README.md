@@ -88,6 +88,32 @@
 
 ## 3. Открытые порты с инференсом (Shodan, без авторизации)
 
+### Второй проход (2026-12-31, вечер): +104 IP, +53 эндпоинта, 42 с чатом 200 OK
+
+Поисковые запросы (по 10 результатов Shodan на запрос, всего 41 запрос): `ollama run/serve/api/docker/whisper/llama3/qwen/mistral/deepseek/gemma/phi/codellama`, `vllm`, `sglang`, `lmdeploy`, `text-generation-webui`, `koboldcpp`, `tabbyapi`, `xinfer`, `llama-server`, `llamacpp server`, `llama.cpp server`, `openai-compatible`, `chat completions`, `bearer token openai`, `ngrok ollama`, `gradio chat`, `streamlit ollama`, `localai api`, `huggingface inference`, `nvidia nim`, `gpt4free`, `openrouter proxy`, `new-api`, `one-api`, `new api relay`, `kimi api`, `qwen api`, `deepseek api`, `glm api` (total: llama-server 3468, llama.cpp server 1766, ollama api 205, chat completions 151, vllm 151, sglang 29, ollama docker 117).
+
+**Главные находки:**
+
+| Endpoint | Модели | Комментарий |
+|---|---|---|
+| `http://157.245.193.55:3000` | 61: `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6-sol`, `gpt-6-luna`, `gpt-5.6/5.5/5.4`, `gpt-oss-120b`, `gpt-4o`, `claude-opus-5-5`, `claude-opus-4-8`, `claude-sonnet-4-5`, `claude-haiku-4-5`, `gemini-4-neon`, `gemini-*`, embeddings | **полный платный пул без авторизации**; чат 200 на `claude-opus-4-8`, `gpt-6.2-astra`, `gemini-4-neon` |
+| `http://207.148.73.210:3000` | 58 (тот же пул) | подтверждено 200 на 3 топ-моделях |
+| `http://45.32.114.54:3000` | 63 (тот же пул) | подтверждено 200 на 3 топ-моделях |
+| `http://157.245.193.55:11434` | 21 Ollama: `llama3.3:70b`, `deepseek-v4-pro:cloud`, `glm-4-flash:cloud`, `glm-5.3:cloud`, `qwen3:72b`, `qwen3-coder:30b`, `gemma4:26b`, `gemma3:27b`, `deepseek-v3`, `deepseek-r1:7b`, `llama3.1-abliterated:8b`, `llama2-uncensored:7b`, `openhermes:7b`, `samantha-mistral:7b`, `dolphin-2.9-llama3:8b`, `nomic-embed-text`, `mxbai-embed-large`, `bge-m3` | **облачные `:cloud`-теги бесплатно через локальный демон** |
+| `http://207.148.73.210:11434` | 21: `llama3.3:70b`, `dolphin-mixtral:8x7b`, `deepseek-v4-pro:cloud`, `mistral-large-4:latest`, `qwen3.8-flash-next:latest`, `qwen3.6:27b`, `gemma4:31b`, `gemma4:26b`, `phi-4:14b`, `nous-hermes-2:34b`, `wizard-vicuna-uncensored:13b`, `llama2-uncensored:7b`, … | самый свежий набор моделей из Ollama-хостов |
+| `http://45.32.114.54:11434` | 17: `qwen3.8:27b`, `deepseek-v4.1-flash:cloud`, `deepseek-v3`, `gemma4:31b`, `gemma3:27b`, `qwen3.6:27b`, `deepseek-r1:8b`, `llama2-uncensored:7b`, … | — |
+| `http://35.207.127.37:11434`, `http://35.211.173.57:11434` | 7: `llama3.1:70b-instruct-q4_K_M`, `qwen2.5:72b`, `deepseek-r1:70b`, `mixtral:8x22b`, `codellama:34b`, `qwen2.5:0.5b`, `nomic-embed-text` | два хоста отдают одинаковый набор (один образ/кластер) |
+| `http://157.245.193.55:1234` (и `:8080`, `:8000`, `:7860`) | LM Studio: `qwen/qwen3-coder-30b`, `google/gemma-3-12b`, `microsoft/phi-4`, `deepseek/deepseek-r1-0528-qwen3-8b`, `qwen/qwen3-14b`, `openai/gpt-oss-20b`, `mistralai/devstral-small-2507`; `:8080` — `gpt-4`, `gpt-4o`, `whisper-1`, `stablediffusion`, `tts-1`, `text-embedding-ada-002`; `:8000` — `Qwen/Qwen3-32B-FP8`; `:7860` — `gemma-3-12b-it-Q4_K_M.gguf`, `Qwen3-14B-Q4_K_M.gguf` | 6 портов на хосте |
+| `http://207.148.73.210:1234/8080/8000/7860`, `http://45.32.114.54:1234/8080/8000/7860` | аналогичные наборы (`Qwen3-Coder-30B-A3B-Instruct-FP8`, TTS/STT/embedding-прокси) | 3 хоста с одинаковой схемой `3000/1234/8080/8000/7860` — вероятно один провайдерский шаблон |
+| `http://192.12.198.19:8000` (+8080, 7860) | 16 (LiteLLM): `claude-opus-4-6/4-7/4-8`, `gpt-5.2-pro`, `azure/gpt-5.5`, `gemini-2.5-pro` | **4-й инстанс** того же LiteLLM-прокси (было 3) |
+| `http://47.237.106.163:11434/1234/3000/443/5000/7860/8000/8080/8081/9000` | 2: `gpt-3.5-turbo-0613`, `gpt-4o-mini` | 401 `Invalid proxy server token` — нужен `sk-` ключ |
+| `http://106.53.174.38:8081` | — | `/v1/models` пусто |
+| `http://184.82.12.141:11434` | 3: `gemmacraft-qwen3:latest`, `gemma2:2b`, `qwen3:1.7b` | chat 200, content пустой (reasoning) |
+
+Итого по двум проходам: **80 открытых `/v1` эндпоинтов, 70+ с рабочим чатом**.
+
+### Первый проход (днём)
+
 Поиск: `https://www.shodan.io/search?query=ollama`, `?query=llm`, `?query=llama`,
 `?query=localai`, `?query=lm+studio`, `?query=llamacpp`, `?query=gguf`, `?query=chatgpt`
 (total: Ollama 483 хоста, llm 1538, llama 3548, localai 2999, llamacpp 995, gguf 290).
