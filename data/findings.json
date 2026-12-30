@@ -1,0 +1,899 @@
+{
+ "generated_at": "2026-12-31",
+ "no_auth_gateways": [
+  {
+   "name": "BlockRun free tier",
+   "base": "https://blockrun.ai/v1",
+   "models_free": 9,
+   "note": "no key, no wallet; 10 req/min and 100 req/hour per client; 402 = pay-per-call in USDC over x402",
+   "verified": [
+    "nvidia/nemotron-3-super-120b",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "nvidia/nemotron-3.5-lightning",
+    "nvidia/nemotron-3-ultra-550b",
+    "poolside/laguna-xs-2.1",
+    "nvidia/nemotron-3.5-bolt",
+    "nvidia/minimax-m3.1-flash"
+   ],
+   "unstable": [
+    "stepfun/step-5-preview",
+    "thinkingmachines/inkling-2-small"
+   ],
+   "status": "working (capacity 429s common)"
+  },
+  {
+   "name": "Kilo Gateway",
+   "base": "https://ai-gateway.kilo.ai/api/v1",
+   "models_free": 12,
+   "note": "no key; 200 req/hour per IP; kilo-auto/free router",
+   "verified": [
+    "~recursive/flint-v1.1:free",
+    "recursive/flint-v1.1:free",
+    "liquid/lfm-3-1.7b:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "kilo-auto/free",
+    "openrouter/free",
+    "upstage/solar-mini-4-5-free"
+   ],
+   "unstable": [
+    "prime-intellect/intellect-4:free",
+    "particle-ai/particle-1:free",
+    "nvidia/nemotron-3.5-super-vl:free (404)"
+   ],
+   "tools": true,
+   "status": "working"
+  },
+  {
+   "name": "Kilo Code API gateway (api.kilo.ai)",
+   "base": "https://api.kilo.ai/api/gateway",
+   "models_free": 19,
+   "note": "same free pool as ai-gateway.kilo.ai, exposed under api.kilo.ai/api/gateway; verified chat 200 with kilo-auto/free",
+   "verified": [
+    "kilo-auto/free"
+   ],
+   "tools": true,
+   "status": "working"
+  },
+  {
+   "name": "OVHcloud AI Endpoints (anonymous)",
+   "base": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+   "models_free": 33,
+   "note": "no key; 2 RPM per IP per model; EU hosted; free anonymous tier",
+   "verified": [
+    "gpt-oss-20b",
+    "DeepSeek-V4.1-Flash-1017",
+    "Mistral-Small-3.2-24B-Instruct-2506",
+    "Meta-Llama-3_3-70B-Instruct",
+    "Qwen3.8-27B",
+    "qwen3-vl-30b-a3b"
+   ],
+   "unstable": [],
+   "tools": true,
+   "status": "working (tight 2 RPM: 429 easy)"
+  },
+  {
+   "name": "AI Horde (oai gateway)",
+   "base": "https://oai.aihorde.net/v1",
+   "models_free": null,
+   "note": "anonymous key 0000000000 or no Authorization header; queues; OpenAI-compatible",
+   "verified": [
+    "Qwen/Qwen3.8-Flash-Next",
+    "Qwen/Qwen4-35B-A3B",
+    "koboldcpp/Qwen3.5-4B",
+    "koboldcpp/Qwen3-8B"
+   ],
+   "unstable": [
+    "koboldcpp/Qwen4-35B-A3B (503 no worker)",
+    "koboldcpp/gemma-4-31B-it-heretic (503)",
+    "MiMo-V2.6-Distill-Qwen-9B (404)"
+   ],
+   "tools": true,
+   "status": "working (queue 30-160s, 2 req/s limit)"
+  },
+  {
+   "name": "deRouter (anonymous default model)",
+   "base": "https://api.derouter.app/v1",
+   "models_free": "1 (default only)",
+   "note": "no key: omit model or use 'default'; 10 req/day + 6 RPM per IP shared; max 1024 tokens; GET /v1/anonymous shows remaining",
+   "verified": [
+    "default -> coder3101/gemma-4-31B-it-heretic-TEE",
+    "fallback -> cognitivecomputations/dolphin-mistral-24b-venice-edition"
+   ],
+   "tools": true,
+   "status": "working"
+  },
+  {
+   "name": "Bilibili Index-Translate",
+   "base": "https://index-translate.bilibili.com/v1",
+   "models_free": 11,
+   "note": "public API, no key; needs browser-like UA/Origin/Referer headers; translation models",
+   "verified": [
+    "Index-Translate-35B-A3B (translate 你好世界 -> Hello, world!)"
+   ],
+   "unstable": [
+    "chat/tool format requests return 400 or 412 without browser headers"
+   ],
+   "tools": false,
+   "status": "working"
+  },
+  {
+   "name": "Pollinations text",
+   "base": "https://text.pollinations.ai/openai",
+   "models_free": 1,
+   "note": "no key for classic text endpoint; anonymous tier model openai-fast; gen.pollinations.ai now needs a key",
+   "verified": [
+    "openai-fast (served as gpt-6-luna-classic)"
+   ],
+   "tools": "403 from region",
+   "status": "partially (tools 403)"
+  },
+  {
+   "name": "LLM7.io",
+   "base": "https://api.llm7.io/v1",
+   "models_free": "turbo only",
+   "note": "no key for turbo models; catalog rotates; free token allowance per day exhausted quickly",
+   "verified": [
+    "gpt-oss:20b (200 once, then 429 allowance reached)"
+   ],
+   "status": "flaky"
+  },
+  {
+   "name": "Pollinations gen (needs key)",
+   "base": "https://gen.pollinations.ai",
+   "models_free": 0,
+   "note": "401 without key",
+   "status": "needs key"
+  }
+ ],
+ "verified_models_free_no_key": [
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/nemotron-3-super-120b",
+   "ctx": 131072
+  },
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "ctx": 256000
+  },
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "ctx": 1000000
+  },
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/nemotron-3-ultra-550b",
+   "ctx": 1000000
+  },
+  {
+   "provider": "BlockRun",
+   "model": "poolside/laguna-xs-2.1",
+   "ctx": 131072
+  },
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/nemotron-3.5-bolt",
+   "ctx": 131072
+  },
+  {
+   "provider": "BlockRun",
+   "model": "nvidia/minimax-m3.1-flash",
+   "ctx": 1048576
+  },
+  {
+   "provider": "Kilo",
+   "model": "recursive/flint-v1.1:free",
+   "ctx": 262144
+  },
+  {
+   "provider": "Kilo",
+   "model": "liquid/lfm-3-1.7b:free",
+   "ctx": 262144
+  },
+  {
+   "provider": "Kilo",
+   "model": "kilo-auto/free",
+   "ctx": 256000
+  },
+  {
+   "provider": "Kilo",
+   "model": "openrouter/free",
+   "ctx": 200000
+  },
+  {
+   "provider": "Kilo",
+   "model": "upstage/solar-mini-4-5-free",
+   "ctx": 524288
+  },
+  {
+   "provider": "Kilo",
+   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "ctx": 256000
+  },
+  {
+   "provider": "OVH",
+   "model": "gpt-oss-20b",
+   "ctx": 131072
+  },
+  {
+   "provider": "OVH",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "ctx": 1048576
+  },
+  {
+   "provider": "OVH",
+   "model": "Mistral-Small-3.2-24B-Instruct-2506",
+   "ctx": 131072
+  },
+  {
+   "provider": "OVH",
+   "model": "Meta-Llama-3_3-70B-Instruct",
+   "ctx": 131072
+  },
+  {
+   "provider": "OVH",
+   "model": "Qwen3.8-27B",
+   "ctx": 262144
+  },
+  {
+   "provider": "OVH",
+   "model": "qwen3-vl-30b-a3b",
+   "ctx": 32768
+  },
+  {
+   "provider": "deRouter",
+   "model": "default (gemma-4-31B-it-heretic-TEE)",
+   "ctx": 131072
+  }
+ ],
+ "requires_key": [
+  {
+   "name": "NVIDIA NIM",
+   "base": "https://integrate.api.nvidia.com/v1",
+   "note": "free dev tier, nvapi- key, big catalog (models list is public)"
+  },
+  {
+   "name": "Z.AI",
+   "base": "https://api.z.ai/api/paas/v4",
+   "note": "GLM-4.7-Flash/4.5-Flash/4.6V-Flash free but key required"
+  },
+  {
+   "name": "Groq",
+   "base": "https://api.groq.com/openai/v1",
+   "note": "free plan 8k TPM/200k TPD, gsk_ key"
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "base": "https://api.cloudflare.com/client/v4/accounts/<id>/ai/v1",
+   "note": "10k Neurons/day"
+  },
+  {
+   "name": "Google AI Studio",
+   "base": "https://generativelanguage.googleapis.com/v1beta/openai/",
+   "note": "free tier per project"
+  },
+  {
+   "name": "OpenRouter",
+   "base": "https://openrouter.ai/api/v1",
+   "note": "14 :free models, 50 req/day free, 20 RPM"
+  },
+  {
+   "name": "ModelScope",
+   "base": "https://api-inference.modelscope.cn/v1",
+   "note": "daily points, Alibaba account"
+  },
+  {
+   "name": "SiliconFlow CN/COM",
+   "base": "https://api.siliconflow.cn/v1",
+   "note": "real-name verification for free models"
+  },
+  {
+   "name": "AMD Radeon Cloud Token Factory",
+   "base": "https://developer.amd.com.cn/radeon/api/v1",
+   "note": "login required"
+  },
+  {
+   "name": "freeinference.org",
+   "base": "https://freeinference.org/v1",
+   "note": "401 'Missing API key hyi-...' but /models is public"
+  },
+  {
+   "name": "Other gateways verified over 401/402 without key",
+   "base": "see table",
+   "note": "vercel ai-gateway, bazaarlink, beatapi, xkiro, crowllm, wireseal, routeway, moark, bf16, dahl, plugsky, kado, infercom, kiosapi, navy, opentyphoon, sea-lion, aionlabs, novita, hyperbolic, llm.kiwi, morphllm, anyapi, axforge, gonkabroker, inpherio, vaaya, clod"
+  }
+ ],
+ "open_ports_inference": [
+  {
+   "url": "http://109.122.240.146:8080",
+   "models_count": 1,
+   "models": [
+    "/models/Qwen2.5-Coder-14B-Instruct-Q4_K_M.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://13.196.174.68:11434",
+   "models_count": 3,
+   "models": [
+    "codellama:13b",
+    "qwen2.5:1.5b",
+    "openchat:7b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://13.213.35.234:11434",
+   "models_count": 5,
+   "models": [
+    "codellama:13b",
+    "openchat:7b",
+    "llama3:latest",
+    "deepseek-r1:latest",
+    "qwen2.5:1.5b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://15.160.192.89:11434",
+   "models_count": 4,
+   "models": [
+    "qwen2.5:1.5b",
+    "llama3:latest",
+    "openchat:7b",
+    "codellama:13b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://16.192.216.87:11434",
+   "models_count": 5,
+   "models": [
+    "openchat:7b",
+    "llama3:latest",
+    "codellama:13b",
+    "qwen2.5:1.5b",
+    "llama2:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://16.192.216.87:8000",
+   "models_count": 0,
+   "models": [],
+   "chat_ok": false,
+   "chat": "None"
+  },
+  {
+   "url": "http://16.27.150.88:11434",
+   "models_count": 4,
+   "models": [
+    "codellama:13b",
+    "openchat:7b",
+    "llama2:latest",
+    "deepseek-r1:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.16.116:8000",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.16.116:8080",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.16.116:7860",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.199.68:8000",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.199.68:8080",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.199.68:7860",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.201.208:8000",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.201.208:8080",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.12.201.208:7860",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.222.55.165:8081",
+   "models_count": 1,
+   "models": [
+    "pii-lfm25.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.48.80.108:8000",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.48.80.108:8080",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://192.48.80.108:7860",
+   "models_count": 16,
+   "models": [
+    "anthropic.claude-3-haiku-20240307-v1:0",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://217.77.11.55:11434",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://217.77.11.55:8000",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://217.77.11.55:1234",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://217.77.11.55:7860",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://3.114.7.114:11434",
+   "models_count": 4,
+   "models": [
+    "deepseek-r1:latest",
+    "llama3:latest",
+    "openchat:7b",
+    "llama2:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://3.114.7.114:1234",
+   "models_count": 11,
+   "models": [
+    "talent1b/claude-opus-5-6",
+    "talent1b/gpt-6.3-astra",
+    "talent1b/claude-opus-5-5",
+    "talent1b/claude-sonnet-5-6",
+    "talent1b/claude-fable-5-2",
+    "talent1b/claude-fable-5-1"
+   ],
+   "chat_ok": false,
+   "chat": "CHAT ERR 'Expecting value: line 20 column 1 (char 19)'"
+  },
+  {
+   "url": "http://43.157.226.37:11434",
+   "models_count": 5,
+   "models": [
+    "llama3.1:latest",
+    "mistral:latest",
+    "codellama:13b",
+    "phi3:latest",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 \"That's a good question. Could you give me a little more cont\""
+  },
+  {
+   "url": "http://47.44.83.125:8080",
+   "models_count": 1,
+   "models": [
+    "unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_M"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 ''"
+  },
+  {
+   "url": "http://49.50.117.65:8080",
+   "models_count": 1,
+   "models": [
+    "/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 ''"
+  },
+  {
+   "url": "http://50.80.155.26:8080",
+   "models_count": 1,
+   "models": [
+    "/home/bennett/models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://51.17.136.169:11434",
+   "models_count": 5,
+   "models": [
+    "qwen2.5:1.5b",
+    "openchat:7b",
+    "codellama:13b",
+    "deepseek-r1:latest",
+    "llama3:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://51.17.233.135:11434",
+   "models_count": 3,
+   "models": [
+    "llama3:latest",
+    "llama2:latest",
+    "openchat:7b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://54.74.182.62:11434",
+   "models_count": 3,
+   "models": [
+    "qwen2.5:1.5b",
+    "openchat:7b",
+    "llama3:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://56.228.34.255:11434",
+   "models_count": 4,
+   "models": [
+    "deepseek-r1:latest",
+    "qwen2.5:1.5b",
+    "openchat:7b",
+    "llama3:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://78.12.147.56:11434",
+   "models_count": 4,
+   "models": [
+    "openchat:7b",
+    "llama2:latest",
+    "qwen2.5:1.5b",
+    "deepseek-r1:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://78.14.118.60:11434",
+   "models_count": 3,
+   "models": [
+    "deepseek-r1:latest",
+    "llama3:latest",
+    "qwen2.5:1.5b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://84.247.153.104:11434",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://84.247.153.104:8000",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://84.247.153.104:1234",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://84.247.153.104:7860",
+   "models_count": 6,
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'I am here.'"
+  },
+  {
+   "url": "http://89.42.203.164:8080",
+   "models_count": 1,
+   "models": [
+    "/home/ai/models/Phi4/Phi-4-mini-instruct-Q8_0.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://95.216.194.135:11434",
+   "models_count": 19,
+   "models": [
+    "nemotron-3.5-bolt:e4b",
+    "gemma4:12b",
+    "nemotron-3.5-super:120b",
+    "qwen3.8:27b",
+    "nemotron-3-super:latest",
+    "gpt-oss:20b"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://95.216.194.135:8000",
+   "models_count": 1,
+   "models": [
+    "google/gemma-3-27b-it"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://95.216.194.135:1234",
+   "models_count": 1,
+   "models": [
+    "/root/.cache/huggingface/hub/models--ggml-org--gpt-oss-20b-GGUF/snapshots/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 'OK'"
+  },
+  {
+   "url": "http://95.216.194.135:3000",
+   "models_count": 1,
+   "models": [
+    "Qwen/Qwen3-32B"
+   ],
+   "chat_ok": true,
+   "chat": "CHAT 200 '<think>\\nThey ask for a specific output and nothing more. Jus'"
+  }
+ ],
+ "sources": {
+  "catalogs": [
+   "https://github.com/cheahjs/free-llm-api-resources",
+   "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
+   "https://github.com/Vaibhavs25/free-ai-apis-llm",
+   "https://github.com/KhairallahA/awesome-free-ai",
+   "https://github.com/mnfst/awesome-free-llm-apis",
+   "https://github.com/mvalentsev/awesome-free-ai-coding",
+   "https://github.com/RitOnchain/awesome-free-ai-apis"
+  ],
+  "recon": [
+   "https://www.shodan.io/search?query=ollama",
+   "https://internetdb.shodan.io/<ip>",
+   "https://leakix.net/",
+   "https://fofa.info/",
+   "https://www.zoomeye.org/"
+  ],
+  "distributed": [
+   "https://github.com/Haidra-Org/AI-Horde",
+   "https://github.com/bigscience-workshop/petals",
+   "https://github.com/learning-at-home/hivemind",
+   "https://github.com/opentensor/bittensor",
+   "https://github.com/gensyn-ai",
+   "https://github.com/golemfactory",
+   "https://github.com/akash-network",
+   "https://github.com/nosana-ci",
+   "https://github.com/nostr-protocol/nips/blob/master/90.md",
+   "https://github.com/libp2p",
+   "https://github.com/i2p/i2p.i2p",
+   "https://github.com/yggdrasil-network/yggdrasil-go",
+   "https://github.com/markqvist/Reticulum",
+   "https://github.com/exo-explore/exo",
+   "https://github.com/mudler/LocalAI",
+   "https://github.com/ggml-org/llama.cpp",
+   "https://github.com/LostRuins/koboldcpp"
+  ]
+ }
+}

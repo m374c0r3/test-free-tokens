@@ -1,0 +1,119 @@
+# test-free-tokens — рабочие бесплатные / анонимные инференсы
+
+Проверка выполнена 2026-12-31 (UTC+7) живыми запросами `POST /v1/chat/completions`
+с `"Reply with exactly: OK"`, `max_tokens=20..40`, без API-ключей.
+Сырые результаты: `data/findings.json`, `data/open_ports.txt`.
+
+## 1. Работают без ключа и без регистрации (проверено живым запросом)
+
+| Провайдер | Base URL | Лимиты | Проверенные модели (200 OK) |
+|---|---|---|---|
+| **BlockRun free** | `https://blockrun.ai/v1` | 10 req/min, 100 req/hour на клиента; 9 free-моделей; 402 = оплата по x402 USDC | `nvidia/nemotron-3-super-120b` (131K), `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` (256K), `nvidia/nemotron-3.5-lightning` (1M), `nvidia/nemotron-3-ultra-550b` (1M), `poolside/laguna-xs-2.1` (131K), `nvidia/nemotron-3.5-bolt` (131K, tools), `nvidia/minimax-m3.1-flash` (1M) |
+| **Kilo Gateway** | `https://ai-gateway.kilo.ai/api/v1` | 200 req/hour на IP; 12 free-моделей | `recursive/flint-v1.1:free` (262K), `liquid/lfm-3-1.7b:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `kilo-auto/free` (256K, **tools ✅**), `openrouter/free` (200K), `upstage/solar-mini-4-5-free` (524K, **tools ✅**), `~recursive/flint-latest:free` |
+| **Kilo Code gateway** | `https://api.kilo.ai/api/gateway` | тот же пул, что и выше | `kilo-auto/free` (200 OK) |
+| **OVHcloud AI Endpoints (anonymous)** | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | **2 RPM на IP на модель**, 33 модели в каталоге, EU | `gpt-oss-20b`, `DeepSeek-V4.1-Flash-1017` (1M), `Mistral-Small-3.2-24B-Instruct-2506`, `Meta-Llama-3_3-70B-Instruct`, `Qwen3.8-27B`, `qwen3-vl-30b-a3b` (vision), `Qwen3.6-27B`, `qwen3.6-35b-a3b`, `gemma-4-26b-a4b`, `nemotron3-nano-30b`, `Qwen3.5-9B`, `Qwen3.5-397B-A17B`, `Qwen2.5-VL-72B-Instruct`, `laguna-xs-2.1`, `nemotron3-omni-30b` |
+| **AI Horde (OpenAI-compatible)** | `https://oai.aihorde.net/v1` | анонимный ключ `0000000000` (или без заголовка); очередь 30–160 s; 2 req/s | `Qwen/Qwen3.8-Flash-Next` (128K, **tools ✅**), `Qwen/Qwen4-35B-A3B`, `koboldcpp/Qwen3.5-4B`, `koboldcpp/Qwen3-8B` |
+| **deRouter (anonymous)** | `https://api.derouter.app/v1` | 10 сообщений/сутки + 6 RPM на IP (общий пул на всех анонимов); макс. 1024 токена; `GET /v1/anonymous` показывает остаток | `default` → `coder3101/gemma-4-31B-it-heretic-TEE` (131K, **tools ✅**), fallback → `cognitivecomputations/dolphin-mistral-24b-venice-edition` |
+| **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
+| **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
+
+### Хрупкие / с оговорками
+- **LLM7.io** `https://api.llm7.io/v1` — без ключа отвечает только turbo-пул; один запрос `gpt-oss:20b` прошёл (200), затем `429 free token allowance reached`. `gen.pollinations.ai` теперь требует ключ (401).
+- **BlockRun** free-модели часто отдают `429 Free model capacity exhausted` — это не поломка, а переполнение пула; повтор через пару секунд проходит.
+- **OVH** 2 RPM на модель: второй запрос в ту же минуту = 429. Держать per-model cooldown.
+- **AI Horde**: `koboldcpp/Qwen4-35B-A3B`, `koboldcpp/gemma-4-31B-it-heretic` → 503 `no_eligible_worker`; `MiMo-V2.6-Distill-Qwen-9B` → 404.
+
+## 2. Работают по ключу (каталог /models публичный, чат → 401)
+
+| Провайдер | Base URL | Бесплатный тариф |
+|---|---|---|
+| NVIDIA NIM | `https://integrate.api.nvidia.com/v1` | dev-тариф, ключ `nvapi-…`, большой каталог |
+| Z.AI | `https://api.z.ai/api/paas/v4` | GLM-4.7-Flash / 4.5-Flash / 4.6V-Flash = $0, но ключ |
+| Groq | `https://api.groq.com/openai/v1` | Free: 8K TPM / 200K TPD, 10 RPM / 100 RPD |
+| Cloudflare Workers AI | `https://api.cloudflare.com/client/v4/accounts/<id>/ai/v1` | 10 000 Neurons/сутки |
+| Google AI Studio | `https://generativelanguage.googleapis.com/v1beta/openai/` | free-tier на проект |
+| OpenRouter | `https://openrouter.ai/api/v1` | 14 `:free` моделей, 20 RPM / 50 RPD |
+| ModelScope | `https://api-inference.modelscope.cn/v1` | дневные баллы, нужен Alibaba-аккаунт |
+| SiliconFlow CN/COM | `https://api.siliconflow.cn/v1` | free-модели после 实名认证 |
+| AMD Radeon Cloud Token Factory | `https://developer.amd.com.cn/radeon/api/v1` | login required, квоты в баллах |
+| freeinference.org | `https://freeinference.org/v1` | 401 `Missing API key hyi-…` (каталог: glm-5.3-flash, qwen4-35b-a3b, deepseek-v4-flash, bge-m3) |
+
+### Ключ нужен, но каталог отдаётся публично (проверено `GET /models` → 200, чат → 401)
+`ai-gateway.vercel.sh/v1` (574 модели), `api.bazaarlink.ai/v1`, `api.beatapi.io/v1`,
+`api.kiosapi.id/v1`, `api.navy/v1`, `api.xkiro.com/v1` (29 free), `api.crowllm.com/v1` (11 free),
+`api.wireseal.dev/v1` (17 free), `api.routeway.ai/v1` (6 free), `api.moark.com/v1`, `api.bf16.ai/v1`,
+`inference.dahl.global/v1`, `api.plugsky.com/v1`, `api.kado.so/v1`, `api.infercom.ai/v1`,
+`api.opentyphoon.ai/v1`, `api.aionlabs.ai/v1`, `api.novita.ai/openai`, `api.hyperbolic.xyz/v1`,
+`api.llm.kiwi/v1`, `api.morphllm.com/v1` (401), `api.anyapi.ai/v1`, `api.axforge.ai/v1`,
+`proxy.gonkabroker.com/v1`, `inpherio.co.uk/v1`, `vaaya.ai/api/llm/v1`, `api.clod.io/v1`,
+`api.runcrate.ai/v1`, `api.inferbase.ai/v1`, `api.flopmesh.com/v1`, `api.munito.ai/inference/v1`,
+`api.cerebras.ai/v1`, `api.mistral.ai/v1`, `api.deepseek.com/v1`, `api.sea-lion.ai/v1`,
+`api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
+`api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
+
+## 3. Открытые порты с инференсом (Shodan, без авторизации)
+
+Поиск: `https://www.shodan.io/search?query=ollama`, `?query=llm`, `?query=llama`,
+`?query=localai`, `?query=lm+studio`, `?query=llamacpp`, `?query=gguf`, `?query=chatgpt`
+(total: Ollama 483 хоста, llm 1538, llama 3548, localai 2999, llamacpp 995, gguf 290).
+Дополнительно: `https://internetdb.shodan.io/<ip>`, `https://leakix.net/` (веб-интерфейс, API `/api/...` не документирован).
+
+Из 94 уникальных IP найдено **45 живых OpenAI-совместимых endpoint'ов**, из них 41 ответил на чат 200 OK (`data/open_ports.txt`).
+
+### Самое интересное
+| Endpoint | Модели | Комментарий |
+|---|---|---|
+| `http://192.12.16.116:8000` (+ 8080, 7860) | 16: `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-5`, `gpt-5.2`, `gpt-5.2-pro`, `azure/gpt-5.5`, `azure/gpt-4o-mini`, `gemini-2.5-pro`, `gpt-4o`, `llama-3.1-8b` | **LiteLLM-proxy без авторизации**, отвечает 200 на `claude-opus-4-8`, `gpt-5.2-pro`, `gemini-2.5-pro`, `azure/gpt-5.5` |
+| `http://192.12.201.208:8000`, `http://192.48.80.108:8000`, `http://192.12.199.68:8000` | те же 16 моделей | тот же LiteLLM-прокси, отдельные инстансы; 192.12.199.68 иногда отвечает медленно |
+| `http://95.216.194.135:11434` | 19: `nemotron-3.5-bolt:e4b`, `gemma4:12b`, `nemotron-3.5-super:120b`, `qwen3.8:27b`, `nemotron-3-super:latest`, `gpt-oss:20b`, … | **самый богатый Ollama-инстанс**; также `:8000` (google/gemma-3-27b-it), `:1234` (gpt-oss-20b-MXFP4), `:3000` (Qwen/Qwen3-32B) |
+| `http://217.77.11.55:11434` (+ 8000, 1234, 7860) | `llama3.1:8b`, `llama3.2:3b`, `qwen2.5:7b`, `mistral:7b`, `deepseek-r1:8b`, `nomic-embed-text` | 4 порта на одном хосте |
+| `http://84.247.153.104:11434` (+ 8000, 1234, 7860) | те же 6 моделей | то же |
+| `http://192.222.55.165:8081` | `pii-lfm25.gguf` | llama.cpp server |
+| `http://89.42.203.164:8080` | `/home/ai/models/Phi4/Phi-4-mini-instruct-Q8_0.gguf` | llama.cpp server |
+| `http://109.122.240.146:8080` | `/models/Qwen2.5-Coder-14B-Instruct-Q4_K_M.gguf` | llama.cpp server, кодер |
+| `http://47.44.83.125:8080` | `unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_M` | llama.cpp |
+| `http://49.50.117.65:8080` | `/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf` | llama.cpp |
+| `http://50.80.155.26:8080` | `/home/bennett/models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf` | llama.cpp |
+| `http://3.114.7.114:11434` | `deepseek-r1:latest`, `llama3:latest`, `openchat:7b`, `llama2:latest` | Ollama |
+| `http://3.114.7.114:1234` | 11: `talent1b/claude-opus-5-6`, `talent1b/gpt-6.3-astra`, `talent1b/claude-opus-5-5`, … | OpenAI-прокси с чужими подписками |
+| `http://13.213.35.234:11434`, `http://13.196.174.68:11434`, `http://15.160.192.89:11434`, `http://16.192.216.87:11434`, `http://16.27.150.88:11434`, `http://51.17.136.169:11434`, `http://51.17.233.135:11434`, `http://54.74.182.62:11434`, `http://56.228.34.255:11434`, `http://78.12.147.56:11434`, `http://78.14.118.60:11434`, `http://43.157.226.37:11434` | `qwen2.5:1.5b`, `openchat:7b`, `codellama:13b`, `llama3:latest`, `deepseek-r1:latest`, `mistral:latest`, `phi3:latest` | младшие Ollama-инстансы |
+
+Пример запроса:
+```sh
+curl -sS http://95.216.194.135:11434/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -d '{"model":"gemma4:12b","messages":[{"role":"user","content":"say OK"}],"max_tokens":20}'
+```
+
+Воспроизведение: `python3 scripts/portscan.py` (перебирает `ips3.txt` по портам
+11434/8000/8080/1234/5000/3000/9000/8081/7860/443, вызывает `/v1/models` и `/v1/chat/completions`).
+Сканер API-каталогов: `python3 scripts/freemodels.py bases.json`; чат-пробник: `python3 scripts/chat.py cfg.json` (плюс аргумент `tools` для проверки tool-calling).
+
+## 4. Распределённые сети инференса (для справки)
+
+- AI Horde — `https://aihorde.net/api/v2/status/models?type=text` отдаёт список воркеров,
+  `queued`, `eta`, `performance`. На 2026-12-31: 8 воркеров на `koboldcpp/gemma-4-31B-it-heretic`
+  (eta 0), `Qwen/Qwen3.8-Flash-Next` (6 воркеров, очередь 4k), `Qwen/Qwen4-35B-A3B` (2 воркера, очередь 4.4k).
+- Petals: `https://health.petals.dev/api/v1/status` — таймаут из этой сети, публичный swarm напрямую не отвечает.
+- Остальные (Bittensor, Gensyn, Golem, Akash, Nosana, NOSTR NIP-90, libp2p, I2P, Yggdrasil, Reticulum)
+  — программные платформы; публичных бесплатных инференс-endpoint'ов без установки клиента нет.
+- Локальные клиенты: Exo, LocalAI, llama.cpp (`--rpc`), KoboldCpp, web-llm, transformers.js.
+
+## 5. Каталоги-источники
+
+- https://github.com/mnfst/awesome-free-llm-apis (самый актуальный, со сносками по лимитам)
+- https://github.com/mvalentsev/awesome-free-ai-coding
+- https://github.com/Vaibhavs25/free-ai-apis-llm
+- https://github.com/KhairallahA/awesome-free-ai
+- https://github.com/RitOnchain/awesome-free-ai-apis
+- https://github.com/cheahjs/free-llm-api-resources (README отдаётся 404 в main — проверять ветку/сайт)
+- https://github.com/CYBIRD-D/FREE-LLM-API-Provider (404)
+
+## 6. Итог
+
+Работают прямо сейчас без ключа: **BlockRun (7 моделей + 2 нестабильных), Kilo Gateway (8),
+Kilo api.kilo.ai (роутер), OVH anonymous (14+ моделей), AI Horde (4), deRouter (1),
+Bilibili Index-Translate (11, перевод), Pollinations classic (1)** — это ~30 моделей
+вплоть до 1M контекста и 550B параметров.
+Плюс **45 открытых портов** (41 с рабочего чата), включая 4 LiteLLM-прокси с Claude/GPT/Gemini
+без авторизации и один Ollama с 19 моделями.
