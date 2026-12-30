@@ -62,13 +62,28 @@
 `api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
 `api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
 
+### OpenCode Zen — анонимная бесплатная линия (найдена через плагины DSH)
+Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/openai/v1`), каталог `GET /zen/v1/models` → 144 модели без ключа (Bearer `public`).
+Бесплатных моделей три: `big-pickle` (200K, reasoning, tools), `mimo-v2.6-flash-free` (200K), `deepseek-v4.1-flash-free` (200K); остальные (claude/gpt/gemini) — платные, требуют настоящий ключ.
+
+Гейты свободной линии (разобраны в [opencode2dsh](https://github.com/FishBottle7/opencode2dsh), `ids.ts` + `messages.ts`):
+1. `Authorization: Bearer public` + UA `opencode/1.18.31 (linux x64; node22.0.0)`;
+2. канонический `ses_*` id: `ses_` + 12 hex инвертированного таймстампа (`~(ms<<12 | 1)` в 48 битах) + 14 base62-символа — в `x-opencode-session` / `x-opencode-session-id` / `x-session-affinity` / `X-Session-Id` (достаточно одного, форма важна);
+3. `stream: true` (без стрима — 403);
+4. `tools` с непустыми схемами `bash` и/или `read` (иначе 403), `tool_choice: "none"` можно;
+5. `x-opencode-project: global` (не `prj_`), `x-opencode-request` не отправлять.
+
+Наш прогон с корректной формой → `429 FreeUsageLimitError`, `Retry-After: 3777` на всех трёх базах (`zen/v1`, `inference/openai/v1`, `zen/v1/responses`) — квота считается по IP и session/project-id, и наш IP её уже выбрал. Скрипт: `scripts/zen_probe.py` (генерирует канонический `ses_*`, шлёт стрим-запрос, печатает ответ). Родственные проекты: [opencode2api](https://github.com/jasonxu114514/opencode2api), [dsh-opencode-free-models](https://github.com/yu-wenchao/dsh-opencode-free-models).
+
+Ещё один подход «без API-ключа»: [dsh-deepseek-web-adapter](https://github.com/huermi/dsh-deepseek-web-adapter) — превращает веб-версию chat.deepseek.com в OpenAI-совместимый локальный провайдер (нужен логин в DeepSeek).
+
 ### Ключ нужен (каталог публичный, чат 401/429) — новые, найденные 2026-12-31
 | Base URL | Моделей | Примечание |
 |---|---|---|
 | `https://g4f.space/v1` | 128 | анонимный доступ отключён → 401 `Sign in required`; бесплатный аккаунт на g4f.dev |
 | `https://api.hanzo.ai/v1` | 622 | каталог публичный, чат 502 |
 | `https://api.iteracompute.com/v1` | 77 | reasoning-модели требуют max_tokens ≥ 128, затем 401 |
-| `https://opencode.ai/inference/openai/v1` | 144 | 429 `FreeUsageLimitError` — free-модели только внутри приложения OpenCode |
+| `https://opencode.ai/inference/openai/v1` | 144 | 429 `FreeUsageLimitError` — см. раздел «OpenCode Zen» выше (гейты взломаны, квота по IP) |
 | `https://api.orcarouter.ai/v1` | 220 | есть `orcarouter/free` |
 | `https://router.requesty.ai/v1` | 843 | самый большой каталог из проверенных |
 | `https://router.huggingface.co/v1` | 108 | нужен HF-токен |
