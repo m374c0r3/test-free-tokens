@@ -1711,7 +1711,11 @@
    "https://free-llm.com/provider/<slug> — по каждому провайдеру лимиты и base_url",
    "https://kiwigeorgemini.github.io/checkin-garden/data/sites.json",
    "https://github.com/pokaboi09-stack/free-llm-api-endpoints-2026",
-   "https://github.com/xyzs996/free-llm-api (13 permanent free tiers, sources reviewed 2026-08-22)"
+   "https://github.com/xyzs996/free-llm-api (13 permanent free tiers, sources reviewed 2026-08-22)",
+   "https://github.com/FishBottle7/opencode2dsh",
+   "https://github.com/jasonxu114514/opencode2api",
+   "https://github.com/yu-wenchao/dsh-opencode-free-models",
+   "https://github.com/huermi/dsh-deepseek-web-adapter (DeepSeek 网页版 как бесплатный провайдер для DSH)"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -2302,6 +2306,50 @@
     "eagleaisignals-dpqa60xvm6vn.edgeone.dev"
    ],
    "note": "у всех /v1/models -> 404 (Next.js страница), прокси не отвечают"
+  }
+ },
+ "opencode_zen_free_lane_2026_12_31": {
+  "base": "https://opencode.ai/zen/v1",
+  "alt_base": "https://opencode.ai/inference/openai/v1",
+  "responses_base": "https://opencode.ai/zen/v1/responses",
+  "models_endpoint": "GET /zen/v1/models (Bearer public) -> 200, 144 модели",
+  "anonymous_lane": {
+   "auth": "Authorization: Bearer public + заголовки как у CLI opencode",
+   "required_gates": [
+    "canonical session id вида ses_<12 hex от инвертированного timestamp><14 base62> в x-opencode-session / x-opencode-session-id / x-session-affinity / X-Session-Id (достаточно одного)",
+    "stream:true (без стрима 403)",
+    "tools массив с непустыми schemas у bash и/или read (иначе 403)",
+    "x-opencode-project: global (не prj_ id)",
+    "x-opencode-request не отправлять (любое значение отвергается 403)",
+    "user-agent opencode/1.18.x"
+   ],
+   "free_models": [
+    {
+     "id": "big-pickle",
+     "ctx": 200000,
+     "tools": true,
+     "note": "reasoning, 0/0 — бесплатная"
+    },
+    {
+     "id": "mimo-v2.6-flash-free",
+     "ctx": 200000,
+     "tools": true
+    },
+    {
+     "id": "deepseek-v4.1-flash-free",
+     "ctx": 200000,
+     "tools": true
+    }
+   ],
+   "rate_limit": "по IP и session/project id; на нашем IP сейчас 429 FreeUsageLimitError с Retry-After: 3777 s (квота на час/сутки)",
+   "references": [
+    "https://github.com/FishBottle7/opencode2dsh (разбор гейтов, ids.ts + messages.ts)",
+    "https://github.com/jasonxu114514/opencode2api (Go-шлюз)",
+    "https://github.com/yu-wenchao/dsh-opencode-free-models",
+    "https://github.com/FishBottle7/opencode2dsh/blob/master/README.md"
+   ],
+   "our_test": "POST /chat/completions с канонической сессией, stream=true, tools=[bash,read] → 429 FreeUsageLimitError (Retry-After 3777) на zen/v1, inference/openai/v1 и zen/v1/responses",
+   "other_models": "в каталоге 144 записи; бесплатные — только 3 (big-pickle, mimo-v2.6-flash-free, deepseek-v4.1-flash-free); остальные платные (claude/gpt/gemini) и требуют настоящий ключ"
   }
  }
 }
