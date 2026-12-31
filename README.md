@@ -19,6 +19,31 @@
 | **FLOPMesh broker** | `https://flopmesh.com/v1` | ключ минтится **без аккаунта**: `POST /v1/free/keys` с `{}` → `{"api_key":"flop_..."}`; **3 ключа / 24 ч на сеть** | `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct` (32K); `qwen3-32b-fp8` → 429 `BrokerOverloadedError`, `qwen3-4b` — таймаут |
 | **DuckDuckGo AI Chat** | `https://duckduckgo.com/duckchat/v1/chat` | без ключа; гейт — исполнить `X-Vqd-Hash-1` из `GET /v1/status` (base64 async-функция) и вернуть `btoa(JSON.stringify(payload))`; иначе `418 ERR_CHALLENGE` | `gpt-6-luna`, `gpt-5.4-mini`, `claude-haiku-5-5`, `mistral-small-2603`, `tinfoil/gemma4-31b` (остальные 5 id → `404 ERR_MODEL_RESTRICTED`) |
 | **Cloudflare AI Playground (WS)** | `wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>` | без ключа/аккаунта, без браузера; `cf_agent` RPC: `cf_agent_stream_resume_request` → `rpc getModels` → `rpc setConfig` → `cf_agent_use_chat_request` | 26 моделей; **14 подтверждены**: `@cf/openai/gpt-oss-120b`, `@cf/openai/gpt-oss-20b`, `@cf/thinkingmachines/inkling-2-small`, `@cf/zai-org/glm-4.7-flash`, `@cf/qwen/qwen3.8-27b`, `@cf/google/gemma-4-26b-a4b-it`, `@cf/meta/llama-3.3-70b-instruct-fp8-fast`, `@cf/qwen/qwen2.5-coder-32b-instruct`, `@cf/meta/llama-4-scout-17b-16e-instruct`, `@cf/ibm-granite/granite-4.0-h-micro`, `@cf/mistralai/mistral-small-3.1-24b-instruct`, `@cf/mistral/mistral-7b-instruct-v0.2-lora`, `@cf/aisingapore/gemma-sea-lion-v4-27b-it`, `@cf/daily-co/phonellm-mini-alpha-2` |
+| **0vai** | `https://0vai.vercel.app/api/v1` | вообще без ключа (12 запросов подряд — 12×200) | `void-v1-flash` — 120B hybrid MoE VLM, **1M ctx**, reasoning (`reasoning_content`) |
+| **HopeXAI** | `https://hopexfreeai.vercel.app/v1` | **`POST /api/keys` с `{}` → `hopex... hx_v1.…`** — ключ минтится анонимно; 120 req/min на ключ | `hopexai` (Chat + Responses, tools, vision, reasoning_effort, 1M ctx, до 128K output) |
+
+### 0vai и HopeXAI (новое 2026-12-31)
+
+**0vai** `https://0vai.vercel.app/api/v1` — единственная модель `void-v1-flash` (120B hybrid MoE VLM, 1M ctx,
+12B active, `reasoning_content` в ответе, `reasoning_effort`, tools). Работает **без Authorization**:
+12 подряд запросов `Reply with exactly: OK` → 12×200, `content='OK'`.
+Внимание: при коротком `max_tokens` (20) и промпте `hi` ответ может прийти с пустым `content` —
+модель тратит бюджет на reasoning; с `max_tokens=100…400` → `OK`.
+
+```bash
+curl -s https://0vai.vercel.app/api/v1/chat/completions -H 'content-type: application/json' \
+  -d '{"model":"void-v1-flash","messages":[{"role":"user","content":"Reply with exactly: OK"}],"max_tokens":200}'
+```
+
+**HopeXAI** `https://hopexfreeai.vercel.app/v1` — ключ минтится без аккаунта:
+
+```bash
+curl -s -X POST https://hopexfreeai.vercel.app/api/keys -d '{}'   # -> {"api_key":"hx_v1.…"}
+# 120 req/min на ключ; Chat Completions + Responses, tools, vision, reasoning_effort (minimal…maximum), 1M ctx
+curl -s https://hopexfreeai.vercel.app/v1/chat/completions \
+  -H "Authorization: Bearer hx_v1.…" -H 'content-type: application/json' \
+  -d '{"model":"hopexai","messages":[{"role":"user","content":"Reply with exactly: OK"}],"max_tokens":200}'
+```
 
 ### Cloudflare AI Playground — анонимный WebSocket-инференс (новое 2026-12-31)
 
@@ -393,8 +418,25 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 - `/v1` 404 (API-база не там): `www.zerouter.ai`, `mirasim.ai`, `muyuan.do`, `www.cun.ai`, `www.12zx.net`.
 - Навигаторы по этим станциям: [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) ★1730, [wynx1123/ai-welfare-hub](https://github.com/wynx1123/ai-welfare-hub) ★172, [1sh1ro/ai-api-zhongzhuan](https://github.com/1sh1ro/ai-api-zhongzhuan) ★99, [ClawLabsAI/free-ai-models](https://github.com/ClawLabsAI/free-ai-models) ★347, [lifejx/free-llm-api-list](https://github.com/lifejx/free-llm-api-list), [tokenforfree/free-llm](https://github.com/tokenforfree/free-llm).
 
+### `ons96/free-llm-index` — 86 провайдеров (новое 2026-12-31)
+
+Машиночитаемый `free_llm_providers.json`: `signup_method` — github 12, email 26, invite 10, unknown 35, linuxdo 1, oauth 2. Прогон 26 `endpoint_url`:
+
+- **200 на `/models`**: `aiapi-pro.com/v1` (112: `glm-4.6v-flash`, `glm-4.7-flash`, `glm-5.x`, `doubao-seed-2.0-pro`), `opencsg.com/aigateway/v1` (25: `auto`, `kimi-k3`, `qwen3.8-max`, `deepseek-v4-pro`, `glm-5.1/5.2/5.3-flash`, `qwen3.8-flash`), `api.impact-relay.com/v1` (48), `api-inference.modelscope.cn/v1` (112).
+- **401 (ключ после регистрации)**: `agentrouter.org` («unauthorized client detected»), `aaawinn.xyz`, `aiyiwei.vip`, `api.futureppo.top`, `api.juziai.cc`, `api.yisama.asia`, `beizhi.dedyn.io`, `bmapi.020212.xyz`, `docode.cc`, `freeapi.dgbmc.top`, `kiosapi.com`, `n.tokeness.dev`, `new.xinjianya.top`, `ultrarouter.org`, `vsllm.com`, `vyceai.com`, `x666.me`, `api.chatanywhere.tech`.
+- чат на всех 200-каталогах → 401 (`token invalid auth type` у opencsg и т.п.).
+
+### `computeradar.tech/api/v1/free-llms` — 19 живых $0/$0 моделей (JSON)
+
+`prime-intellect/intellect-4:free`, `z-ai/glm-5.3:free`, `~z-ai/glm-latest:free`, `particle-ai/particle-1:free`, `scaledown/toolcall:free`, `nvidia/nemotron-3.5-{super-vl,lightning,ultra-550b-a55b}:free`, `~recursive/flint-latest:free`, `recursive/flint-v1.1:free`, `liquid/lfm-3-1.7b:free`, `google/gemma-4-{26b-a4b,31b}:free`, `openrouter/free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `google/lyria-{3-pro,3-clip,4}` (обновление каждые 6 ч).
+
 ## 5. Каталоги-источники
 
+- https://github.com/ons96/free-llm-index — `free_llm_providers.json` (86 провайдеров, signup_method, модели, rpm/rpd)
+- https://computeradar.tech/api/v1/free-llms — JSON, 19 живых $0/$0 моделей, обновление раз в 6 ч
+- https://github.com/nconfigxz/0vai, https://github.com/nconfigxz/hopexfreeai — свежие anonymous/key-mint шлюзы (см. §1)
+- https://github.com/magnumopuscloud-eng/MagnumOpusRouter — zero-key роутер на 198 моделей / 69 провайдеров (локальный)
+- https://github.com/kaiser-data/free-llm-proxy-router, https://github.com/rockbenben/free-llm-intel (★85), https://github.com/arshiaxbt/wireseal
 - https://github.com/ShreyanDasINFG/LLM-Fusion + `providers.json` — 74 провайдера, 16 keyless, со скриптом верификации; копия в `data/llm-fusion-providers.json`
 - https://free-llm.com/catalog.json — машиночитаемый каталог: 103 провайдера, 580 моделей, `generated_at` 2026-12-30 (лучший источник)
 - https://raw.githubusercontent.com/for-the-zero/Free-LLM-Collection/main/flc.json — 29 провайдеров с ratelimits/ctx/vision
