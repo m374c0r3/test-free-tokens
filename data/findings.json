@@ -1730,7 +1730,10 @@
    "https://github.com/cheaper-inference/OmniRoute (11 no-auth провайдеров)",
    "https://github.com/msmarkgu/RelayFreeLLM",
    "https://github.com/LandmineHQ/duckai-cpa (X-VQD-HASH-1 analysis)",
-   "https://github.com/aurora-develop/Duck2api"
+   "https://github.com/aurora-develop/Duck2api",
+   "https://github.com/trefeon/pi-freeflow (28 free-моделей: Zen/Kilo/Cline/OVH, гейт edit-слота, relay pool)",
+   "https://github.com/trefeon/warp-relay-pool",
+   "https://grep.app/search?q=x-opencode-project"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -2737,5 +2740,26 @@
  "totals_2026_12_31": {
   "shodan_ips": 226,
   "open_v1_endpoints_verified": "111 (pass 1-3) + 7 (pass 4) + 2 (pass 5) = 120"
+ },
+ "opencode_zen_gate_update_2026_12_31": {
+  "source": "https://github.com/trefeon/pi-freeflow (README) + свой перепроверочный запрос",
+  "gate_additions": [
+   "Слот инструмента `edit` обязателен и обязан быть в CLI-форме {filePath, oldString, newString}; с иной схемой (hashline/replace) DeepSeek-модели отвечают 429 FreeUsageLimitError",
+   "Для Zen нужен Bun 1.1+ (нативный TLS); Node-fetch иногда ломается — env PI_FREEFLOW_ZEN_TRANSPORT=node",
+   "Free-тир Zen считается ПО EGRESS IP — ротация IP (WARP-пул, Cloudflare Workers/Deno/Vercel-релеи) увеличивает суммарную квоту",
+   "При запросе к Kilo нельзя посылать placeholder `Bearer kilo-free` — вернёт 401 INVALID_TOKEN; Kilo и OVH уходят вообще без Authorization"
+  ],
+  "bundled_free_baseline": "9 Zen + 10 Kilo + 1 Cline + 8 OVH = 28 моделей, ctx до 1M",
+  "cline": "Отдельный канал: браузерный login WorkOS device-flow (/freeflow cline login), модель cline/nemotron-3.5-super-vl 1M ctx, промо-ротация по аккаунтам (каждый логин = отдельный слот, при дневном лимите запрос перекатывается на следующий)",
+  "zen_bases_tested": [
+   "https://opencode.ai/zen/v1/chat/completions",
+   "https://opencode.ai/inference/v1/chat/completions"
+  ],
+  "zen_status_now": "429 FreeUsageLimitError на big-pickle и deepseek-v4.1-flash-free с обоих base (наш IP исчерпал квоту)"
+ },
+ "relay_pool_for_free_lanes": {
+  "repo": "https://github.com/trefeon/warp-relay-pool",
+  "idea": "5-релейный Cloudflare WARP egress-пул в 512 МБ VPS (~1.8 MiB RAM на узел), автоповорот узла по 429, поддерживает CONNECT для Zen/Bun TLS",
+  "benefit": "OpenCode Zen free-тир считается по IP; N egress IP = N квот"
  }
 }
