@@ -37,7 +37,7 @@ litellm-192        200    1.0s  OK      ollama-95          200    1.2s  OK
 flopmesh-mint      429  network_enrollment_limit (3 ключа / 24 ч на сеть)
 ```
 
-**15–16 из 19 → 200.** Флейки: OVH (per-model bucket 2 RPM — пауза 30 s) и AI Horde (503 `no_eligible_worker` при пустой очереди).
+**17/19 → 200** на повторном прогоне (AI Horde на этот раз 200 за 33 s, BlockRun ответил развёрнуто `OK". The user says: "Reply with exactly` — т.е. модель не совсем послушна). Флейки: OVH (per-model bucket 2 RPM — пауза 30 s) и FLOPMesh (лимит 3 ключа/24 ч на сеть; ключ выдаётся один раз, дальше работает уже выданный).
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
