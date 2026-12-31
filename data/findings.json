@@ -6230,6 +6230,21 @@
    "limit": "13 моделей, *:cloud теги → 401 Unauthorized",
    "source": "scripts/neighborscan10.py",
    "note": "Ollama keyless"
+  },
+  {
+   "id": "models-only-api.bazaarlink.ai",
+   "endpoint": "https://api.bazaarlink.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "каталог открыт (glm-5.4-abliterated, ...)"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 Missing API key sk-bl-",
+   "limit": "",
+   "source": "you.com MCP search (bazaarlink.ai/free)",
+   "note": "бесплатный ключ без карты"
   }
  ],
  "findings_schema": {
