@@ -2608,7 +2608,9 @@
    "reasoningEffort": "none"
   },
   "response_format": "SSE: data: {'id':'msg_...','action':'success','model':'gpt-6-luna','role':'assistant','message':'OK'}\\n\\ndata: [DONE]",
-  "note": "Доступность моделей различается по IP/аккаунту. Капча на duck.ai (9 тайлов с утками) решается кликами по тайлам 1,2,6 (проверено)."
+  "note": "Доступность моделей различается по IP/аккаунту. Капча на duck.ai (9 тайлов с утками) решается кликами по тайлам 1,2,6 (проверено).",
+  "rate_limit_test": "4 запроса подряд с одной сессии: 4/4 → 200 (тела 20.7K/3.5K/18.5K/20.4K chars SSE). Жёсткого rate-limit не замечено; лимит — по количеству сообщений/токенов в сессии",
+  "stream_events": "SSE содержит не только message, но и reasoning-чанки (rs_* id), поэтому длина ответа на 'ping' может быть 3-20K символов"
  },
  "api_airforce": {
   "base": "https://api.airforce/v1",
