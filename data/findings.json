@@ -3169,5 +3169,27 @@
   ],
   "auto_ip_rotation": "freevpnapp.org/cli (freevpn alternate-ip) при 429 на всех бэкендах",
   "script": "scripts/brave_ask_ai.mjs"
+ },
+ "shodan_pass9_2026_12_31": {
+  "script": "scripts/portscan3.py (30 новых портов × 219 IP)",
+  "raw": "data/pscan_wave9.txt",
+  "hits": 40,
+  "chat200": 11,
+  "new": {
+   "121.11.248.22:8500": "DeepSeek-V4-Flash-0731 -> 200 'OK-ef152' (НОВЫЙ хост, keyless llama.cpp) ★",
+   "157.245.193.55:3001": "LiteLLM 59 моделей (gpt-6.2-astra …) -> 200 'OK-ef152' (второй порт того же пула :4000)",
+   "207.148.73.210:3001": "LiteLLM 57 моделей -> 200 'OK'",
+   "45.32.114.54:3001": "LiteLLM 62 модели -> 200 'OK'",
+   "217.77.11.55:8188": "Ollama 6 моделей (llama3.1:8b, llama3.2:3b, qwen2.5:7b, mistral:7b, deepseek-r1:8b) -> 200",
+   "192.222.55.165:8095": "mobile-intent-router-lfm25.gguf -> 200 'OK-ef152'",
+   "192.12.x:3001 + 192.48.80.108:3001": "те же 16-модельные LiteLLM-пулы -> 200 OK"
+  },
+  "порт_размазан_прокси": "47.237.106.163 открыт на 35+ портах (5001..30000): /models 200, чат 401",
+  "железо_без_ключа_но_404": "16.192.216.87:30000 и 56.228.34.255:3001 — 442 модели cc/claude-*, но чат 404 'No active credentials for provider: claude'"
+ },
+ "cisco_shodan_stack_2026_12_31": {
+  "paper": "blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama (1139 открытых Ollama)",
+  "ports_map": "Ollama 11434 | vLLM 8000 | llama.cpp 8000,8080 | LM Studio 1234 | GPT4All 4891 | LangChain 8000",
+  "note": "порт 4891 (GPT4All) мы НЕ сканировали — добавить в следующую волну"
  }
 }
