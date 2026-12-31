@@ -646,6 +646,7 @@ gpt-6-luna / claude-haiku-4-5 / gemini-4-neon и остальные 74  -> 401 "
 `api.cerebras.ai/v1`, `api.mistral.ai/v1`, `api.deepseek.com/v1`, `api.sea-lion.ai/v1`,
 `api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
 `api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
+Новое 2026-12-31 из `NostrDanish/freellm-watch`: **`llmtr.com/v1`** (439 моделей в `/models`, чат → `401 {'message':'Missing API key','type':'auth_error'}`), **`api.llmtech.eu/v1`** — `410 {'message':'The LLM Tech API was shut down on 31 October 2026…'}` (и `/models`, и чат).
 
 ### OpenCode Zen — анонимная бесплатная линия (найдена через плагины DSH)
 Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/openai/v1`), каталог `GET /zen/v1/models` → 144 модели без ключа (Bearer `public`).
