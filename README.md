@@ -19,8 +19,55 @@
 | **FLOPMesh broker** | `https://flopmesh.com/v1` | ключ минтится **без аккаунта**: `POST /v1/free/keys` с `{}` → `{"api_key":"flop_..."}`; **3 ключа / 24 ч на сеть** | `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct` (32K); `qwen3-32b-fp8` → 429 `BrokerOverloadedError`, `qwen3-4b` — таймаут |
 | **DuckDuckGo AI Chat** | `https://duckduckgo.com/duckchat/v1/chat` | без ключа; гейт — исполнить `X-Vqd-Hash-1` из `GET /v1/status` (base64 async-функция) и вернуть `btoa(JSON.stringify(payload))`; иначе `418 ERR_CHALLENGE` | `gpt-6-luna`, `gpt-5.4-mini`, `claude-haiku-5-5`, `mistral-small-2603`, `tinfoil/gemma4-31b` (остальные 5 id → `404 ERR_MODEL_RESTRICTED`) |
 | **Cloudflare AI Playground (WS)** | `wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>` | без ключа/аккаунта, без браузера; `cf_agent` RPC: `cf_agent_stream_resume_request` → `rpc getModels` → `rpc setConfig` → `cf_agent_use_chat_request` | 26 моделей; **14 подтверждены**: `@cf/openai/gpt-oss-120b`, `@cf/openai/gpt-oss-20b`, `@cf/thinkingmachines/inkling-2-small`, `@cf/zai-org/glm-4.7-flash`, `@cf/qwen/qwen3.8-27b`, `@cf/google/gemma-4-26b-a4b-it`, `@cf/meta/llama-3.3-70b-instruct-fp8-fast`, `@cf/qwen/qwen2.5-coder-32b-instruct`, `@cf/meta/llama-4-scout-17b-16e-instruct`, `@cf/ibm-granite/granite-4.0-h-micro`, `@cf/mistralai/mistral-small-3.1-24b-instruct`, `@cf/mistral/mistral-7b-instruct-v0.2-lora`, `@cf/aisingapore/gemma-sea-lion-v4-27b-it`, `@cf/daily-co/phonellm-mini-alpha-2` |
+| **GrexLabs** (`:free`) | `https://www.grexlabs.in/api/v1` | без ключа работают **только id с суффиксом `:free`** + `auto:free`; для остальных 304 моделей нужен `sk-gl-...` | **20 из 21 free-id → 200 `OK`**: `auto:free`, `deepseek/deepseek-v4:free`, `moonshotai/kimi-k4:free`, `zhipu/glm-5.3:free`, `deepseek/deepseek-r2:free`, `nvidia/nemotron-3-ultra-550b:free`, `nvidia/nemotron-3.5-{super-vl,lightning}:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `meta/llama-4-maverick:free`, `meta/llama-3-70b:free`, `meta/llama-3.2-3b:free`, `mistralai/mistral-small-2409:free`, `google/gemma-4-31b-it:free`, `google/gemma-3-4b:free`, `baidu/ernie-5.5-flash-preview:free`, `particle-ai/particle-1:free`, `inclusionai/ling-3.2-flash:free`, `recursive/flint-v1.0:free`. Лимит 20 req/10 с, 60/min, 100/сутки на IP (SSE и vision работают) |
+| **keysapiaifree** | `https://api.keysapiaifree.com/v1` | без ключа | `free-ai` — 4 запроса подряд → 200 `OK`; заголовки: 10 000 req / 10 000 000 токенов |
 | **0vai** | `https://0vai.vercel.app/api/v1` | вообще без ключа (12 запросов подряд — 12×200) | `void-v1-flash` — 120B hybrid MoE VLM, **1M ctx**, reasoning (`reasoning_content`) |
 | **HopeXAI** | `https://hopexfreeai.vercel.app/v1` | **`POST /api/keys` с `{}` → `hopex... hx_v1.…`** — ключ минтится анонимно; 120 req/min на ключ | `hopexai` (Chat + Responses, tools, vision, reasoning_effort, 1M ctx, до 128K output) |
+
+### GrexLabs — 20 keyless `:free` моделей (новое 2026-12-31)
+
+`https://www.grexlabs.in/api/v1` — каталог 304 модели, из них 21 free-id. **Без ключа работают только `:free`**:
+
+```bash
+curl -s https://www.grexlabs.in/api/v1/chat/completions \
+  -H 'content-type: application/json' \
+  -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36' \
+  -H 'referer: https://www.grexlabs.in/free-anonymous-api' \
+  -d '{"model":"deepseek/deepseek-v4:free","messages":[{"role":"user","content":"Reply with exactly: OK"}],"max_tokens":60}'
+# -> 200 {"choices":[{"message":{"role":"assistant","content":"OK"…}}]}
+```
+
+- 20/21 → 200 `OK`; `google/gemma-4-26b-a4b-it:free` → 503 `All LLM providers are unavailable`
+  (`attempts: cehpoint 401 / keplerbig 429 / blockrun 429 / kepler 429`).
+- Платные id без `sk-gl-`-ключа → 401 `This model requires a valid GrexLabs API key`.
+- Лимиты (docs + dev.to 25.12.2026): 20 req/10 с, 60/min, **100 req/UTC-день на IP**; SSE-стриминг и vision работают.
+- Бонусом keyless: `/api/v1/search`, `/api/v1/images/generations` (200, provider `a0`).
+- Cloudflare периодически отдаёт `403 Just a moment...` (`cf-mitigated: challenge`) — нужен ретрай; через браузерный `fetch` проходит всегда.
+
+### keysapiaifree — `free-ai` без ключа (новое 2026-12-31)
+
+`https://api.keysapiaifree.com/v1/chat/completions`, модель `free-ai`, 4 запроса подряд → 200 `OK`.
+Заголовки: `x-ratelimit-limit-requests: 10000`, `x-ratelimit-limit-tokens: 10000000`, PHP/8.3.37 за Cloudflare.
+
+### Vireonix, llmfaucet, rexua — что не сработало (2026-12-31)
+
+- `https://vireonix.ai/v1` (`auto`, заявлено 20M input/200k output токенов в час на IP) → **502** `Vireonix is temporarily unavailable` (3 попытки).
+- `https://api.llmfaucet.dev/v1` (роутер по keyless-источникам, `Bearer free`) → домены **не резолвятся**, проект не задеплоен.
+- `https://rexua.vercel.app/v1` — `/models` 200 (`hy3`, `mimo-v2.5`, `deepseek-v4-flash`), чат → 500 `FUNCTION_INVOCATION_FAILED`.
+
+### Pollinations Classic — уточнения (2026-12-31)
+
+- Keyless-вход именно `POST https://text.pollinations.ai/openai/chat/completions` (или `/openai`) с `model=openai-fast` → фактически исполняет `gpt-6-luna-classic`.
+- Ответы **кэшируются** (`cache-control: max-age=31536000`, `x-cache: HIT`, `x-cache-date 2026-12-10`) — повторный промпт отдаётся мгновенно.
+- Лимиты (dev.to, 25.12.2026): 1 текстовый запрос / 45 с, 100 ответов/сутки на IP, промпт до 16k символов, ответ до 1500 токенов.
+- Свежий уникальный промпт: `503 The Classic API is at its limit right now` либо `403 Classic text isn't available from your region right now`.
+- `https://gen.pollinations.ai/v1/chat/completions` — **не бесплатный**: 401 `A valid API key is required` (ключ на enter.pollinations.ai или x402/USDC); `/models` там 553 модели.
+
+### Поиск по каталогам без ключа: `api.keenable.ai/v1/search/public`
+
+`POST https://api.keenable.ai/v1/search/public` с заголовком `X-Keenable-Title: <название проекта>` — без ключа, 10 результатов, `mode=pro`.
+Через него найдены `flm.stonech.at`, `grexlabs.in`, `freellmapi.co`, `0xzr/freellmpool`, `mrlupien-ai/free-llm-apis`, dev.to-обзор 8 no-key API.
+Приватный `/v1/search` требует бесплатный ключ (100k req/мес).
 
 ### 0vai и HopeXAI (новое 2026-12-31)
 
@@ -91,23 +138,32 @@ curl -s https://hopexfreeai.vercel.app/v1/chat/completions \
 
 ## 1b. Воспроизведение: `python3 scripts/verify_all.py`
 
-Проверяет 19 адресов (18 keyless + FLOPMesh с минтингом ключа) запросом
-`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31:
+Проверяет 24 адреса (21 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
+`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 (после добавления 0vai/HopeXAI/GrexLabs/keysapiai):
 
 ```
-kilo-gateway       200    1.3s  OK      pollinations       200    0.8s  OK
-kilo-router        200    1.0s  OK      freellmapi-freeai  200    1.6s  OK
-blockrun           200    1.2s  OK      flm                200    0.7s  OK
-ovh                429    1.4s  (2 RPM) apisfreellm        200    0.9s  OK
-aihorde            503   21.8s  (очередь) omni-hub         200    0.7s  OK
-murakumo           200    1.5s  OK      jarvisclaw         200    2.1s  OK
-vllm-host-151      200    0.2s  OK      llamacpp-141       200   15.4s  OK
-llamacpp-72        200    5.8s  OK      koboldcpp-108      200    0.7s  OK
-litellm-192        200    1.0s  OK      ollama-95          200    1.2s  OK
-flopmesh-mint      429  network_enrollment_limit (3 ключа / 24 ч на сеть)
+kilo-gateway      200  1.3s OK    pollinations      200  0.5s OK
+kilo-router       200  1.0s OK    freellmapi-freeai 200  1.5s OK
+blockrun          429  (capacity) flm               200  1.8s OK
+ovh               429  (2 RPM)    apisfreellm       200  0.9s OK
+aihorde           200  33.3s OK   omni-hub          200  0.7s OK
+murakumo          200  1.7s OK    jarvisclaw        200  1.9s OK
+vllm-host-151     200  0.2s OK    llamacpp-141      200  45.2s OK
+llamacpp-72       200  0.6s OK    koboldcpp-108     200  0.7s OK
+litellm-192       200  0.9s OK    ollama-95         200  6.2s OK
+zerovai           200  1.2s (max_tokens 300 — иначе пустой content)
+grexlabs          200  (200/403 CF challenge — ретраить)
+keysapiai         200  OK
+flopmesh-mint     429  network_enrollment_limit (3 ключа/24 ч на сеть)
+hopexai-mint      200  OK
 ```
 
-**17/19 → 200** на повторном прогоне (AI Horde на этот раз 200 за 33 s, BlockRun ответил развёрнуто `OK". The user says: "Reply with exactly` — т.е. модель не совсем послушна). Флейки: OVH (per-model bucket 2 RPM — пауза 30 s) и FLOPMesh (лимит 3 ключа/24 ч на сеть; ключ выдаётся один раз, дальше работает уже выданный).
+**18/21 → 200** на этом прогоне. Флейки: OVH (per-model bucket 2 RPM — пауза 30 s),
+BlockRun (`free model capacity exhausted`), FLOPMesh (3 ключа/24 ч на сеть, ключ выдаётся один раз),
+GrexLabs (Cloudflare challenge на части запросов).
+
+Первый прогон (до добавления новых маршрутов) дал 17/19 → 200. BlockRun иногда отвечает развёрнуто
+(`OK". The user says: "Reply with exactly` — т.е. модель не совсем послушна).
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
@@ -433,6 +489,10 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 ## 5. Каталоги-источники
 
 - https://github.com/ons96/free-llm-index — `free_llm_providers.json` (86 провайдеров, signup_method, модели, rpm/rpd)
+- https://grexlabs.in/free-anonymous-api — 20 keyless `:free` моделей (наш лучший по числу моделей анонимный каталог)
+- https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo — замеры 8 no-key API (лимиты на IP)
+- https://llms.free/apis — 9 verified-free API (ключ после регистрации); https://freellmapi.co/free-llm-api-no-signup
+- https://github.com/0xzr/freellmpool, https://github.com/mrlupien-ai/free-llm-apis, https://github.com/RobertoTornel/free-inference, https://github.com/peter123023/awesome-free-llm-api
 - https://computeradar.tech/api/v1/free-llms — JSON, 19 живых $0/$0 моделей, обновление раз в 6 ч
 - https://github.com/nconfigxz/0vai, https://github.com/nconfigxz/hopexfreeai — свежие anonymous/key-mint шлюзы (см. §1)
 - https://github.com/magnumopuscloud-eng/MagnumOpusRouter — zero-key роутер на 198 моделей / 69 провайдеров (локальный)
