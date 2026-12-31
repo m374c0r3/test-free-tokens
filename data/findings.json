@@ -3229,5 +3229,32 @@
   },
   "gate": "ZeroGPU quota per IP: 'exceeded your ZeroGPU quota (90s requested vs 0s left)' / 'exceeded your ZeroGPU runs limit' — нужен бесплатный HF-токен",
   "note": "chat.qwen.ai и chat.qwenlm.ai /api/chat/completions -> 504 alibaba-ga с нашего IP"
+ },
+ "secrets_wtf_portscan_2026_12_31": {
+  "script": "scripts/portscan_sw.py (182 хоста secrets-wtf × 20 портов)",
+  "raw": "data/pscan_wave11.txt",
+  "hits": 50,
+  "chat200": 32,
+  "new": {
+   "51.68.160.101": [
+    "4000",
+    "5000",
+    "5001",
+    "8000",
+    "8080 — 30 моделей GLM-5.4, Neutrino-2, Nemotron-Labs-Cascade-3-30B, DeepSeek-V4.1-Flash-Uncensored, INTELLECT-4 — все 200 (ответ не следует промпту: заученное приветствие)"
+   ],
+   "57.129.69.177": [
+    "тот же 30-модельный Express-прокси"
+   ],
+   "45.122.244.217:1234": "gpt-oss-20b / gpt-120b -> 200 OK",
+   "188.40.85.243:11434": "40 моделей, чат 200",
+   "195.201.34.206:11434,1234": "DeepSeek-R1/FLUX/SDXL -> 200",
+   "5.189.170.250:11434": "24 модели (glm-5.3:cloud) -> 200",
+   "144.76.1.154:11434": "27 моделей -> 200",
+   "180.150.6.85:11434": "4 модели (:cloud) -> 200",
+   "145.241.253.60:11434": "25 моделей, 401 (пароль)",
+   "185.209.113.184:11434": "8 моделей, 500 unable to load model"
+  },
+  "noise": "часть Ollama-хостов имеет мусорные теги ('103.249.201.108:9882/trigger/cfg:p')"
  }
 }
