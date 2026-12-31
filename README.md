@@ -17,6 +17,18 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### 5-й проход Shodan (2026-12-31): koboldcpp
+
+Запрос `"koboldcpp"` → 7 новых IP; портскан нашёл 3 открытых `/v1`:
+
+| Хост | Модель | Чат |
+|---|---|---|
+| `108.181.152.142:5001` | `koboldcpp/TheDrummer_Cydonia-24B-v4.3-Q4_K_M` | **200 OK** |
+| `68.93.183.86:5001` | `koboldcpp/mistral.7b.darksapling-v2.0.gguf_v2.q4_k_m` | **200 OK** (отвечает развёрнуто, не «OK») |
+| `73.164.171.242:5001` | `inactive` | 500 `model failed to generate` |
+
+Итого по 5 проходам: **226 IP**, **120 проверенных открытых `/v1` эндпоинтов**.
+
 ### 4-й проход Shodan (2026-12-31): +28 IP, 7 новых открытых `/v1`
 
 Запросы через agent-browser: `"llama.cpp" gzip is not supported`, `ollama "Ollama is running"`, `"llama-server"`, `"vllm" "v1/models"`, `"llama.cpp" port:8080`. Собрано 28 IP, всего в репозитории **219 IP** (`data/shodan_ips.txt`). Портскан по `8080,8081,11434,11435,8000,8001,1234,4000,3000,5000,5001,8008,9000,5002,7000`.
