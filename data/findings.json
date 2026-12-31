@@ -3740,6 +3740,28 @@
    "31.97.142.73:3000 (0.11.3) 401",
    "91.203.132.244:3000 (0.13.4) 401"
   ],
-  "signup": "закрыт админами (POST /api/v1/auths/signup -> 403, enable_signup=false)"
+  "signup": "закрыт админами (POST /api/v1/auths/signup -> 403, enable_signup=false)",
+  "port_map": {
+   "works_200": [
+    "80",
+    "3000",
+    "3001",
+    "4000",
+    "5001",
+    "7860"
+   ],
+   "500": [
+    "8080"
+   ],
+   "404": [
+    "6333",
+    "8000",
+    "11434",
+    "1234"
+   ],
+   "total_chat_routes": "3 hosts x 6 ports = 18 keyless роутов /api/chat/completions"
+  },
+  "port_check_nonce": "OK-owp (claude-opus-5-5) на 18 адресах",
+  "extra": "на тех же хостах также открыты LiteLLM /v1 (4000/3000 в verify_all) и Ollama 11434 (в verify_all)"
  }
 }
