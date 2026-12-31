@@ -10,11 +10,18 @@ import json, sys, time, urllib.request, urllib.error
 
 UA = {"User-Agent": "curl/8", "Content-Type": "application/json"}
 
-def post(url, body, headers=None, timeout=60):
+import ssl
+
+_INSECURE = ssl.create_default_context()
+_INSECURE.check_hostname = False
+_INSECURE.verify_mode = ssl.CERT_NONE
+
+def post(url, body, headers=None, timeout=60, insecure=False):
     h = dict(UA); h.update(headers or {})
     r = urllib.request.Request(url, data=json.dumps(body).encode(), headers=h, method="POST")
+    ctx = _INSECURE if (insecure or url.startswith("https://192.12.") or url.startswith("https://192.48.")) else None
     try:
-        with urllib.request.urlopen(r, timeout=timeout) as resp:
+        with urllib.request.urlopen(r, timeout=timeout, context=ctx) as resp:
             return resp.status, resp.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode("utf-8", "replace")
@@ -81,6 +88,13 @@ ROUTES = [
     ("sri-3001", "http://192.48.80.99:3001/v1/chat/completions", "claude-opus-4-8", {}),
     ("sri-8000", "http://192.12.198.5:8000/v1/chat/completions", "gpt-5.2-pro", {}),
     ("sri-8080", "http://192.12.199.5:8080/v1/chat/completions", "gemini-2.5-pro", {}),
+    ("sri-6333", "http://192.12.16.100:6333/v1/chat/completions", "gpt-4o-mini", {}),
+    ("sri-7860", "http://192.12.16.100:7860/v1/chat/completions", "claude-opus-4-8", {}),
+    ("sri-8888", "http://192.12.16.100:8888/v1/chat/completions", "azure/gpt-5.5", {}),
+    ("sri-80", "http://192.12.16.100:80/v1/chat/completions", "llama-3.1-8b", {}),
+    ("sri-888", "http://192.12.16.100:888/v1/chat/completions", "gpt-3.5-turbo", {}),
+    ("sri-443", "https://192.12.16.100:443/v1/chat/completions", "gpt-4o", {}),
+    ("sri-8443", "https://192.12.16.100:8443/v1/chat/completions", "claude-sonnet-4-5", {}),
     ("owui-157", "http://157.245.193.55:3000/api/chat/completions", "claude-opus-5-5", {}),
     ("owui-207", "http://207.148.73.210:3000/api/chat/completions", "gemini-4-neon", {}),
     ("owui-45", "http://45.32.114.54:3000/api/chat/completions", "grok-4.7", {}),
