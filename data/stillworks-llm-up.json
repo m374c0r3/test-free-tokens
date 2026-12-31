@@ -1,0 +1,2600 @@
+{
+  "count": 50,
+  "disclaimer": "Every entry was verified by a real call carrying no Authorization header, at the time shown, from this service's own IP address. Keyless quotas are commonly per-IP: an endpoint verified here can still answer 402 or 429 from yours. These are other people's free services and can add a key requirement or disappear at any moment.",
+  "generated_at": "2026-12-31T01:21:48.677441654Z",
+  "models": [
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen7b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T07:56:39.191098Z",
+      "latency_ms": 297,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:56:04.5741Z",
+          "last_ok": "2026-12-30T07:56:04.5741Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:55:33.455231Z",
+          "last_ok": "2026-12-30T07:55:33.455231Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:55:02.673454Z",
+          "last_ok": "2026-12-30T07:55:02.673454Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:56:39.189306Z",
+          "last_ok": "2026-12-30T07:56:39.189306Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen-vl",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T15:22:11.778321Z",
+      "latency_ms": 300,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:57:58.966219Z",
+          "last_ok": "2026-12-25T07:57:58.966219Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:57:27.718308Z",
+          "last_ok": "2026-12-25T07:57:27.718308Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:56:57.268141Z",
+          "last_ok": "2026-12-25T07:56:57.268141Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:58:32.559073Z",
+          "last_ok": "2026-12-25T07:58:32.559073Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "pollinations",
+      "base_url": "https://text.pollinations.ai",
+      "chat_path": "/openai",
+      "auth_mode": "none",
+      "model": "openai-fast",
+      "tier": "anonymous",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-31T00:22:30.443495Z",
+      "latency_ms": 302,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T08:22:15.576004Z",
+          "last_ok": "2026-12-30T08:22:15.576004Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T08:21:45.181354Z",
+          "last_ok": "2026-12-30T08:21:45.181354Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-30T08:21:14.790743Z",
+          "last_ok": "2026-12-30T08:21:14.790743Z"
+        },
+        "vision": {
+          "claimed": false,
+          "supported": false,
+          "checked_at": "2026-12-30T08:22:49.483475Z",
+          "last_ok": null,
+          "last_error": "This model does not support image input"
+        }
+      },
+      "recent_attempts": 168,
+      "recent_successes": 168,
+      "openai_base_url": "https://text.pollinations.ai/openai",
+      "auth": "none",
+      "answered": "168/168",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "mistral",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T12:22:11.790298Z",
+      "latency_ms": 320,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:58:06.014146Z",
+          "last_ok": "2026-12-24T07:58:06.014146Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:57:35.050538Z",
+          "last_ok": "2026-12-24T07:57:35.050538Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:57:03.13529Z",
+          "last_ok": "2026-12-24T07:57:03.13529Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:58:36.729236Z",
+          "last_ok": "2026-12-24T07:58:36.729236Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen-coder",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T16:22:12.718623Z",
+      "latency_ms": 404,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:55:56.187744Z",
+          "last_ok": "2026-12-25T07:55:56.187744Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:55:25.612221Z",
+          "last_ok": "2026-12-25T07:55:25.612221Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:54:54.897671Z",
+          "last_ok": "2026-12-25T07:54:54.897671Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T07:56:26.639229Z",
+          "last_ok": "2026-12-25T07:56:26.639229Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "auto-chat",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T07:22:14.758654Z",
+      "latency_ms": 481,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:58:04.515328Z",
+          "last_ok": "2026-12-27T07:58:04.515328Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:57:33.100828Z",
+          "last_ok": "2026-12-27T07:57:33.100828Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:57:01.830199Z",
+          "last_ok": "2026-12-27T07:57:01.830199Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:58:35.242694Z",
+          "last_ok": "2026-12-27T07:58:35.242694Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "auto",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T06:22:12.633414Z",
+      "latency_ms": 486,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:55:59.221778Z",
+          "last_ok": "2026-12-27T07:55:59.221778Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:55:28.009946Z",
+          "last_ok": "2026-12-27T07:55:28.009946Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:54:56.309143Z",
+          "last_ok": "2026-12-27T07:54:56.309143Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T07:56:29.695889Z",
+          "last_ok": "2026-12-27T07:56:29.695889Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Qwen3.8-27B",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T15:22:43.033242Z",
+      "latency_ms": 550,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T08:17:21.273613Z",
+          "last_ok": "2026-12-25T08:17:21.273613Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:19:52.233118Z",
+          "last_ok": "2026-12-24T08:19:52.233118Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:19:21.386724Z",
+          "last_ok": "2026-12-24T08:19:21.386724Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T08:17:52.139553Z",
+          "last_ok": "2026-12-25T08:17:52.139553Z"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 6,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "6/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen3-8b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T13:22:12.933516Z",
+      "latency_ms": 672,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:58:02.127886Z",
+          "last_ok": "2026-12-29T07:58:02.127886Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:57:31.546959Z",
+          "last_ok": "2026-12-29T07:57:31.546959Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:57:00.989487Z",
+          "last_ok": "2026-12-29T07:57:00.989487Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:58:32.531345Z",
+          "last_ok": "2026-12-29T07:58:32.531345Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "deepseek-r1-7b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T16:22:12.310376Z",
+      "latency_ms": 683,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:55:59.789299Z",
+          "last_ok": "2026-12-24T07:55:59.789299Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:55:27.860402Z",
+          "last_ok": "2026-12-24T07:55:27.860402Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:54:56.405062Z",
+          "last_ok": "2026-12-24T07:54:56.405062Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T07:56:31.895418Z",
+          "last_ok": "2026-12-24T07:56:31.895418Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "reflection/beam-contributor",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T19:22:16.742362Z",
+      "latency_ms": 772,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-26T08:05:30.595134Z",
+          "last_ok": "2026-12-26T08:05:30.595134Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-26T08:04:43.317849Z",
+          "last_ok": "2026-12-26T08:04:43.317849Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-26T08:04:04.526365Z",
+          "last_ok": "2026-12-26T08:04:04.526365Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-26T08:06:07.530554Z",
+          "last_ok": null,
+          "last_error": "This model supports text input only. This conversation contains an image. Remove the image from the conversation, or use a model whose `input_modalities` include `image`, and try again."
+        }
+      },
+      "recent_attempts": 11,
+      "recent_successes": 11,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "11/11",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T13:22:18.288078Z",
+      "latency_ms": 791,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-17T08:03:19.546727Z",
+          "last_ok": "2026-12-17T08:03:19.546727Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-17T08:02:47.799667Z",
+          "last_ok": "2026-12-17T08:02:47.799667Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-17T08:02:16.091266Z",
+          "last_ok": "2026-12-17T08:02:16.091266Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-17T08:03:54.920101Z",
+          "last_ok": "2026-12-17T08:03:54.920101Z"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "kilo-auto/small",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T13:22:17.49284Z",
+      "latency_ms": 794,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-16T08:05:45.922182Z",
+          "last_ok": "2026-12-16T08:05:45.922182Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-16T08:05:15.057909Z",
+          "last_ok": "2026-11-30T17:14:33.488119Z",
+          "last_error": "JSON is valid but ignores the schema: no city"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-16T08:04:44.355995Z",
+          "last_ok": "2026-12-16T08:04:44.355995Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-16T08:06:16.793118Z",
+          "last_ok": "2026-12-16T08:06:16.793118Z"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "json_schema"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "upstage/solar-mini-4-5-free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T10:22:18.082231Z",
+      "latency_ms": 816,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-15T08:03:05.166453Z",
+          "last_ok": "2026-12-15T08:03:05.166453Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-15T08:02:33.803592Z",
+          "last_ok": "2026-12-15T08:02:33.803592Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-15T08:02:03.026129Z",
+          "last_ok": "2026-12-15T08:02:03.026129Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-15T08:03:35.541215Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen3-coder",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T11:22:12.841054Z",
+      "latency_ms": 888,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:58:00.942803Z",
+          "last_ok": "2026-12-26T07:58:00.942803Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:57:30.168826Z",
+          "last_ok": "2026-12-26T07:57:30.168826Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:56:59.525478Z",
+          "last_ok": "2026-12-26T07:56:59.525478Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:58:31.320325Z",
+          "last_ok": "2026-12-26T07:58:31.320325Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T11:22:16.48701Z",
+      "latency_ms": 892,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:05:38.397034Z",
+          "last_ok": "2026-12-19T08:05:38.397034Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:05:06.325584Z",
+          "last_ok": "2026-12-19T08:05:06.325584Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:04:34.974453Z",
+          "last_ok": "2026-12-19T08:04:34.974453Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-19T08:06:08.864814Z",
+          "last_ok": "2026-12-02T17:15:10.77412Z",
+          "last_error": "Provider returned error"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "openrouter/free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T11:22:17.409091Z",
+      "latency_ms": 918,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-20T08:08:39.442797Z",
+          "last_ok": "2026-12-20T08:08:39.442797Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": false,
+          "checked_at": "2026-12-20T08:08:06.439968Z",
+          "last_ok": "2026-12-03T17:14:19.941713Z",
+          "last_error": "content is not a JSON object: ```json"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-20T08:07:35.041724Z",
+          "last_ok": "2026-12-20T08:07:35.041724Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-20T08:09:10.20719Z",
+          "last_ok": "2026-12-03T17:15:22.731731Z",
+          "last_error": "Provider returned error"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "json_schema"
+      ]
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "deepseek-r1",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T07:58:48.063708Z",
+      "latency_ms": 997,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:58:17.249384Z",
+          "last_ok": "2026-12-30T07:58:17.249384Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:57:43.635185Z",
+          "last_ok": "2026-12-30T07:57:43.635185Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:57:10.726067Z",
+          "last_ok": "2026-12-30T07:57:10.726067Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T07:58:48.061704Z",
+          "last_ok": "2026-12-30T07:58:48.061704Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "auto-reasoning",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T07:22:12.950103Z",
+      "latency_ms": 1031,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:55:59.406431Z",
+          "last_ok": "2026-12-29T07:55:59.406431Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:55:28.439623Z",
+          "last_ok": "2026-12-29T07:55:28.439623Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:54:56.539209Z",
+          "last_ok": "2026-12-29T07:54:56.539209Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T07:56:30.119522Z",
+          "last_ok": "2026-12-29T07:56:30.119522Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen25-vl",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T15:22:13.080847Z",
+      "latency_ms": 1123,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:55:58.237545Z",
+          "last_ok": "2026-12-26T07:55:58.237545Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:55:27.225673Z",
+          "last_ok": "2026-12-26T07:55:27.225673Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:54:55.938548Z",
+          "last_ok": "2026-12-26T07:54:55.938548Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T07:56:28.933027Z",
+          "last_ok": "2026-12-26T07:56:28.933027Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "auto-fast",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T07:22:14.273194Z",
+      "latency_ms": 1318,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:57:59.051385Z",
+          "last_ok": "2026-12-28T07:57:59.051385Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:57:28.424032Z",
+          "last_ok": "2026-12-28T07:57:28.424032Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:56:57.895353Z",
+          "last_ok": "2026-12-28T07:56:57.895353Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:58:29.486052Z",
+          "last_ok": "2026-12-28T07:58:29.486052Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "~recursive/flint-latest:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T15:22:19.750014Z",
+      "latency_ms": 1432,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-18T08:03:11.725518Z",
+          "last_ok": "2026-12-18T08:03:11.725518Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-18T08:02:38.766147Z",
+          "last_ok": "2026-12-18T08:02:38.766147Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-18T08:02:05.168407Z",
+          "last_ok": "2026-12-18T08:02:05.168407Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-18T08:03:41.991946Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 11,
+      "recent_successes": 11,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "11/11",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "kilo-auto/free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T13:22:19.908057Z",
+      "latency_ms": 1615,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:05:12.180373Z",
+          "last_ok": "2026-12-24T08:05:12.180373Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:04:41.217656Z",
+          "last_ok": "2026-12-24T08:04:41.217656Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-24T08:04:10.00279Z",
+          "last_ok": "2026-12-24T08:04:10.00279Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-24T08:05:42.403153Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "recursive/flint-v1.1:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T10:22:17.091937Z",
+      "latency_ms": 1865,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-20T08:06:33.242223Z",
+          "last_ok": "2026-12-20T08:06:33.242223Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-20T08:06:00.170045Z",
+          "last_ok": "2026-12-20T08:06:00.170045Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-20T08:05:23.464974Z",
+          "last_ok": "2026-12-20T08:05:23.464974Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-20T08:07:03.65483Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "free-ai",
+      "base_url": "https://api.free.ai",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "auto-coding",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T06:22:14.851923Z",
+      "latency_ms": 2215,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:55:56.367219Z",
+          "last_ok": "2026-12-28T07:55:56.367219Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:55:25.773529Z",
+          "last_ok": "2026-12-28T07:55:25.773529Z"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:54:54.986712Z",
+          "last_ok": "2026-12-28T07:54:54.986712Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T07:56:26.938339Z",
+          "last_ok": "2026-12-28T07:56:26.938339Z"
+        }
+      },
+      "recent_attempts": 1,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.free.ai/v1",
+      "auth": "none",
+      "answered": "1/1",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "stealth/glyph-cluster",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T15:22:17.928041Z",
+      "latency_ms": 1964,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-22T08:03:23.115152Z",
+          "last_ok": null,
+          "last_error": "This model does not support structured output. Remove it and retry."
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-22T08:02:36.681722Z",
+          "last_ok": null,
+          "last_error": "This model does not support structured output. Remove it and retry."
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-22T08:02:06.408876Z",
+          "last_ok": "2026-12-22T08:02:06.408876Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-22T08:04:14.89612Z",
+          "last_ok": null,
+          "last_error": "This model does not support image or file input. Remove it and retry."
+        }
+      },
+      "recent_attempts": 11,
+      "recent_successes": 10,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "10/11",
+      "proved": [
+        "tools"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "json_schema",
+        "json_object",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T13:22:16.695485Z",
+      "latency_ms": 799,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-17T08:05:32.015169Z",
+          "last_ok": "2026-12-17T08:05:32.015169Z"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-17T08:04:58.710582Z",
+          "last_ok": "2026-12-17T08:04:58.710582Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-17T08:04:25.539418Z",
+          "last_ok": "2026-12-17T08:04:25.539418Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-17T08:06:02.405636Z",
+          "last_ok": null,
+          "last_error": "Bad Request"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 9,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "9/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "liquid/lfm-3-1.7b:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T14:22:25.254038Z",
+      "latency_ms": 9271,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-22T08:06:02.639479Z",
+          "last_ok": "2026-12-22T08:06:02.639479Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-22T08:05:18.923159Z",
+          "last_ok": "2026-12-05T07:37:40.382298Z",
+          "last_error": "Provider returned error"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-22T08:04:48.59917Z",
+          "last_ok": "2026-12-22T08:04:48.59917Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-22T08:06:32.921523Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 9,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "9/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "particle-ai/particle-1:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T08:04:03.384031Z",
+      "latency_ms": 1842,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-30T08:04:03.381087Z",
+          "last_ok": "2026-12-30T08:04:03.381087Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-30T08:03:03.667878Z",
+          "last_ok": "2026-12-30T08:03:03.667878Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-30T08:02:20.523145Z",
+          "last_ok": "2026-12-30T08:02:20.523145Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T08:04:33.883033Z",
+          "last_ok": "2026-11-27T17:15:08.660086Z",
+          "last_error": "Provider returned error"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 3,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "3/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "llm7",
+      "base_url": "https://api.llm7.io",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "gpt-oss:20b",
+      "tier": "turbo",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-30T01:22:18.748336Z",
+      "latency_ms": 1066,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": false,
+          "checked_at": "2026-12-27T08:09:35.727454Z",
+          "last_ok": "2026-11-10T17:18:09.88147Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 3025 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:09:05.363948Z",
+          "last_ok": "2026-11-18T17:15:32.844634Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 30 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-27T08:08:34.972456Z",
+          "last_ok": "2026-11-24T17:14:55.359516Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 3086 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "vision": {
+          "claimed": false,
+          "supported": false,
+          "checked_at": "2026-12-27T08:10:06.051151Z",
+          "last_ok": null,
+          "last_error": "Model 'gpt-oss:20b' does not support vision input."
+        }
+      },
+      "recent_attempts": 31,
+      "recent_successes": 6,
+      "openai_base_url": "https://api.llm7.io/v1",
+      "auth": "none",
+      "answered": "6/31",
+      "proved": [
+        "tools",
+        "json_schema"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "json_object",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "prime-intellect/intellect-4:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-28T11:22:18.179172Z",
+      "latency_ms": 622,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:03:32.740266Z",
+          "last_ok": "2026-12-19T08:03:32.740266Z"
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:03:01.381249Z",
+          "last_ok": "2026-12-19T08:03:01.381249Z"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-19T08:02:29.847027Z",
+          "last_ok": "2026-12-19T08:02:29.847027Z"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-19T08:04:02.972277Z",
+          "last_ok": null,
+          "last_error": "No endpoints found that support image input"
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "1/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "llm7",
+      "base_url": "https://api.llm7.io",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "mistral-Nemo-Instruct-2407",
+      "tier": "turbo",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-29T22:22:19.577475Z",
+      "latency_ms": 1858,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-26T08:07:10.939586Z",
+          "last_ok": "2026-11-16T17:16:18.965937Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 30 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:06:40.504236Z",
+          "last_ok": "2026-11-22T17:16:06.578875Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 3600 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "tools": {
+          "claimed": false,
+          "supported": false,
+          "checked_at": "2026-12-26T08:06:08.213261Z",
+          "last_ok": null,
+          "last_error": "Model 'mistral-Nemo-Instruct-2407' does not support tools."
+        },
+        "vision": {
+          "claimed": false,
+          "supported": false,
+          "checked_at": "2026-12-26T08:07:41.302003Z",
+          "last_ok": null,
+          "last_error": "Model 'mistral-Nemo-Instruct-2407' does not support vision input."
+        }
+      },
+      "recent_attempts": 30,
+      "recent_successes": 3,
+      "openai_base_url": "https://api.llm7.io/v1",
+      "auth": "none",
+      "answered": "3/30",
+      "proved": [
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "tools",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "llm7",
+      "base_url": "https://api.llm7.io",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "gemma4:31b",
+      "tier": "turbo",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-25T03:22:18.777647Z",
+      "latency_ms": 818,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": false,
+          "checked_at": "2026-12-29T08:07:19.141819Z",
+          "last_ok": null,
+          "last_error": "Your free token allowance has been reached. Please retry in 17561 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-29T08:06:48.823695Z",
+          "last_ok": null,
+          "last_error": "Your free token allowance has been reached. Please retry in 30 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "tools": {
+          "claimed": true,
+          "supported": false,
+          "checked_at": "2026-12-29T08:06:18.536633Z",
+          "last_ok": "2026-08-09T15:36:49.682921Z",
+          "last_error": "Your free token allowance has been reached. Please retry in 17622 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        },
+        "vision": {
+          "claimed": true,
+          "supported": false,
+          "checked_at": "2026-12-29T08:07:49.403357Z",
+          "last_ok": null,
+          "last_error": "Your free token allowance has been reached. Please retry in 30 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing"
+        }
+      },
+      "recent_attempts": 31,
+      "recent_successes": 1,
+      "openai_base_url": "https://api.llm7.io/v1",
+      "auth": "none",
+      "answered": "1/31",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Qwen3Guard-Gen-0.6B",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T11:27:40.635854Z",
+      "latency_ms": 364,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:18:58.943484Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:18:28.679522Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:17:58.416384Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:19:29.217032Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "liquid/lfm-2.5-2.6b:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-02T07:27:25.317815Z",
+      "latency_ms": 403,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-14T08:03:42.568217Z",
+          "last_ok": "2026-10-31T17:14:25.222797Z",
+          "last_error": "The requested model 'liquid/lfm-2.5-2.6b:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-14T08:02:47.812455Z",
+          "last_ok": "2026-10-31T17:13:54.673515Z",
+          "last_error": "The requested model 'liquid/lfm-2.5-2.6b:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-14T08:02:01.317623Z",
+          "last_ok": "2026-10-21T17:14:52.362484Z",
+          "last_error": "The requested model 'liquid/lfm-2.5-2.6b:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-14T08:04:15.230563Z",
+          "last_ok": null,
+          "last_error": "The requested model 'liquid/lfm-2.5-2.6b:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        }
+      },
+      "recent_attempts": 11,
+      "recent_successes": 0,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "0/11",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Qwen3Guard-Gen-8B",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T10:27:43.005574Z",
+      "latency_ms": 475,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-24T08:16:19.431388Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:20:29.754582Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-23T08:19:59.485172Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-24T08:16:49.701187Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen3-vl-30b-a3b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T00:27:40.197804Z",
+      "latency_ms": 502,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:18:58.750732Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:18:28.489502Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:17:58.226144Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:19:29.011606Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "poolside/laguna-xs-2.1:free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-10-31T09:27:26.166558Z",
+      "latency_ms": 508,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-21T08:04:19.622109Z",
+          "last_ok": null,
+          "last_error": "The requested model 'poolside/laguna-xs-2.1:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-21T08:03:49.418273Z",
+          "last_ok": null,
+          "last_error": "The requested model 'poolside/laguna-xs-2.1:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "tools": {
+          "claimed": true,
+          "supported": null,
+          "checked_at": "2026-12-21T08:03:14.792081Z",
+          "last_ok": null,
+          "last_error": "The requested model 'poolside/laguna-xs-2.1:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-21T08:04:49.850655Z",
+          "last_ok": null,
+          "last_error": "The requested model 'poolside/laguna-xs-2.1:free' does not exist. Please use an exact model id as listed on /api/gateway/models. If this is a newly released model, please try again in a few minutes."
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 0,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "0/10",
+      "proved": [],
+      "claimed_unproved": [
+        "tools"
+      ],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "nemotron3-nano-30b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T03:27:56.855649Z",
+      "latency_ms": 542,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:17:13.623715Z",
+          "last_ok": "2026-11-18T17:29:34.899286Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:22:00.591876Z",
+          "last_ok": "2026-11-18T17:29:04.113477Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:21:30.327252Z",
+          "last_ok": "2026-11-18T17:28:31.835356Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-27T08:17:43.896124Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "gpt-oss-120b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T13:27:45.870613Z",
+      "latency_ms": 546,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:18:20.512793Z",
+          "last_ok": "2026-11-16T17:27:04.352553Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:17:50.243582Z",
+          "last_ok": "2026-11-16T17:26:30.39508Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-24T08:17:19.978005Z",
+          "last_ok": "2026-11-16T17:25:56.704733Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-24T08:18:50.784075Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "gemma-4-26b-a4b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T01:27:36.058694Z",
+      "latency_ms": 566,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:18:28.701054Z",
+          "last_ok": "2026-11-17T17:29:36.1783Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T08:20:53.744977Z",
+          "last_ok": "2026-11-17T17:29:05.676637Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-25T08:20:23.476444Z",
+          "last_ok": "2026-11-17T17:28:35.17969Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:18:58.969782Z",
+          "last_ok": "2026-11-17T17:30:06.828691Z",
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "nemotron3-omni-30b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T02:27:39.497749Z",
+      "latency_ms": 574,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T08:16:57.696804Z",
+          "last_ok": "2026-11-20T17:29:01.784642Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T08:20:29.826685Z",
+          "last_ok": "2026-11-20T17:28:30.876185Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T08:19:59.567408Z",
+          "last_ok": "2026-11-20T17:27:59.880322Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-29T08:17:27.962285Z",
+          "last_ok": "2026-11-20T17:29:33.534454Z",
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "kilo-gateway",
+      "base_url": "https://api.kilo.ai",
+      "chat_path": "/api/gateway/chat/completions",
+      "auth_mode": "none",
+      "model": "nvidia/nemotron-3.5-lightning-free",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-12-14T11:23:07.10086Z",
+      "latency_ms": 585,
+      "capabilities": {
+        "json_object": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-28T08:05:03.802146Z",
+          "last_ok": "2026-12-11T08:05:52.417161Z",
+          "last_error": "Model ID 'nvidia/nemotron-3.5-lightning-free' is no longer supported. Use 'nvidia/nemotron-3.5-lightning:free' instead."
+        },
+        "json_schema": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-28T08:04:33.619471Z",
+          "last_ok": "2026-12-11T08:05:19.778589Z",
+          "last_error": "Model ID 'nvidia/nemotron-3.5-lightning-free' is no longer supported. Use 'nvidia/nemotron-3.5-lightning:free' instead."
+        },
+        "tools": {
+          "claimed": true,
+          "supported": true,
+          "checked_at": "2026-12-28T08:04:03.225813Z",
+          "last_ok": "2026-12-11T08:04:21.746922Z",
+          "last_error": "Model ID 'nvidia/nemotron-3.5-lightning-free' is no longer supported. Use 'nvidia/nemotron-3.5-lightning:free' instead."
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-28T08:05:33.978387Z",
+          "last_ok": null,
+          "last_error": "Model ID 'nvidia/nemotron-3.5-lightning-free' is no longer supported. Use 'nvidia/nemotron-3.5-lightning:free' instead."
+        }
+      },
+      "recent_attempts": 10,
+      "recent_successes": 0,
+      "openai_base_url": "https://api.kilo.ai/api/gateway",
+      "auth": "none",
+      "answered": "0/10",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "gpt-oss-20b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T16:27:38.812377Z",
+      "latency_ms": 588,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-18T08:18:05.610692Z",
+          "last_ok": "2026-11-10T17:26:15.804608Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T08:20:44.102427Z",
+          "last_ok": "2026-11-09T17:30:52.314879Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-30T08:20:13.837575Z",
+          "last_ok": "2026-11-09T17:30:21.263469Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-18T08:18:35.88114Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Olala-v1.0-summarise",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-26T14:27:44.587541Z",
+      "latency_ms": 605,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-28T08:16:58.040748Z",
+          "last_ok": "2026-11-19T17:28:45.074488Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:20:45.618034Z",
+          "last_ok": "2026-11-19T17:28:13.813746Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:20:15.353578Z",
+          "last_ok": "2026-11-19T17:27:42.58977Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-28T08:17:28.307964Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Qwen3.5-9B",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T15:27:41.697427Z",
+      "latency_ms": 615,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-22T08:17:17.6246Z",
+          "last_ok": "2026-11-13T17:30:26.401068Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-21T08:21:00.517527Z",
+          "last_ok": "2026-11-13T17:29:49.494867Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-21T08:20:30.259084Z",
+          "last_ok": "2026-11-13T17:29:06.418807Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-22T08:17:47.943675Z",
+          "last_ok": "2026-11-13T17:31:00.922323Z",
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 6,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/6",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object",
+        "vision"
+      ],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Olala-v1.0-mini-7A1B",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-24T23:27:53.947784Z",
+      "latency_ms": 622,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:19:14.816258Z",
+          "last_ok": "2026-11-19T17:26:39.569534Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:18:44.553599Z",
+          "last_ok": "2026-11-19T17:26:08.412339Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-27T08:18:14.286493Z",
+          "last_ok": "2026-11-19T17:25:37.31937Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-27T08:19:45.082601Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 5,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/5",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "qwen3.6-35b-a3b",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T04:28:02.557324Z",
+      "latency_ms": 623,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-30T08:17:12.234376Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:20:29.535118Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-29T08:19:59.274757Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-30T08:17:42.503156Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 5,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/5",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "Olala-v1.0-summarize",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-18T21:28:41.535505Z",
+      "latency_ms": 654,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-28T08:18:59.055756Z",
+          "last_ok": null,
+          "last_error": "The model `Olala-v1.0-summarize` does not exist."
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-28T08:18:28.808055Z",
+          "last_ok": null,
+          "last_error": "The model `Olala-v1.0-summarize` does not exist."
+        },
+        "tools": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-28T08:17:58.55887Z",
+          "last_ok": null,
+          "last_error": "The model `Olala-v1.0-summarize` does not exist."
+        },
+        "vision": {
+          "claimed": null,
+          "supported": null,
+          "checked_at": "2026-12-28T08:19:29.304709Z",
+          "last_ok": null,
+          "last_error": "The model `Olala-v1.0-summarize` does not exist."
+        }
+      },
+      "recent_attempts": 5,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/5",
+      "proved": [],
+      "claimed_unproved": [],
+      "failed": []
+    },
+    {
+      "endpoint": "ovh-anonymous",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net",
+      "chat_path": "/v1/chat/completions",
+      "auth_mode": "none",
+      "model": "laguna-xs-2.1",
+      "chat_capable": true,
+      "openai_compatible": true,
+      "last_ok": "2026-11-21T05:27:42.274234Z",
+      "latency_ms": 659,
+      "capabilities": {
+        "json_object": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:20:29.796178Z",
+          "last_ok": "2026-11-18T17:27:05.676849Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "json_schema": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:19:59.518952Z",
+          "last_ok": "2026-11-18T17:26:21.871191Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "tools": {
+          "claimed": null,
+          "supported": true,
+          "checked_at": "2026-12-26T08:19:29.250156Z",
+          "last_ok": "2026-11-18T17:25:50.224215Z",
+          "last_error": "API rate limit exceeded"
+        },
+        "vision": {
+          "claimed": null,
+          "supported": false,
+          "checked_at": "2026-12-26T08:21:00.062563Z",
+          "last_ok": null,
+          "last_error": "API rate limit exceeded"
+        }
+      },
+      "recent_attempts": 5,
+      "recent_successes": 0,
+      "openai_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "auth": "none",
+      "answered": "0/5",
+      "proved": [
+        "tools",
+        "json_schema",
+        "json_object"
+      ],
+      "claimed_unproved": [],
+      "failed": [
+        "vision"
+      ]
+    }
+  ],
+  "ranked_by": "recent success rate, then latency"
+}

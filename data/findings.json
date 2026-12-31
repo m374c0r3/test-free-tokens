@@ -3072,5 +3072,22 @@
   "chat": "POST /v1/chat/completions -> 405 'catalog_only_directory' (не исполняет)",
   "scan_of_their_bases": "новые /models 200: synap402.com/v1 (synap-v1, чат 402 нужен sk-pool-), speka.me/v1 (nemotron-3-ultra-550b-a55b, чат 401 нужен sk-speka-live-), model.inferx.net/endpoints/v1 (401 no tenant context), api.scnet.cn/v1 404, cloud.amd.com/api/v1 NXDOMAIN, api.dots.ai/v1 NXDOMAIN, api.kimi.ai/coding/v1 401, api.kilo.ai/v1 404 html",
   "keyless_in_their_list": "только Omni Hub AI (omni-hub-api.vercel.app/v1) — уже в наших keyless"
- }
+ },
+ "stillworks_supercapybara_2026_12_31": {
+  "what": "https://stillworks.supercapybara.com/api/llm/up — JSON-API: 50 keyless-эндпоинтов, проверяемых живым вызовом БЕЗ Authorization каждый час (ranked by recent success rate)",
+  "generated_at": "2026-12-31T01:21:48Z",
+  "local_copy": "data/stillworks-llm-up.json",
+  "fields": "endpoint, base_url, chat_path, auth_mode, model, chat_capable, openai_compatible, last_ok, latency_ms, capabilities{json_object,json_schema,tools,vision}",
+  "unique_bases": "api.free.ai, text.pollinations.ai/openai, oai.endpoints.kepler.ai.cloud.ovh.net/v1, api.kilo.ai/api/gateway, api.llm7.io/v1 — все уже в нашем keyless-списке",
+  "extra_models_confirmed": "kilo-auto/small -> 200 'OK' (новый id, tools/vision поддержка), reflection/beam-contributor -> 200 пустой content",
+  "note": "Это лучший «пульс» keyless-эндпоинтов; можно дёргать в регулярном прогоне",
+  "site_tables": "CTA 'Free LLM API List: Live-Tested Every Hour', ключевой приоритет keyless"
+ },
+ "aichat_fyi_2026_12_31": {
+  "base": "https://aichat.fyi/v1  (+ /v1/messages Anthropic, /openrouter/v1, /mcp)",
+  "auth": "без ключа, но требуется SHA-256 proof-of-work через proxy.mjs (заголовок PoW)",
+  "models": "/v1/models 200; чат 'auto' -> 503 model_unavailable 'No live worker is available' (available_models: [])",
+  "status": "концепт живой (worker staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF), но воркеров нет"
+ },
+ "theoldllm_2026_12_31": "theoldllm.vercel.app (из stillworks) — 429 Vercel Security Checkpoint на /; /api/chatgpt -> 403 Forbidden"
 }
