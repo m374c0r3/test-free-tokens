@@ -459,6 +459,33 @@ Gradio-страницы (7860) — те же «Test Chat Interface» у SRI и `
 Сырые результаты: `data/pscan_wave19.txt` (1 285 строк: 1 269 `chat-ui`, 3 `open-webui`, 3 `gradio`).
 `verify_all.py` вырос до **52 маршрутов → 47/52 200** (+3 owui-роута).
 
+### Волна 20: веб-фронты в /24 из secrets-wtf + проверка новых каталогов
+
+`scripts/neighborscan9.py` — 49 /24 (подсети 49 Ollama-хостов из `data/hosts_secrets-wtf.txt`) × порты
+`3000/7860/5001` = 37 338 задач, HTML-детектор Open WebUI / Gradio / «Chat Interface».
+
+Найдено 4 Open WebUI, **все — уже известные, с закрытой регистрацией** (`enable_signup=false`):
+`167.88.39.140:3000` (0.6.10), `203.64.104.19:3000` (0.5.10), `31.97.142.73:3000` (0.11.3),
+`91.203.132.244:3000` (0.13.4). Новых keyless-инстансов в этих /24 нет → `data/pscan_wave20.txt`.
+
+Новые каталоги (keenable `query`/`max_results` + `X-Keenable-Title`, freeserp, raw GitHub):
+
+| Шлюз | `/models` | Чат без ключа |
+|---|---|---|
+| `api.clod.io/v1` | **81** (`clod/llama3p1-8b`, `clod/gpt-oss-120b`, `clod/deepseek-v4-pro`, `clod/glm-5p2`, `clod/gemma-4-31b-it`, whisper/seedance/kling) | 401 `API key required` |
+| `api.runcrate.ai/v1` | **113** (`Qwen/Qwen3.5-35B-A3B`, `MiniMaxAI/MiniMax-M3`, `deepseek-ai/DeepSeek-V3.2`) | 401 `Bearer rc_live_...` |
+| `llm.chutes.ai/v1` | **42** TEE (`gemma-4-26B-A4B-it-TEE`, `DeepSeek-V3.2-TEE`, `Qwen3.8-27B-TEE`) | 401 `Missing or invalid auth header` |
+| `api.aionlabs.ai/v1` | **6** (`aion-labs/aion-2.0…3.5`, `aion-rp-llama-3.1-8b`) | 401 Django `Authentication credentials were not provided` |
+| `api.axforge.ai/v1` · `api.dl.new/v1` · `apihub.agnes-ai.com/v1` | 401 (ключ создаётся в консоли: `console.axforge.ai/keys`, `dl.new/keys`) | 401 |
+| `glhf.chat` | 526 (Cloudflare origin down) | 526 |
+| `openlapwing.org/v1` | 200, но HTML, не API | — |
+| **`mlvoca.com/api/generate`** (keyless TinyLlama/DeepSeek-R1, `mlvoca.github.io`) | — | **таймаут TCP 45 с ×2** (217.154.86.40) |
+
+Плюс: `trefeon/freelane` — self-host keyless-роутер с лейнами `kilo/`, `ovh/`, `flm/`, `apiaifree/`,
+`pollinations/` (README, `/v1/models`, `/v1/messages`, `/admin`) — описывает ровно те лейны, что мы
+проверили живьём; `freellmapi.link/data.json` и `llms.free/api/v1/providers` без изменений
+(`last_updated 2026-12-30T03:51:31Z`, 259 сайтов / 17 провайдеров).
+
 ### 14-й–18-й проходы: пул SRI International — 20 101 keyless LiteLLM-эндпоинт (новое 2026-12-31)
 
 Самый крупный улов за всё исследование. Волна 13 нашла, что у **SRI International** (RDAP: `PRMNET` /
