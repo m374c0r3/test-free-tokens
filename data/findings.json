@@ -3091,5 +3091,29 @@
   "models": "/v1/models 200; чат 'auto' -> 503 model_unavailable 'No live worker is available' (available_models: [])",
   "status": "концепт живой (worker staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF), но воркеров нет"
  },
- "theoldllm_2026_12_31": "theoldllm.vercel.app (из stillworks) — 429 Vercel Security Checkpoint на /; /api/chatgpt -> 403 Forbidden"
+ "theoldllm_2026_12_31": "theoldllm.vercel.app (из stillworks) — 429 Vercel Security Checkpoint на /; /api/chatgpt -> 403 Forbidden",
+ "shodan_pass7_rare_ports_2026_12_31": {
+  "script": "scripts/portscan2.py (порты 5001-5004,6006,7777,8001,8008,8082-8090,10000,12345,18789,18888,4000,7861,8888,9001,9090,11435 по 219 IP)",
+  "raw": "data/pscan_wave7.txt",
+  "hits": 61,
+  "chat200": 30,
+  "new_keyless": {
+   "157.245.193.55:4000": "LiteLLM-пул 60 моделей (gpt-6.2-astra/sol, gpt-6.1-sol, gpt-6-sol, gpt-6-luna …) -> 200 'OK'",
+   "207.148.73.210:4000": "LiteLLM-пул 62 модели -> 200 'OK'",
+   "45.32.114.54:4000": "LiteLLM-пул 62 модели -> 200 'OK'",
+   "121.28.167.242:8089": "llama.cpp Qwen4-35B-A3B-Uncensored-AD-IQ4_XS -> 200 'OK'",
+   "192.241.250.40:8001": "nemochonk-95b -> 200 'I should respond exactly OK.OK'",
+   "157.245.193.55:5001": "koboldcpp MN-12B-Mag-Mell-R1-Q5_K_M -> 200 'OK'",
+   "207.148.73.210:5001": "koboldcpp Llama-3.1-8B-Instruct-Q4_K_M -> 200 'OK'",
+   "45.32.114.54:5001": "koboldcpp gemma-3-12b-it-Q4_K_M -> 200 'OK'",
+   "192.222.55.165:8082/8083/8085/8087": "специализированные gguf-модели (alert-triage, search-rewriting, fraud-extraction-lfm25, compliance-filtering-lfm25) -> 200",
+   "113.98.53.29:8088": "Qwen3Guard-Gen-0.6B -> 200 (guard-модель)",
+   "16.192.216.87:5001": "'gpt-3.5-turbo' -> 200 (но бредовый текст)",
+   "141.144.193.118:8001": "deepseek-coder -> 200 'I'm unable to complete that request.'",
+   "192.12.*:4000/8888/18789 + 192.48.80.108:4000/8888/18789": "те же 16-модельные LiteLLM-пулы (claude-opus-4-6/4-7, azure/gpt-5.5 …) -> 200 'OK' (уже были на 8000)"
+  },
+  "auth_required": "47.237.106.163:{5001..11435} — один прокси на 25 портах, /models 200 (gpt-3.5-turbo-0613, gpt-4o-mini), чат 401 'Invalid proxy server token passed'; 106.51.65.175:8090 (12 qwen3.6-27B-*) -> 401 bearer; 113.98.53.29:8087 embedding -> 401",
+  "ноisy": "168.138.200.46:9090 — /models 16233 (!) 'i25629-test','mcp-cold-x1','loopback-proxy','rce-akb2-548487'… чат 500 'backend not found: llama-…'; 121.28.167.242:8085 bge-m3 -> 500 'no logits'",
+  "итого": "открытых /v1 с рабочим чатом теперь ~151 (было 121)"
+ }
 }
