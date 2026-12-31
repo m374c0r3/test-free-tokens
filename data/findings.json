@@ -3622,7 +3622,21 @@
     "443": 2049
    },
    "note": "самоподписанный сертификат, curl -k; тот же /v1/models и чат"
-  }
+  },
+  "litellm_admin_endpoints": {
+   "GET /model/info": "200 (16 моделей, model_info.id)",
+   "GET /v1/model/info": "200",
+   "GET /health/liveliness": "200 {\"status\":\"healthy\"}",
+   "GET /key/info": "404",
+   "GET /v1/keys": "404",
+   "GET /v1/models/": "404"
+  },
+  "client": "scripts/sri_pool.py \"prompt\" [model] — случайный выбор из пула + ротация при таймауте",
+  "client_check": {
+   "gpt-4o-mini": "[192.12.200.101:8888] OK-pool1",
+   "claude-opus-4-8": "[192.12.198.47:6333] OK-pool2"
+  },
+  "timeouts": "нагрузка: 25 запросов подряд на 192.12.16.1:4000 -> 21x200 за 153с, затем 4 таймаута; одиночные хосты под нагрузкой 20-40с"
  },
  "paco_free_llm_api_hub_2026_12_31": {
   "source": "pacocartones/free-llm-api-hub data/providers.json (99 провайдеров, generated 2026-12-22)",
