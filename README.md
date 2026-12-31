@@ -242,29 +242,35 @@ curl -s https://hopexfreeai.vercel.app/v1/chat/completions \
 
 ## 1b. Воспроизведение: `python3 scripts/verify_all.py`
 
-Проверяет 24 адреса (21 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
-`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 01:2x UTC:
+Проверяет **38 адресов** (36 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
+`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 10:1x UTC:
 
 ```
-kilo-gateway      200  33.0s       pollinations      200  0.5s  OK
-kilo-router       200   2.3s       freellmapi-freeai 200  1.3s  OK
-blockrun            0  90.2s  (timeout)  flm         200  1.4s  OK
-ovh               429   1.1s  (2 RPM)    apisfreellm  200  0.9s  OK
-aihorde           503  21.8s  (очередь)  omni-hub     200  0.7s  OK
-murakumo          200   1.7s  OK   jarvisclaw        200  2.0s  OK
-vllm-host-151     200   0.4s  OK   llamacpp-141      200 37.0s  OK
-llamacpp-72       200   4.5s  OK   koboldcpp-108     200  0.7s  OK
-litellm-192       200   1.4s  OK   ollama-95         200  1.2s  OK
-zerovai           200   2.7s  OK   grexlabs          200  2.5s  OK
-keysapiai         200   1.1s  OK   apiaifree         200  0.6s  OK
-flopmesh-mint     429  network_enrollment_limit (3 ключа/24 ч на сеть)
-hopexai-mint      503  (mint-троттлинг по IP — ключ уже выдан, см. выше)
+kilo-gateway       200    1.6s        pollinations       200   0.5s  OK
+kilo-router        200    1.4s  OK    freellmapi-freeai  200   1.6s  OK
+blockrun           200    1.2s        flm                200   1.9s  OK
+ovh                429    1.9s  (2 RPM) apisfreellm      200   0.5s  OK
+aihorde            200   50.2s  OK    omni-hub           200   0.7s  OK
+murakumo           200    4.9s  OK    jarvisclaw         200   1.9s  OK
+vllm-host-151      200    0.2s  OK    llamacpp-141       200  42.4s  OK
+llamacpp-72        200    0.6s  OK    koboldcpp-108        0  90.1s  (timeout — флейк)
+litellm-192        200    0.9s  OK    ollama-95          200   1.1s  OK
+litellm-157        200    0.6s  OK    litellm-207        200   0.8s  OK
+litellm-45         200    5.1s  OK    vllm-121           200   0.9s  OK
+llamacpp-121-8500  200    9.5s  OK    lfm25-192-8095     200   0.6s  OK
+ollama-217         200    0.5s  OK    gpt4o-157-8080     200   0.4s  OK
+vllm-157-8000      200    0.3s  OK    ollama-157         200   5.2s  OK
+ollama-207         200   16.5s  OK    ollama-45          200  13.6s  OK
+litellm-157-3000   200    0.6s  OK    zerovai            200   2.8s  OK
+grexlabs           200    2.1s  OK    keysapiai          200   1.1s  OK
+apiaifree          200    0.9s  OK    apillmfree         200   1.0s  OK
+flopmesh-mint      429  {"error":{"code":"network_enrollment_limit","message":"This network has reached its limit of 3 keys in 24 hours."}}
+hopexai-mint       200  OK
 ```
 
-**19/24 → 200**. Флейки (все с восстановлением при повторе):
-OVH 429 (2 RPM на модель), BlockRun (таймаут/`free model capacity exhausted`),
-AI Horde 503 `no_eligible_worker` (очередь, на втором прогоне 200 за 33 с),
-FLOPMesh 429 (3 ключа/24 ч на сеть), HopeXAI 503 (троттлинг генерации ключей по IP).
+**35/38 → 200** (из 36 keyless-маршрутов 35 живых). Флейки (восстанавливаются при повторе):
+OVH 429 (2 RPM на модель), FLOPMesh 429 (3 ключа/24 ч на сеть), `koboldcpp-108` таймаут 90 с.
+`blockrun` в этом прогоне ответил 200 (в прошлом — `free model capacity exhausted`), `aihorde` — 200 за 50 с (в прошлом 503).
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
@@ -736,7 +742,7 @@ HopeXAI (`POST /api/keys` → `hx_v1.…`, 120 rpm, 1M ctx, Responses API + tool
 Для приватных данных лучше keyless-первичные (OVH/Cloudflare/Kilo) — не гонять через релеи,
 где оператор видит промпт.
 
-Инфраструктура для перепроверки: `scripts/verify_all.py` (24 маршрута, 19/24 → 200),
+Инфраструктура для перепроверки: `scripts/verify_all.py` (38 маршрутов, **35/38 → 200**),
 `stillworks.supercapybara.com/api/llm/up` (50 keyless, пульс раз в час),
 `freellmapi.link/data.json` (259 сайтов), `freeinference.dev/data/providers.json` (53 провайдера),
 `ons96/free-llm-index` (86), `free-llm.com/catalog.json` (103).
