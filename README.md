@@ -437,6 +437,11 @@ placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`); `huggingface` router, `
 | Моделей на каждом | **16**: `claude-opus-4-6/4-7/4-8`, `claude-sonnet-4-5`, `gemini-2.5-pro`, `gpt-4o`, `gpt-4o-mini`, `gpt-5.2`, `gpt-5.2-pro`, `gpt-3.5-turbo`, `llama-3.1-8b`, `ollama/llama3`, `azure/gpt-4o-mini`, `azure/gpt-5.5`, `bedrock/claude-3-haiku`, `anthropic.claude-3-haiku-20240307-v1:0` |
 | Сервер | `Server: litellm-proxy`; `stream: true` в запросе игнорируется (всегда JSON), `/v1/embeddings`, `/v1/responses`, `/v1/images/generations`, `/health` → 404 |
 
+Сканирование насыщено: выборочная проверка `192.12.0.0/16` и `192.48.0.0/16` (по 4 IP в каждом /24 × 2 порта)
+дала ровно те же **10 /24** — других LiteLLM-хостов в этих /16 нет.
+Медленные модели: `gpt-5.2` и `gpt-5.2-pro` на `192.12.197.1:4000` думают **дольше 50 с** (таймаут 50 с → `000`,
+со 110 с — 200 с корректным nonce), остальные 14 — мгновенно.
+
 Проверка качества (не только nonce): `claude-opus-4-8` на «Compute 13^7, then digit sum» ответил
 `13^7 = 62 748 517`, сумма цифр `40` — **верно** (13⁷ = 62 748 517, 6+2+7+4+8+5+1+7 = 40).
 
