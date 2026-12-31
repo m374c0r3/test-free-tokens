@@ -243,6 +243,23 @@ def netwrck(prompt, model="inclusionai/ling-3.0-flash"):
         return st, out[:200]
 
 
+# ---------------------------------------------------------------- GPT.me
+def gptme(prompt, model="gpt-6-luna"):
+    """gpt.me: POST /api/chat (SSE, OpenAI-совместимый), system-текст в поле `role`
+    (в messages system-сообщений быть не должно). 5 сообщений/сутки на IP,
+    GET /api/chat?credits=1 — остаток. Фактически роутит на deepseek-flash-latest.
+    """
+    body = json.dumps({"model": model, "role": "",
+                       "messages": [{"role": "user", "content": prompt}]}).encode()
+    st, out = _post("https://gpt.me/api/chat", body, {
+        "Content-Type": "application/json", "Accept": "text/event-stream",
+        "User-Agent": UA_CHROME, "Referer": "https://gpt.me/chat",
+        "Origin": "https://gpt.me"})
+    txt = "".join(json.loads(m).get("choices", [{}])[0].get("delta", {}).get("content") or ""
+                  for m in re.findall(r'data: (\{"id".*?\})\s*$', out, re.M))
+    return st, (txt or out[:200])
+
+
 PROVIDERS = [
     ("chatjimmy", chatjimmy, "https://chatjimmy.ai/api/chat"),
     ("phindai", phindai, "https://phindai.org/wp-json/phind/v1/chat"),
@@ -254,6 +271,7 @@ PROVIDERS = [
     ("miklium", miklium, "https://miklium.vercel.app/api/chatbot"),
     ("notegpt", notegpt, "https://notegpt.io/api/v2/llm/completions"),
     ("netwrck", netwrck, "https://netwrck.com/api/chatpred_or"),
+    ("gptme", gptme, "https://gpt.me/api/chat"),
 ]
 
 

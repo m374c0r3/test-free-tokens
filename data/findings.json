@@ -3320,6 +3320,12 @@
     "result": "200 'OK-4nanp'; chatpred -> {'success':true,'data':'OK-4nanp'}",
     "models": "FREE_MODELS: inclusionai/ling-3.0-flash, thedrummer/skyfall-36b-v2, gryphe/mythomax-l2-13b",
     "limit": "20 сообщений на IP, затем 429 {'code':'free_limit_reached','free_message_limit':20,'need_signup':true}"
+   },
+   "gptme": {
+    "flow": "POST gpt.me/api/chat (SSE OpenAI chunks) {model:'gpt-6-luna', role:'', messages:[{role:user,content}]}",
+    "result": "200 'OK-kdaup'",
+    "limit": "5 сообщений/сутки на IP (+5 через POST /api/chat?unlock=1); GET /api/chat?credits=1 -> {'credits':5,'bonus':'locked'}",
+    "note": "реально роутит на deepseek/deepseek-flash-latest; system-текст в поле role, в messages system нельзя; gpt-6-sol залочен"
    }
   },
   "broken": {
@@ -3334,7 +3340,10 @@
    "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW",
    "akashgpt": "chat.akash.network/api/chat -> 403 {success:false,message:'Unauthorized: Invalid session'} (нужен браузерный session; llm4free ходит через CDP)",
    "wisecat": "wise-cat-groq.vercel.app/api/chat -> 200 '3:\"An error occurred.\"'",
-   "gptme_ai4chat_chatbotchatapp": "не проверялись (нужен браузерный/неясный протокол)"
+   "gptme_ai4chat_chatbotchatapp": "не проверялись (нужен браузерный/неясный протокол)",
+   "aiforg": "supabase functions/v1/ai-playground -> 402 {'error':'AI credits exhausted'}",
+   "ai4chat": "legacy AWS GET boss_mode_15aug -> 200 'Invalid Request' (все модели); /api/v1/chat/completions -> 401 Missing Bearer token",
+   "gptfree": "agent_stream без Bearer -> 403 Forbidden; Firebase apiKey AIzaSyBdU-Np8RSh1tPSsPOWg3qIm6PnVK5PQb4 (project gptfree-2) -> 400 API_KEY_INVALID (ключ удалён)"
   }
  },
  "g4f_extra_gateways_2026_12_31": {
