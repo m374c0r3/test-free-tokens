@@ -18,6 +18,51 @@
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 | **FLOPMesh broker** | `https://flopmesh.com/v1` | ключ минтится **без аккаунта**: `POST /v1/free/keys` с `{}` → `{"api_key":"flop_..."}`; **3 ключа / 24 ч на сеть** | `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct` (32K); `qwen3-32b-fp8` → 429 `BrokerOverloadedError`, `qwen3-4b` — таймаут |
 | **DuckDuckGo AI Chat** | `https://duckduckgo.com/duckchat/v1/chat` | без ключа; гейт — исполнить `X-Vqd-Hash-1` из `GET /v1/status` (base64 async-функция) и вернуть `btoa(JSON.stringify(payload))`; иначе `418 ERR_CHALLENGE` | `gpt-6-luna`, `gpt-5.4-mini`, `claude-haiku-5-5`, `mistral-small-2603`, `tinfoil/gemma4-31b` (остальные 5 id → `404 ERR_MODEL_RESTRICTED`) |
+| **Cloudflare AI Playground (WS)** | `wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>` | без ключа/аккаунта, без браузера; `cf_agent` RPC: `cf_agent_stream_resume_request` → `rpc getModels` → `rpc setConfig` → `cf_agent_use_chat_request` | 26 моделей; **14 подтверждены**: `@cf/openai/gpt-oss-120b`, `@cf/openai/gpt-oss-20b`, `@cf/thinkingmachines/inkling-2-small`, `@cf/zai-org/glm-4.7-flash`, `@cf/qwen/qwen3.8-27b`, `@cf/google/gemma-4-26b-a4b-it`, `@cf/meta/llama-3.3-70b-instruct-fp8-fast`, `@cf/qwen/qwen2.5-coder-32b-instruct`, `@cf/meta/llama-4-scout-17b-16e-instruct`, `@cf/ibm-granite/granite-4.0-h-micro`, `@cf/mistralai/mistral-small-3.1-24b-instruct`, `@cf/mistral/mistral-7b-instruct-v0.2-lora`, `@cf/aisingapore/gemma-sea-lion-v4-27b-it`, `@cf/daily-co/phonellm-mini-alpha-2` |
+
+### Cloudflare AI Playground — анонимный WebSocket-инференс (новое 2026-12-31)
+
+`wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>` — PartySocket/`cf_agent` RPC.
+**Без ключа, без аккаунта и без браузера** (TLS не режет; OmniRoute уверял, что нужен Playwright — не нужен).
+
+Протокол (4 кадра):
+
+```jsonc
+{"type":"cf_agent_stream_resume_request","probeId":"p1"}
+{"type":"rpc","id":"getm","method":"getModels","args":[]}
+{"type":"rpc","id":"cfg1","method":"setConfig","args":[{"model":"@cf/openai/gpt-oss-120b","temperature":0,"stream":true}]}
+{"id":"<chatId>","init":{"method":"POST","body":"{\"messages\":[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Reply with exactly: OK\"}],\"id\":\"m1\"}],\"trigger\":\"submit-message\"}"},"type":"cf_agent_use_chat_request"}
+```
+
+Ответ — кадры `cf_agent_use_chat_response` с `body.type` = `start` / `start-step` / `reasoning-start|delta` / `text-delta` / `finish`.
+
+**26 моделей в каталоге**, живой `Reply with exactly: OK` подтверждён на 14:
+
+| Модель | Ответ |
+|---|---|
+| `@cf/openai/gpt-oss-120b` | **OK** |
+| `@cf/openai/gpt-oss-20b` | **OK** |
+| `@cf/thinkingmachines/inkling-2-small` | **OK** (+ reasoning) |
+| `@cf/zai-org/glm-4.7-flash` | **OK** (+ reasoning) |
+| `@cf/qwen/qwen3.8-27b` | **OK** (+ reasoning) |
+| `@cf/google/gemma-4-26b-a4b-it` | **OK** (+ reasoning) |
+| `@cf/meta/llama-3.3-70b-instruct-fp8-fast` | **OKOK** (дубли дельт) |
+| `@cf/qwen/qwen2.5-coder-32b-instruct` | **OKOK** |
+| `@cf/meta/llama-4-scout-17b-16e-instruct` | **OKOK** |
+| `@cf/ibm-granite/granite-4.0-h-micro` | **OK** |
+| `@cf/mistralai/mistral-small-3.1-24b-instruct` | **OKOK** |
+| `@cf/mistral/mistral-7b-instruct-v0.2-lora` | развёрнуто, дублирует слова |
+| `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | **OK** |
+| `@cf/daily-co/phonellm-mini-alpha-2` | **OK** |
+
+Пустые / особые случаи:
+- `@cf/cloudflare/clef*`, `@cf/cloudflare/clairic*` — Generative Mode, нужны поля `state` и `questions` (ошибка `5006: required properties at / are 'model,state,questions'`).
+- `@cf/meta/llama-3.2-11b-vision-instruct` — `5016: Prior to using this model, you must submit the prompt 'agree'` (лицензия Llama 3.2 Community); промпт `agree` в messages ошибку не снял.
+- `@cf/meta/llama-guard-3-8b` — guard-модель (отдаёт классы безопасности, не «OK»).
+- `@cf/deepseek-ai/deepseek-v4.1-flash-1214`, `@cf/zai-org/glm-5.3` — `3021: rate limiting: inference request per min rate reached`; нужен интервал >1 rps на egress IP.
+- `@cf/utter-project/eurollm-9b-it`, `@cf/swiss-ai/apertus-v1.5-8b` — пустой текст.
+
+Скрипты: `scripts/cf_playground_chat.mjs <model>` и `scripts/cf_playground_models.mjs`.
 
 ## 1b. Воспроизведение: `python3 scripts/verify_all.py`
 
