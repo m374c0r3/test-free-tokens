@@ -3298,5 +3298,17 @@
    "meta_ai": "www.meta.ai отдаёт 403 JS-challenge (executeChallenge) до GraphQL doc_id 7783822248314888; lsd/fb_dtsg не получить без браузера",
    "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW"
   }
+ },
+ "g4f_extra_gateways_2026_12_31": {
+  "source": "xtekky/gpt4free g4f/Provider/extra/*.py (needs_auth=True)",
+  "gateways": {
+   "voidai": "api.voidai.app/v1 — /models 200 (100), чат 401",
+   "zenmux": "zenmux.ai/api/v1 — /models 200 (235), чат 403 access_denied",
+   "blazeapi_free": "api.blazeapi.org/free/v1 — /models 200 (hcnsec-auto, deepseek-v4.1-flash), чат 401 invalid_key",
+   "cheaperinference": "api.cheaperinference.com/v1 — /models 401",
+   "apiroute": "global.api-route.com/v1 — /models 401 Invalid token",
+   "ainestracloud": "api.ainestracloud.com/v1 — /models 401 API_KEY_REQUIRED",
+   "api_airforce": "api.airforce/v1 — /models 200 (665 моделей, tier paid, access_tiers paid_only), чат 402 paid_model_required"
+  }
  }
 }

@@ -622,6 +622,24 @@ Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/open
 - **Opera Aria** — 3-шаговый anonymous-signup (`client_credentials` → `/external/anonymous/signup` → `grant_type=auth_token`), но `client_secret` в текущей ревизии g4f не проходит (`401 invalid_client`); сам хост `composer.opera-api.com` жив.
 - **Qwen** (chat.qwen.ai) — по коду g4f нужны `bx-ua`/HAR-заголовки браузера + `POST /api/v2/chats/new`, `/api/v2/chat/completions?chat_id=…`, `chat_mode: guest`; у нас `chat.qwen.ai/api...` отдаёт 504 alibaba-ga.
 
+### Ключ нужен, но каталог публичный — новые из `g4f/Provider/extra` (2026-12-31)
+
+Из свежих ревизий `xtekky/gpt4free` (`g4f/Provider/extra/*.py`), у всех `needs_auth = True`,
+но `GET /v1/models` отдаётся без ключа:
+
+| Шлюз | base_url | `/v1/models` | Чат |
+|---|---|---|---|
+| VoidAI | `https://api.voidai.app/v1` | 200 (100 моделей, 51 free-plan по их каталогу) | 401 «You didn't provide an API key» |
+| ZenMux | `https://zenmux.ai/api/v1` | 200 (235 моделей, 6 c $0) | 403 `access_denied` без ключа |
+| BlazeAPI free | `https://api.blazeapi.org/free/v1` | 200 (`hcnsec-auto`, `deepseek-v4.1-flash`) | 401 `invalid_key` |
+| CheaperInference | `https://api.cheaperinference.com/v1` | 401 | — |
+| API Route | `https://global.api-route.com/v1` | 401 `Invalid token` | — |
+| AinestraCloud | `https://api.ainestracloud.com/v1` | 401 `API_KEY_REQUIRED` | — |
+| api.airforce | `https://api.airforce/v1` | **200, 665 моделей** (`tier: paid`, `access_tiers: ["paid_only"]`) | 402 `paid_model_required` — «pick a free model» обещают, но в ответе каталога free-моделей нет |
+
+Итого: новые «keyless-кандидаты» из extra-каталога g4f пока не keyless — все требуют ключ;
+api.airforce — самый большой публичный каталог из виденных (665 моделей, `pricepermilliontokens`), но бесплатного тира в `/v1/models` нет.
+
 ## 2b. Публичные демо-эндпоинты: Hugging Face Spaces (`scripts/hf_space_chat.py`, `hf_space_chat2.py`)
 
 Подсказка Duck.ai «публичные демо-эндпоинты» проверена: у тысяч chat-демо на `*.hf.space`
