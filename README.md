@@ -486,6 +486,57 @@ Gradio-страницы (7860) — те же «Test Chat Interface» у SRI и `
 проверили живьём; `freellmapi.link/data.json` и `llms.free/api/v1/providers` без изменений
 (`last_updated 2026-12-30T03:51:31Z`, 259 сайтов / 17 провайдеров).
 
+### Волна 21: 100 шлюзов из `9routerx` — 34 публичных каталога `/models`, keyless-инференса нет
+
+Источник списка — `yanstd888/9routerx`: `internal/providers/providers.go` (**381** провайдер,
+в т.ч. `NoAuth:true` у 5: `opencode`/`opencode-server`/`gemini-web`/`mimo-free`/`devin-cli`),
+`internal/providers/freemodels.go` (**248** free-моделей у 37 провайдеров, из них 24 keyless).
+
+Скан: `scripts/gw_models_scan.py` → `data/gateway_catalogs.json` — 100 хостов, `GET /models` без ключа,
+затем `POST /chat/completions` с nonce `OK-gw7`. **Итог: `/models`=200 у 36, чат с nonce — у 0.**
+
+Крупнейшие публичные каталоги (все — `401` при чате):
+
+| Хост | Моделей | Чат |
+|---|---|---|
+| `composite.lucidity.sh/v1` | **1516** (`composite/anthropic-router`, `composite/gpt-router`, …) | 401 `Authorization header required` |
+| `gisoo.pro/api/v1` | **757** (`claude-fable-5-1`, `claude-opus-5-6`, …) | 401 (переид. мова: کلید API ارسال نشده است) |
+| `router.inference.ai.exchange/v1` | **748** (`auto` → 278 имён: `claude-opus-4-5`, `MiniMax-M3`, …) | 401 `arc login` |
+| `api.hanzo.ai/v1` | **621** | 401 `console.hanzo.ai/api-keys` |
+| `agent-router.gaib.ai/v1` | **425** (`auto-cheap`, `auto`, `auto-quality`) | 401 |
+| `api.getwaterfall.org/v1` | **388** (`auto`, `waterfall/free-smart`) | 401 `payment_required` |
+| `api.cline.bot/api/v1` | **379** | 401 (нужна версия клиента Cline) |
+| `api.fastrouter.ai/api/v1` | **325** | 401 `missing_api_key` |
+| `api.martllm.com/v1` | **318** | 401 |
+| `api.orcarouter.ai/v1` | **220** (`orcarouter/pod`, `orcarouter/free`) | 401 |
+| `helixmind.online/v1` | **216** | 401 |
+| `api.poixe.com/v1` | **188** | 400 `Incorrect API key provided` |
+| `atmorouter.dev/v1` · `api.eurouter.ai/v1` · `api.ofox.ai/v1` · `api.venice.ai/api/v1` | 179 / 178 / 153 / 147 | 401 |
+| `api.uncensored.com/api/v1` · `api.runcrate.ai/v1` · `api.meldport.com/v1` | 132 / 113 / 112 | 401 |
+| `api.mnnai.ru/v1` · `api.clod.io/v1` · `api.inference.net/v1` | 86 / 81 / 77 | 400 / 401 |
+| `api.ainative.studio/api/v1` · `api.plugsky.com/v1` · `llm.chutes.ai/v1` | 53 / 45 / 42 | 401 |
+| `api.getmegabrain.com` · `hyper.charm.land` · `api.abliteratedllm.dev` | 40 / 27 / 17 | 401 |
+| `api.synthetic.new/openai/v1` · `api.subq.ai` · `api.freemodel.dev` · `api.aionlabs.ai` · `api.nodecode.ai` · `api.kado.so` | 14 / 8 / 7 / 6 / 3 / 1 | 401 |
+
+Новое из этого списка, чего не было в README: `api.meldport.com` (112, есть `gpt-5.6-luna:free`,
+`meldport/gemini-helium`), `api.getmegabrain.com` (40), `api.abcell`→нет, `api.abliteratedllm.dev` (17:
+`kimi-k3.1-pro-abliterated`, `glm-5.3-cyber-abliterated`), `composite.lucidity.sh` (1516),
+`gisoo.pro` (757), `api.martllm.com` (318, `abliteration-ai/*`), `api.uncensored.com` (132),
+`api.fastrouter.ai` (325), `api.ofox.ai` (153), `api.mnnai.ru` (86), `api.plugsky.com` (45, `tier:free`
+у `plugsky-micro`/`plugsky-lite`), `api.hanzo.ai` (621, `free:true` у части), `api.poixe.com` (188).
+
+Отдельно проверены keyless-кандидаты, которых нет среди 9routerx-хостов:
+`std.ai.id/v1` (SuperToken — «общий публичный ключ отключён», `401 missing bearer key`),
+`api.kado.so/v1` (1 модель `kado`, чат 401), `api.nutrient.io/ai/v1` (401),
+`api.llm.kiwi` (таймаут), `api.publicai.co` (таймаут), `mlvoca.com/api/generate` (таймаут),
+`opencode.ai/zen/v1` с ключом **`public`** — `429 FreeUsageLimitError` на `big-pickle`,
+остальные id из `freemodels.go` (`mimo-v2.5-free`, `space-bunny-free`, `nemotron-3-ultra-free`,
+`ling-3.0-flash-fin-free`) → `400 Model is unavailable`; `api.blackbox.ai/v1` → 404 (мёртв);
+`api.xiaomimimo.com/api/free-ai/openai/chat` → 404 (openresty).
+
+Верификация промпт-верности: `api.poixe.com/v1` — 188 моделей (106 бесплатных), но минимальный
+топ-ап $5; `api.venice.ai` — 147, x402-оплата.
+
 ### 14-й–18-й проходы: пул SRI International — 20 101 keyless LiteLLM-эндпоинт (новое 2026-12-31)
 
 Самый крупный улов за всё исследование. Волна 13 нашла, что у **SRI International** (RDAP: `PRMNET` /

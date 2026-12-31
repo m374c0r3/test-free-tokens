@@ -5621,6 +5621,456 @@
    "source": "awesome-freellm-apis",
    "note": "",
    "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-gisoo.pro",
+   "endpoint": "https://gisoo.pro/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "757 моделей в /models: claude-fable-5-1, claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"کلید API ارسال نشده است. هدر Authorization: Bearer <key> را تنظیم کنید.\",\"type\":\"authentication_err",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.ofox.ai",
+   "endpoint": "https://api.ofox.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "153 моделей в /models: alibaba/happyhorse-1.0, alibaba/happyhorse-1.1, alibaba/happywan, alibaba/happywan-prime"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"You didn't provide an API key. You need to provide your API key in an Authorization header using Be",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.subq.ai",
+   "endpoint": "https://api.subq.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "8 моделей в /models: subq-savant-1.4, subq-savant-latest, subq-snap-1.1, subq-snap-1.2"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing or invalid authentication. Include an API key as \\\"Bearer sk-...\\\" or an Auth0 token in the",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.mnnai.ru",
+   "endpoint": "https://api.mnnai.ru/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "86 моделей в /models: gpt-6.3-astra, gpt-6.2-astra, gpt-6.2-sol, gpt-6.1-sol"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 400",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "400 {\"Error\":\"Missing required parameters\"} ",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.venice.ai",
+   "endpoint": "https://api.venice.ai/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "147 моделей в /models: gemini-4-carbon, gemini-4-argon, gemini-4-neon, gemini-4-hydrogen"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 402",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "402 {\"x402Version\":2,\"error\":\"Authentication required\",\"resource\":{\"url\":\"https://api.venice.ai/api/v1/chat/completions\",\"de",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.cline.bot",
+   "endpoint": "https://api.cline.bot/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "379 моделей в /models: moonshotai/kimi-k3.2-flash, tencent/hy4.1-flash, anthropic/claude-opus-5.6, anthropic/claude-opus-5.6:batch"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":\"Unauthorized: Please make sure you're using the latest version of Cline and re-authenticate your Cline account",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.freemodel.dev",
+   "endpoint": "https://api.freemodel.dev/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "7 моделей в /models: gpt-6.3-astra, gpt-6.2-sol, gpt-6.1-terra, gpt-6.1-sol"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 403",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "403 {\"error\": \"Unauthorized: No valid credentials provided\"}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-atmorouter.dev",
+   "endpoint": "https://atmorouter.dev/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "179 моделей в /models: ag/gemini-3.8-flash-high, ag/gemini-4-hydrogen, ag/gemini-helium, ali/deepseek-v4-flash-0731"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"missing or invalid API key\",\"type\":\"invalid_api_key\"}} ",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.eurouter.ai",
+   "endpoint": "https://api.eurouter.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "178 моделей в /models: qwen3.6-27b, pianissimo-sv, glm-5.2, claude-opus-5-5"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"code\":401,\"message\":\"Invalid credentials\",\"type\":\"authentication_error\",\"param\":null},\"requestId\":\"e3812808-2",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.nodecode.ai",
+   "endpoint": "https://api.nodecode.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "3 моделей в /models: nodecode-cyber-v1, nodecode-decide-v1, nodecode-image-v1"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid or missing API key.\",\"code\":\"invalid_api_key\"}}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.martllm.com",
+   "endpoint": "https://api.martllm.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "318 моделей в /models: abliteration-ai/abliteration-abliterated-model-large-flash, abliteration-ai/abliteration-abliterated-model-large-flash-v2, abliteration-ai/abliteration-abliterated-model-large-v2, abliteration-ai/arlen-1"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Provide it as 'Authorization: Bearer ull_...'.\",\"type\":\"authentication_error\",\"cod",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.meldport.com",
+   "endpoint": "https://api.meldport.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "112 моделей в /models: gpt-5.6-luna:free, gpt-6-luna:free, mistral-medium-3.5:free, meldport/gemini-helium"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Authentication required.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"authentication_require",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-helixmind.online",
+   "endpoint": "https://helixmind.online/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "216 моделей в /models: gemini-3.8-flash, veiled-calla-12b, artemis-31b-v1.2, artemis-v1.1"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"No API key provided. Pass it as `Authorization: Bearer helix-...` or `x-api-key: helix-...`.\",\"type",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-hyper.charm.land",
+   "endpoint": "https://hyper.charm.land/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "27 моделей в /models: prism, prism-core, prism-flash, deepseek-v4.1-flash-1214"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"missing authorization\",\"type\":\"authentication_error\",\"code\":null}} ",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.synthetic.new",
+   "endpoint": "https://api.synthetic.new/openai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "14 моделей в /models: infinite:small:vision, syn:large:text, syn:small:text, syn:large:vision"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":\"Authorization header required.\"}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.fastrouter.ai",
+   "endpoint": "https://api.fastrouter.ai/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "325 моделей в /models: fastrouter/auto, anthropic/claude-fable-5.2, openai/gpt-6.3-astra, anthropic/claude-opus-5.6"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"code\":\"missing_api_key\",\"message\":\"Missing API key. Include your key in the Authorization header as: Authoriz",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.inference.net",
+   "endpoint": "https://api.inference.net/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "77 моделей в /models: ergo-1.0, claude-fable-5, claude-haiku-4-5, claude-opus-4-6"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing Authorization Bearer token\",\"type\":\"MissingAuthorization\"}}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.uncensored.com",
+   "endpoint": "https://api.uncensored.com/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "132 моделей в /models: kimi-k3.1-pro-abliterated, glm-5.3-uncensored, glm-5.3-abliterated, deepseek-v4.1-flash-abliterated"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Authentication required. Provide JWT, API key, or trial cookie.\",\"type\":\"authentication_error\",\"par",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.ainative.studio",
+   "endpoint": "https://api.ainative.studio/api/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "53 моделей в /models: claude-3-sonnet, claude-opus-4, claude-opus-4-5, claude-opus-4-6"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"detail\":\"No authentication credentials provided\",\"error_code\":\"AUTH_REQUIRED\",\"next_action\":\"refresh_token\"}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.getwaterfall.org",
+   "endpoint": "https://api.getwaterfall.org/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "388 моделей в /models: auto, waterfall/free-smart, minimax-m2.7, glm-5"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 402",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "402 {\"error\":\"payment_required\",\"message\":\"This endpoint requires payment. Send $0.002 USDC on Base to use auto.\",\"model\":\"a",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.getmegabrain.com",
+   "endpoint": "https://api.getmegabrain.com/api/openrouter/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "40 моделей в /models: anthropic/claude-opus-4.8, moonshotai/kimi-k3, anthropic/claude-sonnet-4.6, google/gemini-3.1-pro-preview"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"code\":401,\"message\":\"Missing or invalid API key. The MegaBrain model API is closed: plans, trials and new cre",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-agent-router.gaib.ai",
+   "endpoint": "https://agent-router.gaib.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "425 моделей в /models: auto-cheap, auto, auto-quality, kimi-k3.2-flash"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":\"UNAUTHORIZED\",\"message\":\"Missing or invalid Authorization header\"}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-composite.lucidity.sh",
+   "endpoint": "https://composite.lucidity.sh/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1516 моделей в /models: composite/anthropic-router, composite/gemini-router, composite/gpt-router, composite/planning-router"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Authorization header required\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\",",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.abliteratedllm.dev",
+   "endpoint": "https://api.abliteratedllm.dev/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "17 моделей в /models: glm-5.3-flash-abliterated, glm-5.3-cyber-abliterated, kimi-k3.1-pro-abliterated, deepseek-v4.1-flash-1017"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"Missing or invalid API key.\"}}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.plugsky.com",
+   "endpoint": "https://api.plugsky.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "45 моделей в /models: plugsky-micro, plugsky-lite, plugsky-plus, plugsky-translate"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Pass `x-api-key: sk-live-...`, `Authorization: Bearer sk-live-...`, or `X-Plugsky-",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.hanzo.ai",
+   "endpoint": "https://api.hanzo.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "621 моделей в /models: aion-labs/aion-2.0, aion-labs/aion-3.0, aion-labs/aion-3.0-mini, aion-labs/aion-3.5"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"status\":\"error\",\"msg\":\"authentication required: send Authorization: Bearer \\u003cAPI key\\u003e, created at https://con",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.orcarouter.ai",
+   "endpoint": "https://api.orcarouter.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "220 моделей в /models: orcarouter/pod, orcarouter/free, orcarouter/fusion, orcarouter/fusion-flash"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"code\":\"\",\"message\":\"Invalid API key (request id: 202612310655093542524118268d9d6yh4KN9CC)\",\"type\":\"orcarouter",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.poixe.com",
+   "endpoint": "https://api.poixe.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "188 моделей в /models: claude-opus-4-5-20251101, claude-opus-4-8, claude-opus-5-5, claude-fable-5-2"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 400",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "400 {\"error\":{\"message\":\"Incorrect API key provided. Ensure your key is valid and passed via Authorization: Bearer \\u003ckey",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-api.kado.so",
+   "endpoint": "https://api.kado.so/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1 моделей в /models: kado"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"Invalid or missing Kado AI API key.\",\"type\":\"invalid_api_key\",\"code\":\"invalid_api_key\"}}",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "models-only-router.inference.ai.exchange",
+   "endpoint": "https://router.inference.ai.exchange/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "748 моделей в /models: architect.auto, architect.free, abliterated-model, abliterated-model-large"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 {\"error\":{\"message\":\"unknown or missing credential: send an API key, or sign in. Make a key at https://inference.ai.exch",
+   "limit": "",
+   "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
+   "note": "бесплатный ключ без карты"
   }
  ],
  "findings_schema": {
@@ -5677,5 +6127,220 @@
  "keenable_public_search_dorks": [
   "keyless free llm api endpoint no signup",
   "github list of free llm api without api key"
- ]
+ ],
+ "wave21_gateway_catalogs": {
+  "script": "scripts/gw_models_scan.py",
+  "data": "data/gateway_catalogs.json",
+  "source": "yanstd888/9routerx internal/providers/providers.go (381 провайдер)",
+  "tested": 100,
+  "models_200": 36,
+  "keyless_chat_ok": 0,
+  "public_catalogs": [
+   {
+    "name": "composite.lucidity.sh",
+    "base": "https://composite.lucidity.sh/v1",
+    "models": 1516,
+    "chat_http": "401"
+   },
+   {
+    "name": "gisoo.pro",
+    "base": "https://gisoo.pro/api/v1",
+    "models": 757,
+    "chat_http": "401"
+   },
+   {
+    "name": "router.inference.ai.exchange",
+    "base": "https://router.inference.ai.exchange/v1",
+    "models": 748,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.hanzo.ai",
+    "base": "https://api.hanzo.ai/v1",
+    "models": 621,
+    "chat_http": "401"
+   },
+   {
+    "name": "agent-router.gaib.ai",
+    "base": "https://agent-router.gaib.ai/v1",
+    "models": 425,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.getwaterfall.org",
+    "base": "https://api.getwaterfall.org/v1",
+    "models": 388,
+    "chat_http": "402"
+   },
+   {
+    "name": "api.cline.bot",
+    "base": "https://api.cline.bot/api/v1",
+    "models": 379,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.fastrouter.ai",
+    "base": "https://api.fastrouter.ai/api/v1",
+    "models": 325,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.martllm.com",
+    "base": "https://api.martllm.com/v1",
+    "models": 318,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.orcarouter.ai",
+    "base": "https://api.orcarouter.ai/v1",
+    "models": 220,
+    "chat_http": "401"
+   },
+   {
+    "name": "helixmind.online",
+    "base": "https://helixmind.online/v1",
+    "models": 216,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.poixe.com",
+    "base": "https://api.poixe.com/v1",
+    "models": 188,
+    "chat_http": "400"
+   },
+   {
+    "name": "atmorouter.dev",
+    "base": "https://atmorouter.dev/v1",
+    "models": 179,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.eurouter.ai",
+    "base": "https://api.eurouter.ai/v1",
+    "models": 178,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.ofox.ai",
+    "base": "https://api.ofox.ai/v1",
+    "models": 153,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.venice.ai",
+    "base": "https://api.venice.ai/api/v1",
+    "models": 147,
+    "chat_http": "402"
+   },
+   {
+    "name": "api.uncensored.com",
+    "base": "https://api.uncensored.com/api/v1",
+    "models": 132,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.runcrate.ai",
+    "base": "https://api.runcrate.ai/v1",
+    "models": 113,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.meldport.com",
+    "base": "https://api.meldport.com/v1",
+    "models": 112,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.mnnai.ru",
+    "base": "https://api.mnnai.ru/v1",
+    "models": 86,
+    "chat_http": "400"
+   },
+   {
+    "name": "api.clod.io",
+    "base": "https://api.clod.io/v1",
+    "models": 81,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.inference.net",
+    "base": "https://api.inference.net/v1",
+    "models": 77,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.ainative.studio",
+    "base": "https://api.ainative.studio/api/v1",
+    "models": 53,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.plugsky.com",
+    "base": "https://api.plugsky.com/v1",
+    "models": 45,
+    "chat_http": "401"
+   },
+   {
+    "name": "llm.chutes.ai",
+    "base": "https://llm.chutes.ai/v1",
+    "models": 42,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.getmegabrain.com",
+    "base": "https://api.getmegabrain.com/api/openrouter/v1",
+    "models": 40,
+    "chat_http": "401"
+   },
+   {
+    "name": "hyper.charm.land",
+    "base": "https://hyper.charm.land/v1",
+    "models": 27,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.abliteratedllm.dev",
+    "base": "https://api.abliteratedllm.dev/v1",
+    "models": 17,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.synthetic.new",
+    "base": "https://api.synthetic.new/openai/v1",
+    "models": 14,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.subq.ai",
+    "base": "https://api.subq.ai/v1",
+    "models": 8,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.freemodel.dev",
+    "base": "https://api.freemodel.dev/v1",
+    "models": 7,
+    "chat_http": "403"
+   },
+   {
+    "name": "api.aionlabs.ai",
+    "base": "https://api.aionlabs.ai/v1",
+    "models": 6,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.nodecode.ai",
+    "base": "https://api.nodecode.ai/v1",
+    "models": 3,
+    "chat_http": "401"
+   },
+   {
+    "name": "api.kado.so",
+    "base": "https://api.kado.so/v1",
+    "models": 1,
+    "chat_http": "401"
+   }
+  ],
+  "note": "все 34 публичных каталога отдают /models без ключа, но чат везде 401/403 — keyless-инференса нет; самые крупные: composite.lucidity.sh (1516), gisoo.pro (757), router.inference.ai.exchange (748), api.hanzo.ai (621)"
+ }
 }

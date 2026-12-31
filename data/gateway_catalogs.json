@@ -1,0 +1,1205 @@
+{
+ "date": "2026-12-31",
+ "source": "yanstd888/9routerx internal/providers/providers.go",
+ "nonce": "OK-gw7",
+ "gateways": [
+  {
+   "name": "gisoo.pro",
+   "base": "https://gisoo.pro/api/v1",
+   "models_http": "200",
+   "models_count": 757,
+   "sample": [
+    "claude-fable-5-1",
+    "claude-fable-5-2",
+    "claude-opus-5-6",
+    "claude-sonnet-5-6",
+    "claude-opus-5-5"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"کلید API ارسال نشده است. هدر Authorization: Bearer <key> را تنظیم کنید.\",\"type\":\"authentication_error\",\"code\":\"missing_api_key\",\"param\":nul"
+  },
+  {
+   "name": "api.ofox.ai",
+   "base": "https://api.ofox.ai/v1",
+   "models_http": "200",
+   "models_count": 153,
+   "sample": [
+    "alibaba/happyhorse-1.0",
+    "alibaba/happyhorse-1.1",
+    "alibaba/happywan",
+    "alibaba/happywan-prime",
+    "alibaba/wan-2.6"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YO"
+  },
+  {
+   "name": "api.subq.ai",
+   "base": "https://api.subq.ai/v1",
+   "models_http": "200",
+   "models_count": 8,
+   "sample": [
+    "subq-savant-1.4",
+    "subq-savant-latest",
+    "subq-snap-1.1",
+    "subq-snap-1.2",
+    "subq-snap-latest"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Missing or invalid authentication. Include an API key as \\\"Bearer sk-...\\\" or an Auth0 token in the Authorization header.\",\"type\":\"authenti"
+  },
+  {
+   "name": "api.mnnai.ru",
+   "base": "https://api.mnnai.ru/v1",
+   "models_http": "200",
+   "models_count": 86,
+   "sample": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra"
+   ],
+   "chat_http": "400",
+   "chat_ok": false,
+   "chat_snippet": "{\"Error\":\"Missing required parameters\"} "
+  },
+  {
+   "name": "api.venice.ai",
+   "base": "https://api.venice.ai/api/v1",
+   "models_http": "200",
+   "models_count": 147,
+   "sample": [
+    "gemini-4-carbon",
+    "gemini-4-argon",
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-helium"
+   ],
+   "chat_http": "402",
+   "chat_ok": false,
+   "chat_snippet": "{\"x402Version\":2,\"error\":\"Authentication required\",\"resource\":{\"url\":\"https://api.venice.ai/api/v1/chat/completions\",\"description\":\"Venice API\",\"mimeType\":\"appl"
+  },
+  {
+   "name": "api.cline.bot",
+   "base": "https://api.cline.bot/api/v1",
+   "models_http": "200",
+   "models_count": 379,
+   "sample": [
+    "moonshotai/kimi-k3.2-flash",
+    "tencent/hy4.1-flash",
+    "anthropic/claude-opus-5.6",
+    "anthropic/claude-opus-5.6:batch",
+    "anthropic/claude-sonnet-5.6"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":\"Unauthorized: Please make sure you're using the latest version of Cline and re-authenticate your Cline account.\"} "
+  },
+  {
+   "name": "api.freemodel.dev",
+   "base": "https://api.freemodel.dev/v1",
+   "models_http": "200",
+   "models_count": 7,
+   "sample": [
+    "gpt-6.3-astra",
+    "gpt-6.2-sol",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "gpt-6-luna"
+   ],
+   "chat_http": "403",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\": \"Unauthorized: No valid credentials provided\"}"
+  },
+  {
+   "name": "atmorouter.dev",
+   "base": "https://atmorouter.dev/v1",
+   "models_http": "200",
+   "models_count": 179,
+   "sample": [
+    "ag/gemini-3.8-flash-high",
+    "ag/gemini-4-hydrogen",
+    "ag/gemini-helium",
+    "ali/deepseek-v4-flash-0731",
+    "ali/deepseek-v4-pro-0813"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"missing or invalid API key\",\"type\":\"invalid_api_key\"}} "
+  },
+  {
+   "name": "api.eurouter.ai",
+   "base": "https://api.eurouter.ai/v1",
+   "models_http": "200",
+   "models_count": 178,
+   "sample": [
+    "qwen3.6-27b",
+    "pianissimo-sv",
+    "glm-5.2",
+    "claude-opus-5-5",
+    "kokoro-82m"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"code\":401,\"message\":\"Invalid credentials\",\"type\":\"authentication_error\",\"param\":null},\"requestId\":\"e3812808-2914-44e3-9edc-16d0127cc836\"}"
+  },
+  {
+   "name": "api.nodecode.ai",
+   "base": "https://api.nodecode.ai/v1",
+   "models_http": "200",
+   "models_count": 3,
+   "sample": [
+    "nodecode-cyber-v1",
+    "nodecode-decide-v1",
+    "nodecode-image-v1"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid or missing API key.\",\"code\":\"invalid_api_key\"}}"
+  },
+  {
+   "name": "api.martllm.com",
+   "base": "https://api.martllm.com/v1",
+   "models_http": "200",
+   "models_count": 318,
+   "sample": [
+    "abliteration-ai/abliteration-abliterated-model-large-flash",
+    "abliteration-ai/abliteration-abliterated-model-large-flash-v2",
+    "abliteration-ai/abliteration-abliterated-model-large-v2",
+    "abliteration-ai/arlen-1",
+    "aion-labs/aion-2.0"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Missing API key. Provide it as 'Authorization: Bearer ull_...'.\",\"type\":\"authentication_error\",\"code\":\"missing_api_key\"}} "
+  },
+  {
+   "name": "api.meldport.com",
+   "base": "https://api.meldport.com/v1",
+   "models_http": "200",
+   "models_count": 112,
+   "sample": [
+    "gpt-5.6-luna:free",
+    "gpt-6-luna:free",
+    "mistral-medium-3.5:free",
+    "meldport/gemini-helium",
+    "meldport/muse-spark-1.3"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Authentication required.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"authentication_required\"},\"request_id\":\"002e9920-f3df-4ac8-9c6"
+  },
+  {
+   "name": "helixmind.online",
+   "base": "https://helixmind.online/v1",
+   "models_http": "200",
+   "models_count": 216,
+   "sample": [
+    "gemini-3.8-flash",
+    "veiled-calla-12b",
+    "artemis-31b-v1.2",
+    "artemis-v1.1",
+    "inkling-2-mini"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"No API key provided. Pass it as `Authorization: Bearer helix-...` or `x-api-key: helix-...`.\",\"type\":\"authentication_error\",\"param\":null,\"c"
+  },
+  {
+   "name": "hyper.charm.land",
+   "base": "https://hyper.charm.land/v1",
+   "models_http": "200",
+   "models_count": 27,
+   "sample": [
+    "prism",
+    "prism-core",
+    "prism-flash",
+    "deepseek-v4.1-flash-1214",
+    "deepseek-v4.1-flash-1214-economy"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"missing authorization\",\"type\":\"authentication_error\",\"code\":null}} "
+  },
+  {
+   "name": "api.synthetic.new",
+   "base": "https://api.synthetic.new/openai/v1",
+   "models_http": "200",
+   "models_count": 14,
+   "sample": [
+    "infinite:small:vision",
+    "syn:large:text",
+    "syn:small:text",
+    "syn:large:vision",
+    "syn:small:vision"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":\"Authorization header required.\"}"
+  },
+  {
+   "name": "api.fastrouter.ai",
+   "base": "https://api.fastrouter.ai/api/v1",
+   "models_http": "200",
+   "models_count": 325,
+   "sample": [
+    "fastrouter/auto",
+    "anthropic/claude-fable-5.2",
+    "openai/gpt-6.3-astra",
+    "anthropic/claude-opus-5.6",
+    "anthropic/claude-sonnet-5.6"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"code\":\"missing_api_key\",\"message\":\"Missing API key. Include your key in the Authorization header as: Authorization: Bearer YOUR_API_KEY\",\"param\":null"
+  },
+  {
+   "name": "api.inference.net",
+   "base": "https://api.inference.net/v1",
+   "models_http": "200",
+   "models_count": 77,
+   "sample": [
+    "ergo-1.0",
+    "claude-fable-5",
+    "claude-haiku-4-5",
+    "claude-opus-4-6",
+    "claude-opus-4-7"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Missing Authorization Bearer token\",\"type\":\"MissingAuthorization\"}}"
+  },
+  {
+   "name": "api.uncensored.com",
+   "base": "https://api.uncensored.com/api/v1",
+   "models_http": "200",
+   "models_count": 132,
+   "sample": [
+    "kimi-k3.1-pro-abliterated",
+    "glm-5.3-uncensored",
+    "glm-5.3-abliterated",
+    "deepseek-v4.1-flash-abliterated",
+    "kimi-k3-2-flash"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Authentication required. Provide JWT, API key, or trial cookie.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"}}"
+  },
+  {
+   "name": "api.ainative.studio",
+   "base": "https://api.ainative.studio/api/v1",
+   "models_http": "200",
+   "models_count": 53,
+   "sample": [
+    "claude-3-sonnet",
+    "claude-opus-4",
+    "claude-opus-4-5",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"detail\":\"No authentication credentials provided\",\"error_code\":\"AUTH_REQUIRED\",\"next_action\":\"refresh_token\"}"
+  },
+  {
+   "name": "api.getwaterfall.org",
+   "base": "https://api.getwaterfall.org/v1",
+   "models_http": "200",
+   "models_count": 388,
+   "sample": [
+    "auto",
+    "waterfall/free-smart",
+    "minimax-m2.7",
+    "glm-5",
+    "gemma-4-31b-free"
+   ],
+   "chat_http": "402",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":\"payment_required\",\"message\":\"This endpoint requires payment. Send $0.002 USDC on Base to use auto.\",\"model\":\"auto\",\"price_usd\":0.002,\"x402Version\":1,\""
+  },
+  {
+   "name": "api.getmegabrain.com",
+   "base": "https://api.getmegabrain.com/api/openrouter/v1",
+   "models_http": "200",
+   "models_count": 40,
+   "sample": [
+    "anthropic/claude-opus-4.8",
+    "moonshotai/kimi-k3",
+    "anthropic/claude-sonnet-4.6",
+    "google/gemini-3.1-pro-preview",
+    "openai/gpt-6.3-astra"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"code\":401,\"message\":\"Missing or invalid API key. The MegaBrain model API is closed: plans, trials and new credits do not cover it. AI in the MegaBrai"
+  },
+  {
+   "name": "agent-router.gaib.ai",
+   "base": "https://agent-router.gaib.ai/v1",
+   "models_http": "200",
+   "models_count": 425,
+   "sample": [
+    "auto-cheap",
+    "auto",
+    "auto-quality",
+    "kimi-k3.2-flash",
+    "hy4.1-flash"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":\"UNAUTHORIZED\",\"message\":\"Missing or invalid Authorization header\"}"
+  },
+  {
+   "name": "composite.lucidity.sh",
+   "base": "https://composite.lucidity.sh/v1",
+   "models_http": "200",
+   "models_count": 1516,
+   "sample": [
+    "composite/anthropic-router",
+    "composite/gemini-router",
+    "composite/gpt-router",
+    "composite/planning-router",
+    "composite/execution-router"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Authorization header required\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\",\"origin\":\"account\",\"request_id\":\"req_uyV"
+  },
+  {
+   "name": "api.apmix.ai",
+   "base": "https://api.apmix.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.auriko.ai",
+   "base": "https://api.auriko.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.atlara.ai",
+   "base": "https://api.atlara.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.dit.ai",
+   "base": "https://api.dit.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.dgrid.ai",
+   "base": "https://api.dgrid.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.river.ai",
+   "base": "https://api.river.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "ai.nube.sh",
+   "base": "https://ai.nube.sh/api/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "totu-ai.com",
+   "base": "https://totu-ai.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.literouter.com",
+   "base": "https://api.literouter.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.bluesminds.com",
+   "base": "https://api.bluesminds.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.demonroute.com",
+   "base": "https://api.demonroute.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.tokenreply.com",
+   "base": "https://api.tokenreply.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.powertokens.ai",
+   "base": "https://api.powertokens.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.unifically.com",
+   "base": "https://api.unifically.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.openadapter.in",
+   "base": "https://api.openadapter.in/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.tokensmarket.ai",
+   "base": "https://api.tokensmarket.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "www.zerolimitai.com",
+   "base": "https://www.zerolimitai.com/api/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.cloudcode.one",
+   "base": "https://api.cloudcode.one/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.openvecta.com",
+   "base": "https://api.openvecta.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.grokified.com",
+   "base": "https://api.grokified.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.freetheai.org",
+   "base": "https://api.freetheai.org/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.greenpt.ai",
+   "base": "https://api.greenpt.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.lyceum.technology",
+   "base": "https://api.lyceum.technology/openai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.xiaomimimo.com",
+   "base": "https://api.xiaomimimo.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.longcat.chat",
+   "base": "https://api.longcat.chat/openai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.ant-ling.com",
+   "base": "https://api.ant-ling.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "chat.maritaca.ai",
+   "base": "https://chat.maritaca.ai/api",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "inference.hetzner.com",
+   "base": "https://inference.hetzner.com/api/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "llm.kimchi.dev",
+   "base": "https://llm.kimchi.dev/openai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "paraloncloud.com",
+   "base": "https://paraloncloud.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.chatanywhere.org",
+   "base": "https://api.chatanywhere.org/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.agnes-ai.cn",
+   "base": "https://api.agnes-ai.cn/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.y-api.bestvirtualgoods.com",
+   "base": "https://api.y-api.bestvirtualgoods.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "hermes.ai.unturf.com",
+   "base": "https://hermes.ai.unturf.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "us.inference.heroku.com",
+   "base": "https://us.inference.heroku.com/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.atria-asi.ai",
+   "base": "https://api.atria-asi.ai/v1",
+   "models_http": "410",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.zyloai.net",
+   "base": "https://api.zyloai.net/v1",
+   "models_http": "200",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.helbi.id",
+   "base": "https://api.helbi.id/v1",
+   "models_http": "503",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.haiper.ai",
+   "base": "https://api.haiper.ai/v1",
+   "models_http": "522",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "chenzk.top",
+   "base": "https://chenzk.top/v1",
+   "models_http": "000",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "microquickjs.com",
+   "base": "https://microquickjs.com/v1",
+   "models_http": "000",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "onomeo.com",
+   "base": "https://onomeo.com/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.1min.ai",
+   "base": "https://api.1min.ai/api",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.syntx.ai",
+   "base": "https://api.syntx.ai/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.factory.ai",
+   "base": "https://api.factory.ai/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "apis.iflow.cn",
+   "base": "https://apis.iflow.cn/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.cerebrium.ai",
+   "base": "https://api.cerebrium.ai/v4",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.x5lab.dev",
+   "base": "https://api.x5lab.dev/v1",
+   "models_http": "530",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "www.workbuddy.ai",
+   "base": "https://www.workbuddy.ai/v2",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "yolo-auto.com",
+   "base": "https://yolo-auto.com/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "helyxai.space",
+   "base": "https://helyxai.space/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "tabitoken.com",
+   "base": "https://tabitoken.com/v1",
+   "models_http": "403",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "crof.ai",
+   "base": "https://crof.ai/v1",
+   "models_http": "302",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "ai.milq.ai",
+   "base": "https://ai.milq.ai",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.freepi.ai",
+   "base": "https://api.freepi.ai/v1",
+   "models_http": "404",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.dl.new",
+   "base": "https://api.dl.new/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.axforge.ai",
+   "base": "https://api.axforge.ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "apihub.agnes-ai.com",
+   "base": "https://apihub.agnes-ai.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "www.scoutcode.dev",
+   "base": "https://www.scoutcode.dev/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.abliteratedllm.dev",
+   "base": "https://api.abliteratedllm.dev/v1",
+   "models_http": "200",
+   "models_count": 17,
+   "sample": [
+    "glm-5.3-flash-abliterated",
+    "glm-5.3-cyber-abliterated",
+    "kimi-k3.1-pro-abliterated",
+    "deepseek-v4.1-flash-1017",
+    "deepseek-v4.1-flash-1017-ultrafast"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"Missing or invalid API key.\"}}"
+  },
+  {
+   "name": "api.plugsky.com",
+   "base": "https://api.plugsky.com/v1",
+   "models_http": "200",
+   "models_count": 45,
+   "sample": [
+    "plugsky-micro",
+    "plugsky-lite",
+    "plugsky-plus",
+    "plugsky-translate",
+    "plugsky-gpu-27b"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Missing API key. Pass `x-api-key: sk-live-...`, `Authorization: Bearer sk-live-...`, or `X-Plugsky-Api-Key`.\",\"type\":\"authentication_error\""
+  },
+  {
+   "name": "api.hanzo.ai",
+   "base": "https://api.hanzo.ai/v1",
+   "models_http": "200",
+   "models_count": 621,
+   "sample": [
+    "aion-labs/aion-2.0",
+    "aion-labs/aion-3.0",
+    "aion-labs/aion-3.0-mini",
+    "aion-labs/aion-3.5",
+    "aion-labs/aion-3.5-mini"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"status\":\"error\",\"msg\":\"authentication required: send Authorization: Bearer \\u003cAPI key\\u003e, created at https://console.hanzo.ai/api-keys\",\"data\":null,\"dat"
+  },
+  {
+   "name": "api.orcarouter.ai",
+   "base": "https://api.orcarouter.ai/v1",
+   "models_http": "200",
+   "models_count": 220,
+   "sample": [
+    "orcarouter/pod",
+    "orcarouter/free",
+    "orcarouter/fusion",
+    "orcarouter/fusion-flash",
+    "orcarouter/fusion-mini"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"code\":\"\",\"message\":\"Invalid API key (request id: 202612310655093542524118268d9d6yh4KN9CC)\",\"type\":\"orcarouter_api_error\"}}"
+  },
+  {
+   "name": "api.poixe.com",
+   "base": "https://api.poixe.com/v1",
+   "models_http": "200",
+   "models_count": 188,
+   "sample": [
+    "claude-opus-4-5-20251101",
+    "claude-opus-4-8",
+    "claude-opus-5-5",
+    "claude-fable-5-2",
+    "claude-sonnet-5-6"
+   ],
+   "chat_http": "400",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Incorrect API key provided. Ensure your key is valid and passed via Authorization: Bearer \\u003ckey\\u003e, x-api-key, or x-goog-api-key.\",\""
+  },
+  {
+   "name": "api.runcrate.ai",
+   "base": "https://api.runcrate.ai/v1",
+   "models_http": "200",
+   "models_count": 113,
+   "sample": [
+    "Qwen/Qwen3.5-35B-A3B",
+    "deepseek-ai/DeepSeek-V3.2",
+    "mistralai/mistral-small-4",
+    "openai/whisper-large-v3-turbo",
+    "Qwen/Qwen3.5-27B"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Missing API key. Pass Authorization: Bearer rc_live_...\",\"type\":\"authentication_error\",\"code\":\"missing_api_key\",\"param\":null}}"
+  },
+  {
+   "name": "llm.chutes.ai",
+   "base": "https://llm.chutes.ai/v1",
+   "models_http": "200",
+   "models_count": 42,
+   "sample": [
+    "google/gemma-4-26B-A4B-it-TEE",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE",
+    "Qwen/Qwen3-VL-30B-A3B-Instruct-TEE",
+    "mistralai/Mistral-Nemo-Instruct-2407-TEE",
+    "deepseek-ai/DeepSeek-V3.2-TEE"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":\"Missing or invalid auth header\"}"
+  },
+  {
+   "name": "api.aionlabs.ai",
+   "base": "https://api.aionlabs.ai/v1",
+   "models_http": "200",
+   "models_count": 6,
+   "sample": [
+    "aion-labs/aion-2.0",
+    "aion-labs/aion-3.0",
+    "aion-labs/aion-3.0-mini",
+    "aion-labs/aion-3.5",
+    "aion-labs/aion-3.5-mini"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"detail\":\"Authentication credentials were not provided.\"}"
+  },
+  {
+   "name": "api.clod.io",
+   "base": "https://api.clod.io/v1",
+   "models_http": "200",
+   "models_count": 81,
+   "sample": [
+    "clod/seedance-2-5-edit",
+    "clod/seedance-2-5-extend",
+    "clod/llama3p1-8b",
+    "clod/llama-3p3-70b-instruct-turbo",
+    "clod/whisper-large-v3"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"API key required (x-api-key header or Authorization Bearer)\",\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"param\":null,\"request_i"
+  },
+  {
+   "name": "api.kado.so",
+   "base": "https://api.kado.so/v1",
+   "models_http": "200",
+   "models_count": 1,
+   "sample": [
+    "kado"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"Invalid or missing Kado AI API key.\",\"type\":\"invalid_api_key\",\"code\":\"invalid_api_key\"}}"
+  },
+  {
+   "name": "api.simplellm.eu",
+   "base": "https://api.simplellm.eu/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "chat.merkium.nl",
+   "base": "https://chat.merkium.nl/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "router.inference.ai.exchange",
+   "base": "https://router.inference.ai.exchange/v1",
+   "models_http": "200",
+   "models_count": 748,
+   "sample": [
+    "architect.auto",
+    "architect.free",
+    "abliterated-model",
+    "abliterated-model-large",
+    "abliterated-model-large-flash"
+   ],
+   "chat_http": "401",
+   "chat_ok": false,
+   "chat_snippet": "{\"error\":{\"message\":\"unknown or missing credential: send an API key, or sign in. Make a key at https://inference.ai.exchange/keys, or run `arc login`.\",\"type\":\""
+  },
+  {
+   "name": "api.gmi-serving.com",
+   "base": "https://api.gmi-serving.com/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "std.ai.id",
+   "base": "https://std.ai.id/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "openlapwing.org",
+   "base": "https://openlapwing.org/v1",
+   "models_http": "200",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "glhf.chat",
+   "base": "https://glhf.chat/v1",
+   "models_http": "526",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  },
+  {
+   "name": "api.nutrient.io",
+   "base": "https://api.nutrient.io/ai/v1",
+   "models_http": "401",
+   "models_count": 0,
+   "sample": [],
+   "chat_http": "",
+   "chat_ok": false,
+   "chat_snippet": ""
+  }
+ ]
+}
