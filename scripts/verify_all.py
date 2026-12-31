@@ -81,6 +81,9 @@ ROUTES = [
     ("sri-3001", "http://192.48.80.99:3001/v1/chat/completions", "claude-opus-4-8", {}),
     ("sri-8000", "http://192.12.198.5:8000/v1/chat/completions", "gpt-5.2-pro", {}),
     ("sri-8080", "http://192.12.199.5:8080/v1/chat/completions", "gemini-2.5-pro", {}),
+    ("owui-157", "http://157.245.193.55:3000/api/chat/completions", "claude-opus-5-5", {}),
+    ("owui-207", "http://207.148.73.210:3000/api/chat/completions", "gemini-4-neon", {}),
+    ("owui-45", "http://45.32.114.54:3000/api/chat/completions", "grok-4.7", {}),
 ]
 
 def flopmesh():

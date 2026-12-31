@@ -421,6 +421,38 @@ FLOPMesh `429 network_enrollment_limit` (3 ключа/24 ч на сеть).
 placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`); `huggingface` router, `vercel`, `morph`, `aionlabs`, `vaaya`
 без ключа дают 401/502 (проверено), т.е. реально keyless там — только Pollinations/OVH/Kilo/Zen.
 
+### Волна 19: Open WebUI без авторизации — 3 инстанса, 61 модель, keyless (новое 2026-12-31)
+
+`scripts/neighborscan8.py` (94 /24 × порты 3000/7860/5001/8089/8500, детектор по HTML: Open WebUI / Gradio /
+«Chat Interface») нашёл **9 инстансов Open WebUI** и 3 Gradio-страницы. Из 9 **три работают вообще без авторизации**
+(`/api/config` → `{"status":true,"name":"Open WebUI","version":"0.8.11","auth":false}`), это те же известные хосты:
+
+| Адрес | Моделей | Проверка |
+|---|---|---|
+| **`http://157.245.193.55:3000/api/chat/completions`** | 61 | `gpt-6.2-astra` → **200 `OK-owui1`**; `claude-opus-5-5`, `gemini-4-neon`, `grok-4.7`, `deepseek-v4.1-flash`, `qwen4-max` → **200 `OK-f15q`** |
+| **`http://207.148.73.210:3000/api/chat/completions`** | 58 | `claude-opus-5-5` → **200 `OK-owui2`** |
+| **`http://45.32.114.54:3000/api/chat/completions`** | 63 | `claude-opus-5-5` → **200 `OK-owui2`** |
+
+Важно: это **не** OpenAI-совместимый путь (`/api/v1/models` → 404), а родной роут Open WebUI
+`POST /api/chat/completions`; каталог — `GET /api/models` (без ключа). В каталоге: `gpt-6.2-astra`, `gpt-6.2-sol`,
+`gpt-6.1-terra`, `gpt-6-luna`, `gpt-5.6-*`, `gpt-5.5-pro`, `gpt-5.4-mini`, `gpt-oss-120b/20b`, `gpt-4.1`, `gpt-4o`,
+`claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5`, `claude-fable-5-2/5-1`, `claude-opus-5`, `claude-opus-4-8`,
+`claude-opus-4-6`, `claude-sonnet-4-5-20250929`, `claude-haiku-4-5-20251001`, `gemini-4-neon/hydrogen/carbon/argon`,
+`gemini-3.8-flash`, `gemini-3.5/3.1-flash-lite`, `grok-4.7/4.6/4.5`, `deepseek-v4-pro`, `deepseek-v4.1-flash`,
+`kimi-k3.1-pro`, `kimi-k3`, `glm-5.3`, `glm-5.3-flash`, `qwen4-max`, `qwen-max`, `minimax-m3.1-flash`, `minimax-m3`,
+`mistral-large-4`, `mistral-small-2603`, `command-a-plus-05-2026`, `llama-4-maverick`, `llama3-70b`, `llama3-8b`,
+`text-embedding-3-large/small`, `gemini-embedding-2`.
+
+Остальные 6 Open WebUI-инстансов просят логин (`/api/models` → 403/401, `enable_signup=false`):
+`167.88.39.140:3000` (0.6.10), `168.231.76.198:3000` (0.8.10), `203.64.104.19:3000` (0.5.10),
+`31.97.142.252:3000` (0.8.10), `31.97.142.73:3000` (0.11.3), `91.203.132.244:3000` (0.13.4) — и `POST /api/v1/auths/signup`
+у них `403`, т.е. регистрация закрыта админом.
+Gradio-страницы (7860) — те же «Test Chat Interface» у SRI и `157.245.193.55:7860`, `192.222.55.165:7860`,
+`217.77.11.55:7860`, `84.247.153.104:7860`.
+
+Сырые результаты: `data/pscan_wave19.txt` (1 285 строк: 1 269 `chat-ui`, 3 `open-webui`, 3 `gradio`).
+`verify_all.py` вырос до **52 маршрутов → 47/52 200** (+3 owui-роута).
+
 ### 14-й–18-й проходы: пул SRI International — 20 101 keyless LiteLLM-эндпоинт (новое 2026-12-31)
 
 Самый крупный улов за всё исследование. Волна 13 нашла, что у **SRI International** (RDAP: `PRMNET` /

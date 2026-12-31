@@ -3507,8 +3507,8 @@
   "note": "429 'Free model capacity exhausted — retry shortly' бывает на первом вызове; ретрай через 20-30с проходит; контексты 131K-1M; 1M у 5 моделей"
  },
  "verify_all_2026_12_31_latest": {
-  "routes": 49,
-  "ok_200": 44,
+  "routes": 52,
+  "ok_200": 47,
   "not_200": {
    "blockrun+2 free slots": "429 capacity",
    "ovh": "429 2RPM",
@@ -3710,5 +3710,36 @@
    "logfare.ai/v1": "405 (модель logfare/shut-down — сервис закрыт)"
   },
   "verdict": "keyless чатов в этом каталоге нет; 29 публичных каталогов моделей для сверки id"
+ },
+ "openwebui_keyless_2026_12_31": {
+  "script": "scripts/neighborscan8.py (94 nets x ports 3000/7860/5001/8089/8500, HTML-детектор)",
+  "file": "data/pscan_wave19.txt",
+  "keyless_instances": {
+   "157.245.193.55:3000": {
+    "models": 61,
+    "nonce": "OK-owui1 (gpt-6.2-astra) / OK-f15q (claude-opus-5-5, gemini-4-neon, grok-4.7, deepseek-v4.1-flash, qwen4-max)",
+    "version": "0.8.11"
+   },
+   "207.148.73.210:3000": {
+    "models": 58,
+    "nonce": "OK-owui2 (claude-opus-5-5)",
+    "version": "0.8.11"
+   },
+   "45.32.114.54:3000": {
+    "models": 63,
+    "nonce": "OK-owui2 (claude-opus-5-5)",
+    "version": "0.8.11"
+   }
+  },
+  "protocol": "GET /api/models (keyless), POST /api/chat/completions (родной роут Open WebUI, НЕ /v1); /api/v1/models -> 404",
+  "auth_required_instances": [
+   "167.88.39.140:3000 (0.6.10) 403",
+   "168.231.76.198:3000 (0.8.10) 401",
+   "203.64.104.19:3000 (0.5.10) 403",
+   "31.97.142.252:3000 (0.8.10) 401",
+   "31.97.142.73:3000 (0.11.3) 401",
+   "91.203.132.244:3000 (0.13.4) 401"
+  ],
+  "signup": "закрыт админами (POST /api/v1/auths/signup -> 403, enable_signup=false)"
  }
 }
