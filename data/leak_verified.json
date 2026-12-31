@@ -1,0 +1,1420 @@
+{
+ "date": "2026-12-31",
+ "nonce": "OK-lk6ex",
+ "checked": 153,
+ "alive_nonce": 0,
+ "http_200": 0,
+ "by_provider": {
+  "groq": {
+   "checked": 2,
+   "ok": 0
+  },
+  "huggingface": {
+   "checked": 23,
+   "ok": 0
+  },
+  "anthropic": {
+   "checked": 16,
+   "ok": 0
+  },
+  "openrouter": {
+   "checked": 10,
+   "ok": 0
+  },
+  "openai": {
+   "checked": 99,
+   "ok": 0
+  },
+  "xai": {
+   "checked": 1,
+   "ok": 0
+  },
+  "cerebras": {
+   "checked": 1,
+   "ok": 0
+  },
+  "nvidia": {
+   "checked": 1,
+   "ok": 0
+  }
+ },
+ "results": [
+  {
+   "secret": "gsk_NOTAREA…6789",
+   "provider": "groq",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invali…ror\",\"code\":\"invali…key\"}} ",
+   "checked_at": "2026-1…T09:20:57Z"
+  },
+  {
+   "secret": "hf_QwErTyUi…7890",
+   "provider": "huggingface",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:20:58Z"
+  },
+  {
+   "secret": "sk-ant-api0…8190",
+   "provider": "anthropic",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…QSF\"}",
+   "checked_at": "2026-1…T09:20:58Z"
+  },
+  {
+   "secret": "sk-ant-api0…4567",
+   "provider": "anthropic",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…4PZ\"}",
+   "checked_at": "2026-1…T09:20:59Z"
+  },
+  {
+   "secret": "sk-ant-api0…6789",
+   "provider": "anthropic",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…yBL\"}",
+   "checked_at": "2026-1…T09:20:59Z"
+  },
+  {
+   "secret": "sk-ant-api0…6789",
+   "provider": "anthropic",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…Nqm\"}",
+   "checked_at": "2026-1…T09:21:00Z"
+  },
+  {
+   "secret": "sk-or-v1-NO…6789",
+   "provider": "openrouter",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:21:00Z"
+  },
+  {
+   "secret": "sk-proj-994…0192",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************0192. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:21:01Z"
+  },
+  {
+   "secret": "sk-proj-ASl…vLDa",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************vLDa. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…que",
+   "checked_at": "2026-1…T09:21:02Z"
+  },
+  {
+   "secret": "sk-proj-Ab3…fGh3",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-***************************************fGh3. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:03Z"
+  },
+  {
+   "secret": "sk-proj-Ab3…0123",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************0123. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:04Z"
+  },
+  {
+   "secret": "sk-proj-NOT…6789",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-*****************************6789. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     ",
+   "checked_at": "2026-1…T09:21:05Z"
+  },
+  {
+   "secret": "sk-proj-sta…1823",
+   "provider": "openai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************1823. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:21:06Z"
+  },
+  {
+   "secret": "xai-NOTAREA…6789",
+   "provider": "xai",
+   "host": "generativelanguage.googleapis.com",
+   "http": "400",
+   "nonce_ok": false,
+   "response": "{\"code\":\"invali…ent\",\"error\":\"Incorrect API key provided. You can obtain an API key from https://console.x.ai.\"}",
+   "checked_at": "2026-1…T09:21:06Z"
+  },
+  {
+   "secret": "gsk_a1B2c3D…o5P6",
+   "provider": "groq",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invali…ror\",\"code\":\"invali…key\"}} ",
+   "checked_at": "2026-1…T09:21:06Z"
+  },
+  {
+   "secret": "sk-0nLRy23N…sg75",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-0nLRy***************************************sg75. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:07Z"
+  },
+  {
+   "secret": "sk-915ze9jg…UTtp",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-915ze***************************************UTtp. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:08Z"
+  },
+  {
+   "secret": "sk-9gtmUoww…EbTU",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-9gtmU***************************************EbTU. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:08Z"
+  },
+  {
+   "secret": "sk-GL0DMvI7…7pZI",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-GL0DM***************************************7pZI. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:09Z"
+  },
+  {
+   "secret": "sk-NqYG3MJC…n7o5",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-NqYG3***************************************n7o5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:10Z"
+  },
+  {
+   "secret": "sk-VG260se8…djoy",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-VG260***************************************djoy. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:11Z"
+  },
+  {
+   "secret": "sk-VsnClRFJ…OV8e",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-VsnCl***************************************OV8e. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:12Z"
+  },
+  {
+   "secret": "sk-ant-api0…o5P6",
+   "provider": "anthropic",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…ECe\"}",
+   "checked_at": "2026-1…T09:21:12Z"
+  },
+  {
+   "secret": "sk-d52CYtkf…qRa5",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-d52CY***************************************qRa5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:13Z"
+  },
+  {
+   "secret": "sk-dFGv9W8d…wdvW",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-dFGv9***********************************************************************************wdvW. You can find your API key at https://platform.openai.com/account",
+   "checked_at": "2026-1…T09:21:14Z"
+  },
+  {
+   "secret": "sk-kwZFQ8ty…VqNc",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-kwZFQ***************************************VqNc. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:15Z"
+  },
+  {
+   "secret": "sk-lfMTvgoV…Gh3c",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-lfMTv***************************************Gh3c. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:15Z"
+  },
+  {
+   "secret": "sk-proj--UU…UP4A",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************************************************************************************************************************U",
+   "checked_at": "2026-1…T09:21:16Z"
+  },
+  {
+   "secret": "sk-proj-4hT…0dF5",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************0dF5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code",
+   "checked_at": "2026-1…T09:21:17Z"
+  },
+  {
+   "secret": "sk-proj-7a8…9941",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************9941. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:21:18Z"
+  },
+  {
+   "secret": "sk-proj-8Qm…F6j3",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************F6j3. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:19Z"
+  },
+  {
+   "secret": "sk-proj-8f3…d90b",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************d90b. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code",
+   "checked_at": "2026-1…T09:21:19Z"
+  },
+  {
+   "secret": "sk-proj-8fJ…6Vd3",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-*******************6Vd3. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\": \"i",
+   "checked_at": "2026-1…T09:21:20Z"
+  },
+  {
+   "secret": "sk-proj-Aa1…9Jj0",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**************************9Jj0. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"co",
+   "checked_at": "2026-1…T09:21:21Z"
+  },
+  {
+   "secret": "sk-proj-Ab1…90Kl",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-******************90Kl. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\": \"in",
+   "checked_at": "2026-1…T09:21:21Z"
+  },
+  {
+   "secret": "sk-proj-Ab1…Qr78",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************Qr78. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:21:22Z"
+  },
+  {
+   "secret": "sk-proj-Ab3…Yz1a",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************Yz1a. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code",
+   "checked_at": "2026-1…T09:21:23Z"
+  },
+  {
+   "secret": "sk-proj-KmT…LXVD",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************************************************************************************************************LXVD. You can find your API key a",
+   "checked_at": "2026-1…T09:21:24Z"
+  },
+  {
+   "secret": "sk-proj-Q7w…2JkL",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-*******************2JkL. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\": \"i",
+   "checked_at": "2026-1…T09:21:24Z"
+  },
+  {
+   "secret": "sk-proj-Xk2…55Vd",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**********************55Vd. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\":",
+   "checked_at": "2026-1…T09:21:25Z"
+  },
+  {
+   "secret": "sk-proj-a1B…o5P6",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************o5P6. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:26Z"
+  },
+  {
+   "secret": "sk-proj-abc…i789",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**************i789. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\": \"invali",
+   "checked_at": "2026-1…T09:21:27Z"
+  },
+  {
+   "secret": "sk-proj-abc…12mn",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**********************12mn. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\":",
+   "checked_at": "2026-1…T09:21:27Z"
+  },
+  {
+   "secret": "sk-proj-abc…o345",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**************************o345. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"co",
+   "checked_at": "2026-1…T09:21:28Z"
+  },
+  {
+   "secret": "sk-proj-abc…r678",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************r678. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:21:29Z"
+  },
+  {
+   "secret": "sk-proj-abc…8stu",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-***********************************8stu. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\"",
+   "checked_at": "2026-1…T09:21:30Z"
+  },
+  {
+   "secret": "sk-proj-abc…45mn",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************45mn. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:30Z"
+  },
+  {
+   "secret": "sk-proj-fTP…2ykA",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************************************************************************************************************************2",
+   "checked_at": "2026-1…T09:21:31Z"
+  },
+  {
+   "secret": "sk-proj-g-o…dSiR",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************************************************************************************************************dSiR. You can find your API key a",
+   "checked_at": "2026-1…T09:21:32Z"
+  },
+  {
+   "secret": "sk-proj-hPd…x0UA",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************************************************************************************************************************x",
+   "checked_at": "2026-1…T09:21:33Z"
+  },
+  {
+   "secret": "sk-proj-k9M…dG9s",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************dG9s. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:33Z"
+  },
+  {
+   "secret": "sk-proj-k9M…8eW2",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-*********************************8eW2. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\", ",
+   "checked_at": "2026-1…T09:21:34Z"
+  },
+  {
+   "secret": "sk-proj-out…3210",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-***********************3210. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\"",
+   "checked_at": "2026-1…T09:21:35Z"
+  },
+  {
+   "secret": "sk-proj-pTy…umfX",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************umfX. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…que",
+   "checked_at": "2026-1…T09:21:36Z"
+  },
+  {
+   "secret": "sk-proj-sec…ABCD",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-***************************ABCD. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"c",
+   "checked_at": "2026-1…T09:21:37Z"
+  },
+  {
+   "secret": "sk-proj-x9k…y8z0",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************y8z0. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code",
+   "checked_at": "2026-1…T09:21:38Z"
+  },
+  {
+   "secret": "sk-svcacct-…p6rG",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-svcac**********************************************************************************************************p6rG. You can find your API key at https://plat",
+   "checked_at": "2026-1…T09:21:38Z"
+  },
+  {
+   "secret": "sk-svcacct-…vnQA",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-svcac**************************************************************************************************vnQA. You can find your API key at https://platform.ope",
+   "checked_at": "2026-1…T09:21:39Z"
+  },
+  {
+   "secret": "sk-xN93diMv…FCl4",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-xN93d***********************************************************************************FCl4. You can find your API key at https://platform.openai.com/account",
+   "checked_at": "2026-1…T09:21:40Z"
+  },
+  {
+   "secret": "sk-yxL7n46n…fRAo",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-yxL7n***************************************fRAo. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:41Z"
+  },
+  {
+   "secret": "sk-zGQ5IWwS…BaUs",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-zGQ5I***************************************BaUs. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:41Z"
+  },
+  {
+   "secret": "sk-zVxPA76z…Ptxn",
+   "provider": "openai",
+   "host": "api.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-zVxPA***************************************Ptxn. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:42Z"
+  },
+  {
+   "secret": "sk-aZ3aZ3aZ…3aZ3",
+   "provider": "openai",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-aZ3aZ***************************************3aZ3. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:21:43Z"
+  },
+  {
+   "secret": "sk-ant-Abc1…_xyz",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…4xA\"}",
+   "checked_at": "2026-1…T09:21:44Z"
+  },
+  {
+   "secret": "sk-ant-a-ke…used",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…xfy\"}",
+   "checked_at": "2026-1…T09:21:44Z"
+  },
+  {
+   "secret": "sk-ant-a-ke…edit",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…wZY\"}",
+   "checked_at": "2026-1…T09:21:44Z"
+  },
+  {
+   "secret": "sk-ant-abc1…r678",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…N5m\"}",
+   "checked_at": "2026-1…T09:21:45Z"
+  },
+  {
+   "secret": "sk-ant-api0…tFWQ",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…2fy\"}",
+   "checked_at": "2026-1…T09:21:45Z"
+  },
+  {
+   "secret": "sk-ant-api0…AME1",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…rkj\"}",
+   "checked_at": "2026-1…T09:21:46Z"
+  },
+  {
+   "secret": "sk-ant-api0…7Jk6",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…aA7\"}",
+   "checked_at": "2026-1…T09:21:46Z"
+  },
+  {
+   "secret": "sk-ant-api0…test",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…Qn2\"}",
+   "checked_at": "2026-1…T09:21:47Z"
+  },
+  {
+   "secret": "sk-ant-api0…aZ3a",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…gCA\"}",
+   "checked_at": "2026-1…T09:21:48Z"
+  },
+  {
+   "secret": "sk-ant-xyz7…q890",
+   "provider": "anthropic",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…eCQ\"}",
+   "checked_at": "2026-1…T09:21:48Z"
+  },
+  {
+   "secret": "sk-or-v1-4f…7b9d",
+   "provider": "openrouter",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:21:49Z"
+  },
+  {
+   "secret": "sk-proj-4f9…e3b5",
+   "provider": "openai",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************e3b5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:21:50Z"
+  },
+  {
+   "secret": "sk-proj-Q7r…rS3t",
+   "provider": "openai",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-**************************************rS3t. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…err",
+   "checked_at": "2026-1…T09:21:50Z"
+  },
+  {
+   "secret": "sk-proj-aZ3…3aZ3",
+   "provider": "openai",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************************3aZ3. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"i",
+   "checked_at": "2026-1…T09:21:51Z"
+  },
+  {
+   "secret": "sk-proj-ano…-key",
+   "provider": "openai",
+   "host": "api.anthropic.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-******************-key. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"code\": \"in",
+   "checked_at": "2026-1…T09:21:52Z"
+  },
+  {
+   "secret": "hf_2Pa7B61K…SlSm",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:53Z"
+  },
+  {
+   "secret": "hf_Ab3xQ9zL…9zL0",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:53Z"
+  },
+  {
+   "secret": "hf_FUwZ8KvV…dO89",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:54Z"
+  },
+  {
+   "secret": "hf_FYFwzxEk…lOqU",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:54Z"
+  },
+  {
+   "secret": "hf_Q09MBaAB…CAAE",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:55Z"
+  },
+  {
+   "secret": "hf_Q09MF4wB…AAIK",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:55Z"
+  },
+  {
+   "secret": "hf_SRXQsUul…59lC",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:56Z"
+  },
+  {
+   "secret": "hf_WboaVig7…kvRA",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:56Z"
+  },
+  {
+   "secret": "hf_ejojq6s0…z7n3",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:57Z"
+  },
+  {
+   "secret": "hf_gqnot2mg…04o8",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:57Z"
+  },
+  {
+   "secret": "hf_iCgStUZU…C4Vp",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:58Z"
+  },
+  {
+   "secret": "hf_kRy4jIYn…J3wA",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:59Z"
+  },
+  {
+   "secret": "hf_mBQPBNw0…2q0A",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:21:59Z"
+  },
+  {
+   "secret": "hf_oR1gm0FP…gU6F",
+   "provider": "huggingface",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:00Z"
+  },
+  {
+   "secret": "sk-ant-api0…xQ9z",
+   "provider": "anthropic",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"type\":\"error\",\"error\":{\"type\":\"authen…ror\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_01…WxL\"}",
+   "checked_at": "2026-1…T09:22:00Z"
+  },
+  {
+   "secret": "sk-proj-Ab3…pR7v",
+   "provider": "openai",
+   "host": "router.huggingface.co",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-************************************pR7v. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror",
+   "checked_at": "2026-1…T09:22:01Z"
+  },
+  {
+   "secret": "sk-proj-abc…qrst",
+   "provider": "openai",
+   "host": "hooks.slack.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************qrst. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",  ",
+   "checked_at": "2026-1…T09:22:02Z"
+  },
+  {
+   "secret": "sk-aHYYV1SA…UKXA",
+   "provider": "openai",
+   "host": "api.holdai.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-aHYYV***************************************UKXA. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:03Z"
+  },
+  {
+   "secret": "sk-aN6nWn3f…4f17",
+   "provider": "openai",
+   "host": "api.holdai.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-aN6nW***************************************4f17. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:04Z"
+  },
+  {
+   "secret": "sk-dZEPiVaN…10Bf",
+   "provider": "openai",
+   "host": "api.holdai.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-dZEPi***************************************10Bf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:04Z"
+  },
+  {
+   "secret": "sk-e53Uqbbo…ETmx",
+   "provider": "openai",
+   "host": "api.holdai.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-e53Uq***************************************ETmx. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:05Z"
+  },
+  {
+   "secret": "sk-epsakfen…dozz",
+   "provider": "openai",
+   "host": "api.holdai.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-epsak***************************************dozz. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:06Z"
+  },
+  {
+   "secret": "sk-or-v1-0e…1c96",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:07Z"
+  },
+  {
+   "secret": "sk-or-v1-10…3e25",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:07Z"
+  },
+  {
+   "secret": "sk-or-v1-55…4411",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:08Z"
+  },
+  {
+   "secret": "sk-or-v1-5d…6a64",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:08Z"
+  },
+  {
+   "secret": "sk-or-v1-d3…855d",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:09Z"
+  },
+  {
+   "secret": "sk-or-v1-da…5eb1",
+   "provider": "openrouter",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:09Z"
+  },
+  {
+   "secret": "sk-proj-5z9…ltgA",
+   "provider": "openai",
+   "host": "openrouter.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-********************************************************************************************************************************************************l",
+   "checked_at": "2026-1…T09:22:10Z"
+  },
+  {
+   "secret": "hf_FhqhC44U…Be1m",
+   "provider": "huggingface",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:10Z"
+  },
+  {
+   "secret": "hf_KSe7bfQ2…95qk",
+   "provider": "huggingface",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:11Z"
+  },
+  {
+   "secret": "hf_sEbU6aRW…L5b5",
+   "provider": "huggingface",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:12Z"
+  },
+  {
+   "secret": "sk-Vnbtyfyb…0TJ0",
+   "provider": "openai",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-Vnbty*************************************************************************************************************0TJ0. You can find your API key at https://p",
+   "checked_at": "2026-1…T09:22:12Z"
+  },
+  {
+   "secret": "sk-YtOWTiDc…tw0D",
+   "provider": "openai",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-YtOWT********************************************************************************************************************************************************t",
+   "checked_at": "2026-1…T09:22:13Z"
+  },
+  {
+   "secret": "sk-cJw9agdg…iWTI",
+   "provider": "openai",
+   "host": "scontent.xx.fbcdn.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-cJw9a*********************************************************************************************************************************************************",
+   "checked_at": "2026-1…T09:22:14Z"
+  },
+  {
+   "secret": "sk-aN6nWn3f…4f17",
+   "provider": "openai",
+   "host": "java.nat300.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-aN6nW***************************************4f17. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:15Z"
+  },
+  {
+   "secret": "sk-dZEPiVaN…10Bf",
+   "provider": "openai",
+   "host": "java.nat300.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-dZEPi***************************************10Bf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:15Z"
+  },
+  {
+   "secret": "sk-e53Uqbbo…ETmx",
+   "provider": "openai",
+   "host": "java.nat300.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-e53Uq***************************************ETmx. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:16Z"
+  },
+  {
+   "secret": "sk-epsakfen…dozz",
+   "provider": "openai",
+   "host": "java.nat300.top",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-epsak***************************************dozz. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:16Z"
+  },
+  {
+   "secret": "sk-aN6nWn3f…4f17",
+   "provider": "openai",
+   "host": "api.gptsapi.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-aN6nW***************************************4f17. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:17Z"
+  },
+  {
+   "secret": "sk-dZEPiVaN…10Bf",
+   "provider": "openai",
+   "host": "api.gptsapi.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-dZEPi***************************************10Bf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:17Z"
+  },
+  {
+   "secret": "sk-e53Uqbbo…ETmx",
+   "provider": "openai",
+   "host": "api.gptsapi.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-e53Uq***************************************ETmx. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:18Z"
+  },
+  {
+   "secret": "sk-epsakfen…dozz",
+   "provider": "openai",
+   "host": "api.gptsapi.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-epsak***************************************dozz. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:18Z"
+  },
+  {
+   "secret": "sk-2BsAqJq1…C4GX",
+   "provider": "openai",
+   "host": "api.agnes-ai.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-2BsAq***************************************C4GX. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:19Z"
+  },
+  {
+   "secret": "sk-2p33XPxO…IkUG",
+   "provider": "openai",
+   "host": "api.agnes-ai.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-2p33X***************************************IkUG. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:20Z"
+  },
+  {
+   "secret": "sk-agnes-54…5a96",
+   "provider": "openai",
+   "host": "api.agnes-ai.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-agnes*********************************************5a96. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invalid_requ",
+   "checked_at": "2026-1…T09:22:20Z"
+  },
+  {
+   "secret": "sk-qeSAXtAL…Zj9m",
+   "provider": "openai",
+   "host": "api.agnes-ai.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-qeSAX***************************************Zj9m. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:21Z"
+  },
+  {
+   "secret": "sk-0XGEjliZ…7C7v",
+   "provider": "openai",
+   "host": "www.dmxapi.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-0XGEj***************************************7C7v. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:22Z"
+  },
+  {
+   "secret": "sk-2LmrZbkb…e4Nt",
+   "provider": "openai",
+   "host": "www.dmxapi.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-2LmrZ***************************************e4Nt. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:23Z"
+  },
+  {
+   "secret": "sk-ZWrvxkDx…D6Fc",
+   "provider": "openai",
+   "host": "www.dmxapi.cn",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-ZWrvx***************************************D6Fc. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:23Z"
+  },
+  {
+   "secret": "csk-me9n8wh…wnyd",
+   "provider": "cerebras",
+   "host": "api.cerebras.ai",
+   "http": "404",
+   "nonce_ok": false,
+   "response": "{\"message\":\"Model does not exist or you do not have access to it.\",\"type\":\"not_fo…ror\",\"param\":\"model\",\"code\":\"model_…und\"}",
+   "checked_at": "2026-1…T09:22:24Z"
+  },
+  {
+   "secret": "sk-or-v1-64…2500",
+   "provider": "openrouter",
+   "host": "api.cerebras.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:24Z"
+  },
+  {
+   "secret": "sk-2yzWlxGz…Ydvw",
+   "provider": "openai",
+   "host": "evidence.example.test",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-2yzWl*********************************************************************************************************************************************************",
+   "checked_at": "2026-1…T09:22:25Z"
+  },
+  {
+   "secret": "sk-or-v1-83…d676",
+   "provider": "openrouter",
+   "host": "sklr.app",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}",
+   "checked_at": "2026-1…T09:22:26Z"
+  },
+  {
+   "secret": "sk-proj-aW7…H5iJ",
+   "provider": "openai",
+   "host": "infra-monitor.cybershark-tools.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-proj-****************************H5iJ. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…ror\",     \"",
+   "checked_at": "2026-1…T09:22:27Z"
+  },
+  {
+   "secret": "sk-zk247ec5…bf49",
+   "provider": "openai",
+   "host": "api.zhizengzeng.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-zk247***************************************bf49. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:27Z"
+  },
+  {
+   "secret": "sk-3dd443b5…4ebf",
+   "provider": "openai",
+   "host": "www.codex.hair",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-3dd44*******************************************************4ebf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"in",
+   "checked_at": "2026-1…T09:22:28Z"
+  },
+  {
+   "secret": "sk-ZIK8Hygx…gDcu",
+   "provider": "openai",
+   "host": "ai.n1ghtw1nd.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-ZIK8H***************************************gDcu. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:29Z"
+  },
+  {
+   "secret": "sk-7NEyEPLH…E436",
+   "provider": "openai",
+   "host": "free.v36.cm",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-7NEyE***************************************E436. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:30Z"
+  },
+  {
+   "secret": "sk-KINfKS4a…XOpK",
+   "provider": "openai",
+   "host": "fanconnact.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-KINfK*****************************************************XOpK. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"inva",
+   "checked_at": "2026-1…T09:22:30Z"
+  },
+  {
+   "secret": "sk-XqgVSEq2…VX7E",
+   "provider": "openai",
+   "host": "apihub.agnes-ai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-XqgVS***************************************VX7E. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:31Z"
+  },
+  {
+   "secret": "sk-tU6bGHCw…4Bgf",
+   "provider": "openai",
+   "host": "ark.cn-beijing.volces.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-tU6bG***************************************4Bgf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:32Z"
+  },
+  {
+   "secret": "sk-tU6bGHCw…4Bgf",
+   "provider": "openai",
+   "host": "newapi.07211996.xyz",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-tU6bG***************************************4Bgf. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:33Z"
+  },
+  {
+   "secret": "sk-awozlVKC…Eqr5",
+   "provider": "openai",
+   "host": "platform.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-awozl***************************************Eqr5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:33Z"
+  },
+  {
+   "secret": "sk-wyIfgTN4…qi0v",
+   "provider": "openai",
+   "host": "telegra.ph",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-wyIfg***************************************qi0v. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:34Z"
+  },
+  {
+   "secret": "sk-d52CYtkf…qRa5",
+   "provider": "openai",
+   "host": "142.93.64.125",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-d52CY***************************************qRa5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:35Z"
+  },
+  {
+   "secret": "sk-d52CYtkf…qRa5",
+   "provider": "openai",
+   "host": "laravel.pixelstrap.net",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-d52CY***************************************qRa5. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:35Z"
+  },
+  {
+   "secret": "sk-OMsAh3qr…3u6p",
+   "provider": "openai",
+   "host": "beta.openai.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-OMsAh***************************************3u6p. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:36Z"
+  },
+  {
+   "secret": "sk-OMsAh3qr…3u6p",
+   "provider": "openai",
+   "host": "sociabuzz.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{   \"error\": {     \"message\": \"Incorrect API key provided: sk-OMsAh***************************************3u6p. You can find your API key at https://platform.openai.com/ac…eys.\",     \"type\": \"invali…_er",
+   "checked_at": "2026-1…T09:22:37Z"
+  },
+  {
+   "secret": "hf_uFJDd0Yt…NByc",
+   "provider": "huggingface",
+   "host": "i.discogs.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:37Z"
+  },
+  {
+   "secret": "hf_uFJDd0Yt…NByc",
+   "provider": "huggingface",
+   "host": "www.discogs.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:38Z"
+  },
+  {
+   "secret": "hf_YsN1FP6Q…7xw4",
+   "provider": "huggingface",
+   "host": "1f916.ai",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:39Z"
+  },
+  {
+   "secret": "hf_tyTOunDd…KZoy",
+   "provider": "huggingface",
+   "host": "octopart.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:39Z"
+  },
+  {
+   "secret": "hf_xMeSo2AT…vh0q",
+   "provider": "huggingface",
+   "host": "l.facebook.com",
+   "http": "401",
+   "nonce_ok": false,
+   "response": "{\"error\":\"Invalid username or password.\"}",
+   "checked_at": "2026-1…T09:22:40Z"
+  },
+  {
+   "secret": "nvapi-89021…331b",
+   "provider": "nvidia",
+   "host": "integrate.api.nvidia.com",
+   "http": "410",
+   "nonce_ok": false,
+   "response": "{\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'meta/llama-3.1-8b-i…uct' has reached its end of life on 2026-0…T09:00:00Z and is no longer available.\"} ",
+   "checked_at": "2026-1…T09:22:40Z"
+  }
+ ]
+}

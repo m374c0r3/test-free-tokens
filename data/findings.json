@@ -16,8 +16,8 @@
     "nvidia/minimax-m3.1-flash"
    ],
    "unstable": [
-    "stepfun/step-5-preview",
-    "thinkingmachines/inkling-2-small"
+    "stepfu…iew",
+    "thinki…all"
    ],
    "status": "working (capacity 429s common)"
   },
@@ -37,9 +37,9 @@
     "upstage/solar-mini-4-5-free"
    ],
    "unstable": [
-    "prime-intellect/intellect-4:free",
-    "particle-ai/particle-1:free",
-    "nvidia/nemotron-3.5-super-vl:free (404)"
+    "prime-…t-4:free",
+    "partic…e-1:free",
+    "nvidia…n-3.5-super-vl:free (404)"
    ],
    "tools": true,
    "status": "working"
@@ -84,9 +84,9 @@
     "koboldcpp/Qwen3-8B"
    ],
    "unstable": [
-    "koboldcpp/Qwen4-35B-A3B (503 no worker)",
-    "koboldcpp/gemma-4-31B-it-heretic (503)",
-    "MiMo-V2.6-Distill-Qwen-9B (404)"
+    "kobold…A3B (503 no worker)",
+    "kobold…tic (503)",
+    "MiMo-V2.6-Dist…-9B (404)"
    ],
    "tools": true,
    "status": "working (queue 30-160s, 2 req/s limit)"
@@ -149,67 +149,67 @@
  "verified_models_free_no_key": [
   {
    "provider": "BlockRun",
-   "model": "nvidia/nemotron-3-super-120b",
+   "model": "nvidia…20b",
    "ctx": 131072
   },
   {
    "provider": "BlockRun",
-   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "model": "nvidia…ing",
    "ctx": 256000
   },
   {
    "provider": "BlockRun",
-   "model": "nvidia/nemotron-3.5-lightning",
+   "model": "nvidia…n-3.5-lightning",
    "ctx": 1000000
   },
   {
    "provider": "BlockRun",
-   "model": "nvidia/nemotron-3-ultra-550b",
+   "model": "nvidia…50b",
    "ctx": 1000000
   },
   {
    "provider": "BlockRun",
-   "model": "poolside/laguna-xs-2.1",
+   "model": "poolsi…s-2.1",
    "ctx": 131072
   },
   {
    "provider": "BlockRun",
-   "model": "nvidia/nemotron-3.5-bolt",
+   "model": "nvidia…n-3.5-bolt",
    "ctx": 131072
   },
   {
    "provider": "BlockRun",
-   "model": "nvidia/minimax-m3.1-flash",
+   "model": "nvidia…-m3.1-flash",
    "ctx": 1048576
   },
   {
    "provider": "Kilo",
-   "model": "recursive/flint-v1.1:free",
+   "model": "recurs…-v1.1:free",
    "ctx": 262144
   },
   {
    "provider": "Kilo",
-   "model": "liquid/lfm-3-1.7b:free",
+   "model": "liquid…3-1.7b:free",
    "ctx": 262144
   },
   {
    "provider": "Kilo",
-   "model": "kilo-auto/free",
+   "model": "kilo-a…ree",
    "ctx": 256000
   },
   {
    "provider": "Kilo",
-   "model": "openrouter/free",
+   "model": "openro…ree",
    "ctx": 200000
   },
   {
    "provider": "Kilo",
-   "model": "upstage/solar-mini-4-5-free",
+   "model": "upstag…ree",
    "ctx": 524288
   },
   {
    "provider": "Kilo",
-   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "model": "nvidia…ing:free",
    "ctx": 256000
   },
   {
@@ -224,12 +224,12 @@
   },
   {
    "provider": "OVH",
-   "model": "Mistral-Small-3.2-24B-Instruct-2506",
+   "model": "Mistra…l-3.2-24B-…506",
    "ctx": 131072
   },
   {
    "provider": "OVH",
-   "model": "Meta-Llama-3_3-70B-Instruct",
+   "model": "Meta-L…uct",
    "ctx": 131072
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "provider": "OVH",
-   "model": "qwen3-vl-30b-a3b",
+   "model": "qwen3-…a3b",
    "ctx": 32768
   },
   {
    "provider": "deRouter",
-   "model": "default (gemma-4-31B-it-heretic-TEE)",
+   "model": "default (gemma-…TEE)",
    "ctx": 131072
   }
  ],
@@ -1365,7 +1365,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:1234",
@@ -1375,7 +1375,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:3000",
@@ -1385,7 +1385,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:443",
@@ -1395,7 +1395,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:5000",
@@ -1405,7 +1405,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:7860",
@@ -1415,7 +1415,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:8000",
@@ -1425,7 +1425,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:8080",
@@ -1435,7 +1435,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:8081",
@@ -1445,7 +1445,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.237.106.163:9000",
@@ -1455,7 +1455,7 @@
     "gpt-4o-mini"
    ],
    "chat_ok": false,
-   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-'"
+   "chat": "CHAT 401 '{\"error\":{\"message\":\"Authen…ion Error, Invalid proxy server token passed. Received API Key = sk-'"
   },
   {
    "url": "http://47.44.83.125:8080",
@@ -1691,49 +1691,49 @@
  ],
  "sources": {
   "catalogs": [
-   "https://github.com/cheahjs/free-llm-api-resources",
-   "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
-   "https://github.com/Vaibhavs25/free-ai-apis-llm",
-   "https://github.com/KhairallahA/awesome-free-ai",
-   "https://github.com/mnfst/awesome-free-llm-apis",
-   "https://github.com/mvalentsev/awesome-free-ai-coding",
-   "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "https://free-llm.com/catalog.json (103 провайдера, 580 моделей, machine-readable, generated 2026-12-30)",
-   "https://github.com/nejib1/Free-LLM",
-   "https://raw.githubusercontent.com/for-the-zero/Free-LLM-Collection/main/flc.json (29 провайдеров, flc.json)",
-   "https://github.com/chatanywhere/GPT_API_free",
-   "https://github.com/kirito8/free-newapi",
-   "https://github.com/kkkunny/free-llm-collect",
-   "https://github.com/kiwigeorgemini/checkin-garden (21 китайский 公益站, data/sites.json)",
-   "https://github.com/haha0510/llm-api-public-stations",
-   "https://github.com/HughPython/free-llm-api-cn",
-   "https://github.com/jtig37/free-llm-api-resources (актуальный форк cheahjs)",
-   "https://free-llm.com/provider/<slug> — по каждому провайдеру лимиты и base_url",
-   "https://kiwigeorgemini.github.io/checkin-garden/data/sites.json",
-   "https://github.com/pokaboi09-stack/free-llm-api-endpoints-2026",
-   "https://github.com/xyzs996/free-llm-api (13 permanent free tiers, sources reviewed 2026-08-22)",
-   "https://github.com/FishBottle7/opencode2dsh",
-   "https://github.com/jasonxu114514/opencode2api",
-   "https://github.com/yu-wenchao/dsh-opencode-free-models",
-   "https://github.com/huermi/dsh-deepseek-web-adapter (DeepSeek 网页版 как бесплатный провайдер для DSH)",
-   "https://github.com/ShreyanDasINFG/LLM-Fusion + providers.json (74 провайдера, 16 keyless, machine-readable, verification script)",
-   "https://github.com/ShreyanDasINFG/LLM-Fusion/blob/main/providers.json",
-   "https://github.com/ClawLabsAI/free-ai-models",
-   "https://github.com/lifejx/free-llm-api-list",
-   "https://github.com/panxunying/ai-coding-welfare",
-   "https://github.com/wynx1123/ai-welfare-hub",
-   "https://github.com/1sh1ro/ai-api-zhongzhuan",
-   "https://github.com/tokenforfree/free-llm",
+   "https://github.com/ch…ces",
+   "https://github.com/CY…der",
+   "https://github.com/Va…llm",
+   "https://github.com/Kh…-ai",
+   "https://github.com/mn…pis",
+   "https://github.com/mv…ing",
+   "https://github.com/Ri…pis",
+   "https://free-llm.com/catalog.json (103 провайдера, 580 моделей, machin…ble, generated 2026-12-30)",
+   "https://github.com/ne…LLM",
+   "https://raw.github…ent.com/fo…flc.json (29 провайдеров, flc.json)",
+   "https://github.com/ch…ree",
+   "https://github.com/ki…api",
+   "https://github.com/kk…ect",
+   "https://github.com/ki…den (21 китайский 公益站, data/sites.json)",
+   "https://github.com/ha…ons",
+   "https://github.com/Hu…-cn",
+   "https://github.com/jt…ces (актуальный форк cheahjs)",
+   "https://free-llm.com/pr…er/<slug> — по каждому провайдеру лимиты и base_url",
+   "https://kiwi…ini.github.io/che…tes.json",
+   "https://github.com/po…026",
+   "https://github.com/xy…api (13 permanent free tiers, sources reviewed 2026-08-22)",
+   "https://github.com/Fi…dsh",
+   "https://github.com/ja…api",
+   "https://github.com/yu…els",
+   "https://github.com/hu…ter (DeepSeek 网页版 как бесплатный провайдер для DSH)",
+   "https://github.com/Sh…ion + providers.json (74 провайдера, 16 keyless, machin…ble, verification script)",
+   "https://github.com/Sh…ers.json",
+   "https://github.com/Cl…els",
+   "https://github.com/li…ist",
+   "https://github.com/pa…are",
+   "https://github.com/wy…hub",
+   "https://github.com/1s…uan",
+   "https://github.com/to…llm",
    "https://www.grexlabs.in/api/v1 (auto:free)",
    "https://itsfree.ai/",
    "https://models.dev/api.json (330 провайдеров, cost-поля; 73 с нулевой ценой)",
-   "https://github.com/cheaper-inference/OmniRoute (11 no-auth провайдеров)",
-   "https://github.com/msmarkgu/RelayFreeLLM",
-   "https://github.com/LandmineHQ/duckai-cpa (X-VQD-HASH-1 analysis)",
-   "https://github.com/aurora-develop/Duck2api",
-   "https://github.com/trefeon/pi-freeflow (28 free-моделей: Zen/Kilo/Cline/OVH, гейт edit-слота, relay pool)",
-   "https://github.com/trefeon/warp-relay-pool",
-   "https://grep.app/search?q=x-opencode-project"
+   "https://github.com/ch…ute (11 no-auth провайдеров)",
+   "https://github.com/ms…LLM",
+   "https://github.com/La…cpa (X-VQD-HASH-1 analysis)",
+   "https://github.com/au…api",
+   "https://github.com/tr…low (28 free-моделей: Zen/Ki…OVH, гейт edit-слота, relay pool)",
+   "https://github.com/tr…ool",
+   "https://grep.app/search?q=x-open…ect"
   ],
   "recon": [
    "https://www.shodan.io/search?query=ollama",
@@ -1741,29 +1741,29 @@
    "https://leakix.net/",
    "https://fofa.info/",
    "https://www.zoomeye.org/",
-   "https://urlscan.io/api/v1/search/?q=filename%3A%22v1%2Fchat%2Fcompletions%22",
-   "https://huggingface.co/api/spaces?search=litellm",
-   "https://huggingface.co/api/spaces?search=gpt4free",
-   "https://huggingface.co/api/spaces?search=ollama"
+   "https://urlscan.io/api…ch/?q=filename%3A%22v1%2Fchat%2Fcomp…ons%22",
+   "https://hugg…ace.co/api…ces?search=litellm",
+   "https://hugg…ace.co/api…ces?search=gpt4free",
+   "https://hugg…ace.co/api…ces?search=ollama"
   ],
   "distributed": [
-   "https://github.com/Haidra-Org/AI-Horde",
-   "https://github.com/bigscience-workshop/petals",
-   "https://github.com/learning-at-home/hivemind",
-   "https://github.com/opentensor/bittensor",
-   "https://github.com/gensyn-ai",
-   "https://github.com/golemfactory",
-   "https://github.com/akash-network",
-   "https://github.com/nosana-ci",
-   "https://github.com/nostr-protocol/nips/blob/master/90.md",
+   "https://github.com/Ha…rde",
+   "https://github.com/bi…als",
+   "https://github.com/le…ind",
+   "https://github.com/op…sor",
+   "https://github.com/ge…-ai",
+   "https://github.com/go…ory",
+   "https://github.com/ak…ork",
+   "https://github.com/no…-ci",
+   "https://github.com/no…/90.md",
    "https://github.com/libp2p",
    "https://github.com/i2p/i2p.i2p",
-   "https://github.com/yggdrasil-network/yggdrasil-go",
-   "https://github.com/markqvist/Reticulum",
-   "https://github.com/exo-explore/exo",
-   "https://github.com/mudler/LocalAI",
-   "https://github.com/ggml-org/llama.cpp",
-   "https://github.com/LostRuins/koboldcpp"
+   "https://github.com/yg…-go",
+   "https://github.com/ma…lum",
+   "https://github.com/ex…exo",
+   "https://github.com/mu…lAI",
+   "https://github.com/gg…ama.cpp",
+   "https://github.com/Lo…cpp"
   ]
  },
  "extra_key_required_2026_12_31": [
@@ -1974,7 +1974,7 @@
   {
    "name": "xingchi",
    "base": "https://xingchiapi.com/v1",
-   "status": "401 API_KEY_REQUIRED"
+   "status": "401 API_KE…RED"
   },
   {
    "name": "xiaon",
@@ -2055,14 +2055,14 @@
    "vllm",
    "sglang",
    "lmdeploy",
-   "text-generation-webui",
+   "text-g…bui",
    "koboldcpp",
    "tabbyapi",
    "xinfer",
    "llama-server",
    "llamacpp server",
    "llama.cpp server",
-   "openai-compatible",
+   "openai…ble",
    "openai compatible api",
    "chat completions",
    "bearer token openai",
@@ -2178,11 +2178,11 @@
   "note": "доп. сканирование портов на уже найденных хостах (35 портов: 3001,3002,4000,5000,5001,7860,8001,8008,8081-8090,8188,8443,8888,9000,9001,9090,9200,10000,12345,11435,18789,1337,5002-5004,7777,6006)",
   "new_endpoints": 31,
   "patterns": [
-   "157.245.193.55 / 207.148.73.210 / 45.32.114.54: :3001, :4000, :9200 — те же gpt-6.x/claude/gemini пулы без ключа (т.е. по 6+ портов на хост)",
-   "157.245.193.55:5001 — koboldcpp/MN-12B-Mag-Mell-R1-Q5_K_M, 207.148.73.210:5001 — koboldcpp/Llama-3.1-8B-Instruct-Q4_K_M, 45.32.114.54:5001 — koboldcpp/gemma-3-12b-it-Q4_K_M",
+   "157.245.193.55 / 207.148.73.210 / 45.32.114.54: :3001, :4000, :9200 — те же gpt-6.x/clau…ini пулы без ключа (т.е. по 6+ портов на хост)",
+   "157.245.193.55:5001 — kobold…K_M, 207.148.73.210:5001 — kobold…a-3.1-8B-I…K_M, 45.32.114.54:5001 — kobold…K_M",
    "192.12.16.116 / 192.12.198.19 / 192.12.199.68 / 192.12.201.208: :3001, :4000, :7860, :8888, :18789 — LiteLLM-пул (16 моделей) на 8 портах",
    "95.216.194.135:11435 — второй Ollama-демон (6 моделей из тех же)",
-   "217.77.11.55 / 84.247.153.104: :8188 — ещё один порт с теми же 6 моделями (в дополнение к 11434/8000/1234/7860)"
+   "217.77.11.55 / 84.247.153.104: :8188 — ещё один порт с теми же 6 моделями (в дополнение к 11434/…860)"
   ]
  },
  "ovh_anonymous_details_2026_12_31": {
@@ -2201,11 +2201,11 @@
    "nemotron3-omni-30b": "200 content=None reasoning=True"
   },
   "special_schema": {
-   "Olala-v1.0-translate": "400 'The source_language field is required'"
+   "Olala-v1.0-translate": "400 'The source…age field is required'"
   },
   "phantom": {
-   "clef-flash": "404 model_not_found",
-   "solaria-3": "404 model_not_found"
+   "clef-flash": "404 model_…und",
+   "solaria-3": "404 model_…und"
   }
  },
  "verified_extra_401_gateways_2026_12_31": [
@@ -2272,7 +2272,7 @@
   "spaces": [
    {
     "id": "ginigen/deepseek-r1-0528-API",
-    "status": "Gradio API 4 endpoint'а (/query_deepseek_streaming), но внутри ошибка 'API error: 404 ... https://api.fireworks.ai/inference/v1/chat/completions' — нужен ключ Fireworks"
+    "status": "Gradio API 4 endpoint'а (/query…ing), но внутри ошибка 'API error: 404 ... https://api.fireworks.ai/inf…ons' — нужен ключ Fireworks"
    },
    {
     "id": "openfree/Deepseek-v3-0324-Research",
@@ -2284,7 +2284,7 @@
    },
    {
     "id": "microsoft/visual_chatgpt",
-    "status": "RUNTIME_ERROR"
+    "status": "RUNTIM…ROR"
    },
    {
     "id": "KingNish/Very-Fast-Chatbot",
@@ -2296,7 +2296,7 @@
    },
    {
     "id": "ysharma/ChatGPT4",
-    "status": "требует openai_gpt4_key пользователя"
+    "status": "требует openai…key пользователя"
    },
    {
     "id": "huggingchat/chat-ui",
@@ -2304,41 +2304,41 @@
    },
    {
     "id": "syaikhipin-litellm, ka1kuk-litellm, jinnotgin-litellm, omrahm-litellm, kshlm-litellm, mikeee-litellm, hkitsmallpotato-litellm",
-    "status": "*.hf.space/v1/models отдаёт HTML (прокси не настроен)"
+    "status": "*.hf.space/…els отдаёт HTML (прокси не настроен)"
    }
   ],
   "urlscan_probe": {
-   "query": "filename:\"v1/chat/completions\"",
+   "query": "filename:\"v1/cha…ons\"",
    "total": 134,
    "domains": [
     "cf-openai.pages.dev",
-    "openai-proxy-7mh.pages.dev",
-    "chatgptproxyapi-2zc.pages.dev",
-    "chatgptproxyapi-2vq.pages.dev",
-    "chatgptproxyapi-c98.pages.dev",
-    "chatgptproxyapi-cloudflare.pages.dev",
-    "chatgptproxyapi-3k3.pages.dev",
-    "openai-api-1wn.pages.dev",
-    "cloudflare-75o.pages.dev",
+    "openai…7mh.pages.dev",
+    "chatgp…2zc.pages.dev",
+    "chatgp…2vq.pages.dev",
+    "chatgp…c98.pages.dev",
+    "chatgp…are.pages.dev",
+    "chatgp…3k3.pages.dev",
+    "openai…1wn.pages.dev",
+    "cloudf…75o.pages.dev",
     "chatgpt-dbe.pages.dev",
-    "eagleaisignals-dpqa60xvm6vn.edgeone.dev"
+    "eaglea…6vn.edgeone.dev"
    ],
    "note": "у всех /v1/models -> 404 (Next.js страница), прокси не отвечают"
   }
  },
  "opencode_zen_free_lane_2026_12_31": {
   "base": "https://opencode.ai/zen/v1",
-  "alt_base": "https://opencode.ai/inference/openai/v1",
-  "responses_base": "https://opencode.ai/zen/v1/responses",
-  "models_endpoint": "GET /zen/v1/models (Bearer public) -> 200, 144 модели",
+  "alt_base": "https://opencode.ai/inf…/v1",
+  "responses_base": "https://opencode.ai/zen…ses",
+  "models_endpoint": "GET /zen/v…els (Bearer public) -> 200, 144 модели",
   "anonymous_lane": {
-   "auth": "Authorization: Bearer public + заголовки как у CLI opencode",
+   "auth": "Author…ion: Bearer public + заголовки как у CLI opencode",
    "required_gates": [
-    "canonical session id вида ses_<12 hex от инвертированного timestamp><14 base62> в x-opencode-session / x-opencode-session-id / x-session-affinity / X-Session-Id (достаточно одного)",
+    "canonical session id вида ses_<12 hex от инвертированного timestamp><14 base62> в x-open…ion / x-open…-id / x-sess…ity / X-Session-Id (достаточно одного)",
     "stream:true (без стрима 403)",
     "tools массив с непустыми schemas у bash и/или read (иначе 403)",
-    "x-opencode-project: global (не prj_ id)",
-    "x-opencode-request не отправлять (любое значение отвергается 403)",
+    "x-open…ect: global (не prj_ id)",
+    "x-open…est не отправлять (любое значение отвергается 403)",
     "user-agent opencode/1.18.x"
    ],
    "free_models": [
@@ -2359,15 +2359,15 @@
      "tools": true
     }
    ],
-   "rate_limit": "по IP и session/project id; на нашем IP сейчас 429 FreeUsageLimitError с Retry-After: 3777 s (квота на час/сутки)",
+   "rate_limit": "по IP и sessio…ect id; на нашем IP сейчас 429 FreeUs…ror с Retry-After: 3777 s (квота на час/сутки)",
    "references": [
-    "https://github.com/FishBottle7/opencode2dsh (разбор гейтов, ids.ts + messages.ts)",
-    "https://github.com/jasonxu114514/opencode2api (Go-шлюз)",
-    "https://github.com/yu-wenchao/dsh-opencode-free-models",
-    "https://github.com/FishBottle7/opencode2dsh/blob/master/README.md"
+    "https://github.com/Fi…dsh (разбор гейтов, ids.ts + messages.ts)",
+    "https://github.com/ja…api (Go-шлюз)",
+    "https://github.com/yu…els",
+    "https://github.com/Fi…DME.md"
    ],
-   "our_test": "POST /chat/completions с канонической сессией, stream=true, tools=[bash,read] → 429 FreeUsageLimitError (Retry-After 3777) на zen/v1, inference/openai/v1 и zen/v1/responses",
-   "other_models": "в каталоге 144 записи; бесплатные — только 3 (big-pickle, mimo-v2.6-flash-free, deepseek-v4.1-flash-free); остальные платные (claude/gpt/gemini) и требуют настоящий ключ"
+   "our_test": "POST /chat/…ons с канонической сессией, stream=true, tools=[bash,read] → 429 FreeUs…ror (Retry-After 3777) на zen/v1, infere…/v1 и zen/v1…ses",
+   "other_models": "в каталоге 144 записи; бесплатные — только 3 (big-pickle, mimo-v2.6-flash-free, deepseek-v4.1-flash-free); остальные платные (claude…ini) и требуют настоящий ключ"
   }
  },
  "keyless_routes_from_llm_fusion_2026_12_31": [
@@ -2470,16 +2470,16 @@
    "name": "Impact Relay",
    "base": "https://impact-relay.com/v1",
    "models": 48,
-   "status": "/models 200 (gpt-6.x, claude-opus-5-6, gemini-4-*, grok-4.7, glm-5.3-abliterated, kimi-k3.1-pro-abliterated...), чат 401 'Present a live Impact API key'"
+   "status": "/models 200 (gpt-6.x, claude…5-6, gemini-4-*, grok-4.7, glm-5.3-abli…ted, kimi-k3.1-pro-…ted...), чат 401 'Present a live Impact API key'"
   },
   {
    "name": "apikey.fun",
    "base": "https://apikey.fun/api/v1",
-   "status": "404 на /models; /pricing/groups 200 (см. сайт)"
+   "status": "404 на /models; /prici…ups 200 (см. сайт)"
   },
   {
    "name": "vsllm.cc, kuaipao.ai, api.cocoapi.top, api.honglin.asia, api.aizzz.xyz, znbcode.com, api.12zx.net, teamorouter.com, redapi.vip, api.linktoagi.com, primerelay.online, beeapi.ai, llmlux.com, ai.huaibao.top, x666.me, www.fastaitoken.com, sub.omniai.cc, matrix.mzsjai.com, hezu.ink, api.yhlxj.ai, docode.cc, anyrouter.top, agentrouter.org, velunqi.asia, nova.vcrauo.com, api456.me, api.jiuzhan.top, xingchiapi.com, go.toter.me, ai.dahanxingbang.dpdns.org, free.camila.qzz.io",
-   "status": "401 Invalid token / API_KEY_REQUIRED (New API / One API панели с бесплатной группой после регистрации)"
+   "status": "401 Invalid token / API_KE…RED (New API / One API панели с бесплатной группой после регистрации)"
   },
   {
    "name": "openminds.one",
@@ -2493,11 +2493,11 @@
  ],
  "modelsdev_zero_cost_scan_2026_12_31": {
   "source": "https://models.dev/api.json (7.5 MB, 330 провайдеров)",
-  "result": "61 уникальный base_url с cost.input==0 && cost.output==0; /v1/models 200 у 30; /v1/chat/completions без ключа — 401 у всех, кроме уже известных keyless-маршрутов",
+  "result": "61 уникальный base_url с cost.input==0 && cost.output==0; /v1/models 200 у 30; /v1/ch…ons без ключа — 401 у всех, кроме уже известных keyless-маршрутов",
   "http_200_models_but_401_chat": [
    "zenmux.ai/api/v1",
    "cheapllm.shop/v1",
-   "api.commandcode.ai/provider/v1",
+   "api.commandcode.ai/pro…/v1",
    "api.empiriolabs.ai/v1",
    "api.inferall.ai/v1",
    "api.meganova.ai/v1",
@@ -2520,29 +2520,29 @@
    "api.reflection.ai/openai/v1",
    "inference.poolside.ai/v1",
    "coding-intl.dashscope.aliyuncs.com/v1",
-   "open.bigmodel.cn/api/paas/v4",
-   "api.z.ai/api/paas/v4",
+   "open.bigmodel.cn/api…/v4",
+   "api.z.ai/api…/v4",
    "api.siliconflow.cn/v1",
-   "api.kimi.com/coding/v1",
-   "token-plan-sgp.xiaomimimo.com/v1",
+   "api.kimi.com/co…/v1",
+   "token-…sgp.xiaomimimo.com/v1",
    "token.sensenova.cn/v1",
-   "api.scnet.cn/api/llm/v1",
-   "developer.amd.com.cn/radeon/api/v1",
+   "api.scnet.cn/api…/v1",
+   "developer.amd.com.cn/rad…/v1",
    "api.tokenlab.amd.com/v1",
-   "api-inference.modelscope.cn/v1",
-   "token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
+   "api-in…nce.modelscope.cn/v1",
+   "token-plan.maas.qianwenaiapi.com/co…/v1",
    "integrate.api.nvidia.com/v1",
    "api.qnaigc.com/v1"
   ]
  },
  "free_catalog_signup_no_scan_2026_12_31": {
   "note": "30 провайдеров из free-llm.com/catalog.json со signup_requirement=no",
-  "http_200_models": "api.bf16.ai/v1 (11, все uncensored), api.clod.io/v1 (81), api.flopmesh.com/v1 (5, стал ключесным — см flopmesh), api.inferbase.ai/v1 (156), api.infercom.ai/v1 (6), api.plugsky.com/v1 (44), api.runcrate.ai/v1 (113), llm.trueopen.ai/v1 (1), vaaya.ai/api/llm/v1 (345), api.jina.ai/v1 (32), gen.pollinations.ai/v1 (551, теперь требует ключ), api.tensornet.app/v1 (1), api.orcarouter.ai/v1 (220)",
-  "errors": "api.dl.new 401, inferaft 401, std.ai.id 401, ai-gateway.edgeone.link 404, api.inola.ai/v1/infer 404, gateway.vlm.run/v1/openai 403"
+  "http_200_models": "api.bf16.ai/v1 (11, все uncensored), api.clod.io/v1 (81), api.flopmesh.com/v1 (5, стал ключесным — см flopmesh), api.inferbase.ai/v1 (156), api.infercom.ai/v1 (6), api.plugsky.com/v1 (44), api.runcrate.ai/v1 (113), llm.trueopen.ai/v1 (1), vaaya.ai/api…/v1 (345), api.jina.ai/v1 (32), gen.pollinations.ai/v1 (551, теперь требует ключ), api.tensornet.app/v1 (1), api.orcarouter.ai/v1 (220)",
+  "errors": "api.dl.new 401, inferaft 401, std.ai.id 401, ai-gateway.edgeone.link 404, api.inola.ai/v1/infer 404, gateway.vlm.run/v1…nai 403"
  },
  "flopmesh_broker_keyless_key": {
   "base": "https://flopmesh.com/v1",
-  "key_endpoint": "POST https://flopmesh.com/v1/free/keys  body {} -> {'agent_id','api_key':'flop_...'}, HTTP 201 — БЕЗ аккаунта и регистрации",
+  "key_endpoint": "POST https://flopmesh.com/v1…eys  body {} -> {'agent_id','api_key':'flop_...'}, HTTP 201 — БЕЗ аккаунта и регистрации",
   "models": [
    "qwen/qwen3-14b",
    "qwen/qwen2.5-14b-instruct",
@@ -2551,23 +2551,23 @@
    "qwen/qwen3-32b-fp8"
   ],
   "verified_chat": [
-   "qwen/qwen3-14b -> 200 OK",
-   "qwen/qwen2.5-14b-instruct -> 200 OK",
-   "qwen/qwen3-32b-fp8 -> 429 BrokerOverloadedError",
-   "qwen/qwen3-4b -> timeout 60s"
+   "qwen/q…14b -> 200 OK",
+   "qwen/qwen2.5-14b-…uct -> 200 OK",
+   "qwen/q…fp8 -> 429 Broker…ror",
+   "qwen/q…-4b -> timeout 60s"
   ],
   "limits": "ctx 32768, pricing 0/0; промпты/ответы оставляют публичные следы на тестнете (fingerprints)",
-  "limits_key": "POST /v1/free/keys ограничен: 3 ключа в 24 часа на сеть (network_enrollment_limit, 429). Второй запрос с того же IP сразу после первого уже может дать 'This network has reached its limit of 3 keys in 24 hours'",
+  "limits_key": "POST /v1/fr…eys ограничен: 3 ключа в 24 часа на сеть (networ…mit, 429). Второй запрос с того же IP сразу после первого уже может дать 'This network has reached its limit of 3 keys in 24 hours'",
   "protocols": [
-   "/v1/chat/completions (OpenAI)",
-   "/v1/messages (Anthropic, anthropic-version header) — проверено 200 'OK'",
-   "/v1/responses (OpenAI Responses) — проверено 200 'OK'"
+   "/v1/ch…ons (OpenAI)",
+   "/v1/messages (Anthropic, anthro…ion header) — проверено 200 'OK'",
+   "/v1/re…ses (OpenAI Responses) — проверено 200 'OK'"
   ],
-  "gateway_index": "GET https://api.flopmesh.com/v1 -> {name:'FLOPMesh Sponsored Inference Gateway', version:2.0.0, network:'flop-testnet', pool_gpus:76, free_keys:'/v1/free/keys'}"
+  "gateway_index": "GET https://api.flopmesh.com/v1 -> {name:'FLOPMesh Sponsored Inference Gateway', version:2.0.0, network:'flop-testnet', pool_gpus:76, free_keys:'/v1/fr…eys'}"
  },
  "duckduckgo_ai_chat_keyless": {
   "base": "https://duckduckgo.com/duckchat/v1/chat",
-  "models_endpoint": "https://duckduckgo.com/duckchat/v1/models",
+  "models_endpoint": "https://duckduckgo.com/du…els",
   "models": [
    "gpt-6.1-terra",
    "gpt-6-luna",
@@ -2583,20 +2583,20 @@
   "verified_200": [
    "gpt-6-luna",
    "gpt-5.4-mini",
-   "claude-haiku-5-5",
-   "mistral-small-2603",
-   "tinfoil/gemma4-31b"
+   "claude…5-5",
+   "mistra…603",
+   "tinfoi…31b"
   ],
   "restricted_404_ERR_MODEL_RESTRICTED": [
    "gpt-6.1-terra",
    "gpt-6.2-sol",
-   "claude-sonnet-5-5",
-   "claude-opus-5-5"
+   "claude…5-5",
+   "claude…5-5"
   ],
   "bad_request_400": [
-   "tinfoil/gpt-oss-120b"
+   "tinfoi…20b"
   ],
-  "gate": "Заголовок X-Vqd-Hash-1 из GET /v1/status — это base64(async function(){...}()), её НУЖНО исполнить (в браузере). eval(atob(vh)) -> await fn() -> {server_hashes,client_hashes,signals,meta}; затем btoa(JSON.stringify(payload)) в X-Vqd-Hash-1. Без обработки — 418 ERR_CHALLENGE. Скрипты: scripts/ddg_chat.js, scripts/ddg_probe.py",
+  "gate": "Заголовок X-Vqd-Hash-1 из GET /v1/status — это base64(async function(){...}()), её НУЖНО исполнить (в браузере). eval(atob(vh)) -> await fn() -> {server…hes,client…hes,signals,meta}; затем btoa(JSON.stringify(payload)) в X-Vqd-Hash-1. Без обработки — 418 ERR_CH…NGE. Скрипты: script…hat.js, script…obe.py",
   "body": {
    "model": "gpt-6-luna",
    "messages": [
@@ -2633,26 +2633,26 @@
  "routeway": {
   "base": "https://api.routeway.ai/v1",
   "models": "191 id, 6 :free (gemma-4-26b-a4b-it-{chimerax,darksoul,luminous,moonlight,musica,meromero}:free)",
-  "chat": "403 Cloudflare HTML-челлендж на /chat/completions с нашего IP; /models открыт"
+  "chat": "403 Cloudflare HTML-челлендж на /chat/…ons с нашего IP; /models открыт"
  },
  "dreamprompting": {
   "base": "https://dreamprompting.com/api/v1",
   "models": "401 Missing API key, free key at https://dreamprompting.com/account — без карты"
  },
- "relayfreellm_roster": "msmarkgu/RelayFreeLLM: Groq, Gemini, Requesty, Kilo, DreamPrompting, Inferbase, Routeway, NVIDIA, Mistral, Cerebras, DeepSeek, Cloudflare, Ollama, SambaNova — все бесплатно без карты, но по ключу",
+ "relayfreellm_roster": "msmark…LLM: Groq, Gemini, Requesty, Kilo, DreamP…ing, Inferbase, Routeway, NVIDIA, Mistral, Cerebras, DeepSeek, Cloudflare, Ollama, SambaNova — все бесплатно без карты, но по ключу",
  "omniroute_11_no_auth_providers": {
   "source": "cheaper-inference/OmniRoute docs/reference/PROVIDER_REFERENCE.md",
   "list": [
    "aihorde",
    "auggie (Auggie CLI)",
-   "bilibili-index-translate",
-   "cloudflare-playground (анонимный cf_agent WebSocket через Playwright)",
-   "codex-app-server (OAuth ChatGPT локально)",
-   "devin-cli-agentic",
-   "duckduckgo-web (реализовано, см выше)",
+   "bilibi…ate",
+   "cloudf…und (анонимный cf_agent WebSocket через Playwright)",
+   "codex-…ver (OAuth ChatGPT локально)",
+   "devin-…tic",
+   "duckdu…web (реализовано, см выше)",
    "minimax-code (локальный профиль)",
    "rosebud (локальный CLI)",
-   "veoaifree-web (видео, 6 req/час/IP)",
+   "veoaif…web (видео, 6 req/час/IP)",
    "zcode (локальный ZCode app-server)"
   ],
   "note": "Хост-сервисы без ключа: duckduckgo-web, cloudflare-playground, bilibili-index-translate, veoaifree-web"
@@ -2695,7 +2695,7 @@
      "mistral-nemo-12b",
      "qwen2.5-coder-7b-q4"
     ],
-    "chat": "200 OK на llama-3.1-8b-instruct и qwen2.5-coder-7b-q4"
+    "chat": "200 OK на llama-3.1-8b-i…uct и qwen2.5-code…-q4"
    },
    {
     "host": "187.87.177.153:8080",
@@ -2703,7 +2703,7 @@
      "qwen-moe-engram (работает)",
      "qwen-dense / qwen-moe / inkling-general -> 400 'model is not loaded'"
     ],
-    "chat": "200 OK на qwen-moe-engram"
+    "chat": "200 OK на qwen-m…ram"
    },
    {
     "host": "133.4.188.22:8080",
@@ -2731,12 +2731,12 @@
   "open_v1_200": [
    {
     "host": "108.181.152.142:5001",
-    "model": "koboldcpp/TheDrummer_Cydonia-24B-v4.3-Q4_K_M",
+    "model": "kobold…-v4.3-Q4_K_M",
     "chat": "200 OK"
    },
    {
     "host": "68.93.183.86:5001",
-    "model": "koboldcpp/mistral.7b.darksapling-v2.0.gguf_v2.q4_k_m",
+    "model": "kobold…ral.7b.darksa…-v2.0.gguf_v2.q4_k_m",
     "chat": "200 OK (нужен no_thinking? отвечает длинно)"
    },
    {
@@ -2753,18 +2753,18 @@
  "opencode_zen_gate_update_2026_12_31": {
   "source": "https://github.com/trefeon/pi-freeflow (README) + свой перепроверочный запрос",
   "gate_additions": [
-   "Слот инструмента `edit` обязателен и обязан быть в CLI-форме {filePath, oldString, newString}; с иной схемой (hashline/replace) DeepSeek-модели отвечают 429 FreeUsageLimitError",
-   "Для Zen нужен Bun 1.1+ (нативный TLS); Node-fetch иногда ломается — env PI_FREEFLOW_ZEN_TRANSPORT=node",
-   "Free-тир Zen считается ПО EGRESS IP — ротация IP (WARP-пул, Cloudflare Workers/Deno/Vercel-релеи) увеличивает суммарную квоту",
-   "При запросе к Kilo нельзя посылать placeholder `Bearer kilo-free` — вернёт 401 INVALID_TOKEN; Kilo и OVH уходят вообще без Authorization"
+   "Слот инструмента `edit` обязателен и обязан быть в CLI-форме {filePath, oldString, newString}; с иной схемой (hashli…ace) DeepSeek-модели отвечают 429 FreeUs…ror",
+   "Для Zen нужен Bun 1.1+ (нативный TLS); Node-fetch иногда ломается — env PI_FRE…ORT=node",
+   "Free-тир Zen считается ПО EGRESS IP — ротация IP (WARP-пул, Cloudflare Worker…el-релеи) увеличивает суммарную квоту",
+   "При запросе к Kilo нельзя посылать placeholder `Bearer kilo-free` — вернёт 401 INVALI…KEN; Kilo и OVH уходят вообще без Author…ion"
   ],
   "bundled_free_baseline": "9 Zen + 10 Kilo + 1 Cline + 8 OVH = 28 моделей, ctx до 1M",
-  "cline": "Отдельный канал: браузерный login WorkOS device-flow (/freeflow cline login), модель cline/nemotron-3.5-super-vl 1M ctx, промо-ротация по аккаунтам (каждый логин = отдельный слот, при дневном лимите запрос перекатывается на следующий)",
+  "cline": "Отдельный канал: браузерный login WorkOS device-flow (/freeflow cline login), модель cline/…n-3.5-super-vl 1M ctx, промо-ротация по аккаунтам (каждый логин = отдельный слот, при дневном лимите запрос перекатывается на следующий)",
   "zen_bases_tested": [
-   "https://opencode.ai/zen/v1/chat/completions",
-   "https://opencode.ai/inference/v1/chat/completions"
+   "https://opencode.ai/zen…ons",
+   "https://opencode.ai/inf…ons"
   ],
-  "zen_status_now": "429 FreeUsageLimitError на big-pickle и deepseek-v4.1-flash-free с обоих base (наш IP исчерпал квоту)"
+  "zen_status_now": "429 FreeUs…ror на big-pickle и deepseek-v4.1-flash-free с обоих base (наш IP исчерпал квоту)"
  },
  "relay_pool_for_free_lanes": {
   "repo": "https://github.com/trefeon/warp-relay-pool",
@@ -2781,7 +2781,7 @@
      "Qwen/Qwen4-35B-A3B-FP8",
      "Qwen/Qwen3.8-27B-FP8"
     ],
-    "chat": "200 OK на обеих (Qwen4-35B-A3B-FP8 и Qwen3.8-27B-FP8) — самый ценный открытый vLLM-хост за весь поиск"
+    "chat": "200 OK на обеих (Qwen4-…FP8 и Qwen3.8-27B-FP8) — самый ценный открытый vLLM-хост за весь поиск"
    },
    {
     "host": "151.185.34.107:8081 / :3000",
@@ -2793,9 +2793,9 @@
   "totals": "232 IP, 121 открытый /v1 с проверенным чатом"
  },
  "verify_all_script": {
-  "file": "scripts/verify_all.py",
+  "file": "script…all.py",
   "what": "живая проверка 19 адресов (18 keyless + FLOPMesh с минтом ключа) запросом 'Reply with exactly: OK'",
-  "run_2026_12_31": "16/19 → 200 (после уточнения моделей blockrun/ollama — 15/19: ovh 429, aihorde 503, flopmesh 429 enrollment limit)",
+  "run_2026_12_31": "16/19 → 200 (после уточнения моделей blockr…ama — 15/19: ovh 429, aihorde 503, flopmesh 429 enrollment limit)",
   "ok_routes": [
    "kilo-gateway",
    "kilo-router",
@@ -2825,109 +2825,109 @@
  },
  "ovh_2026_12_31": {
   "note": "gpt-oss-120b и Mistral-Small-3.2-24B-Instruct-2506 в тот момент отвечали 429 'API rate limit exceeded' (проверка через verify_all.py: оба; per-model bucket 2 RPM на IP)",
-  "catalog_live": "33 id, Mistral-Small-3.2-24B-Instruct-2506 помечен EOL 2026-11-04 в каталоге"
+  "catalog_live": "33 id, Mistra…l-3.2-24B-…506 помечен EOL 2026-11-04 в каталоге"
  },
  "derouter_2026_12_31": {
-  "anonymous_info": "GET /v1/anonymous -> {'limit':10,'used':0,'remaining':10,'model':'coder3101/gemma-4-31B-it-heretic-TEE','max_tokens':1024,'resets_at':'2027-01-01T00:00:00.000Z'} — день считается в UTC",
+  "anonymous_info": "GET /v1/an…ous -> {'limit':10,'used':0,'remaining':10,'model':'coder3…TEE','max_tokens':1024,'resets_at':'2027-0…T00:00:00.000Z'} — день считается в UTC",
   "note": "в ответе именно 1 бесплатная модель; при её отказе backup-модели: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B — их имя приходит в поле model"
  },
  "shodan_anonymous_state_2026_12_31": {
-  "working_queries": "сводные текстовые запросы без фильтров ('\"llama.cpp\" gzip is not supported', 'ollama \"Ollama is running\"', '\"llama-server\"', '\"koboldcpp\"', '\"vllm\" \"\"', '\"v1/chat/completions\"')",
+  "working_queries": "сводные текстовые запросы без фильтров ('\"llama.cpp\" gzip is not supported', 'ollama \"Ollama is running\"', '\"llama-server\"', '\"koboldcpp\"', '\"vllm\" \"\"', '\"v1/cha…ons\"')",
   "limit": "после ~20 поисков анонимный Shodan начал отдавать 'Error: Please log in to use search filters.' даже на простые запросы и 0 результатов — квота анонимного веб-поиска исчерпана",
   "other_engines": "fofa.info -> 502 Cloudflare, search.censys.io -> 403 FORBIDDEN, netlas.io/search -> 404, ecosia -> Cloudflare 'Just a moment' капча"
  },
  "free_llm_catalog_rescan_2026_12_31": {
   "note": "92 base_url из free-llm.com/catalog.json прогнаны заново; 200 на /models получили 20+ адресов; чат без ключа у всех 401",
   "new_200_models": [
-   "api.aethercomputee.com/v1 (6: glm-5.3-flash, glm-5.4, deepseek-v4.1-flash, mimo-2.6-flash, claude-fable-5.2, gpt-6.3-astra)",
+   "api.aether…tee.com/v1 (6: glm-5.3-flash, glm-5.4, deepseek-v4.1-flash, mimo-2.6-flash, claude…e-5.2, gpt-6.3-astra)",
    "api.aionlabs.ai/v1 (6 aion-*)",
    "api.hackrouter.ai/v1 (7, uncensored)",
    "api.kado.so/v1 (kado)",
    "api.kiosapi.id/v1 (129, индонезийский прокси)",
    "api.moark.com/v1 (176, free 100 calls/day но телефонная верификация)",
-   "api.munito.ai/inference/v1 (10, OCR+deepseek)",
-   "api.opentyphoon.ai/v1 (typhoon-v2.5-30b-a3b-instruct, тайский)",
-   "aihubmix.com/v1 (622, *-free: coding-kimi/gemini/glm, 100 RPD анонимной регистрации)",
+   "api.munito.ai/inf…/v1 (10, OCR+deepseek)",
+   "api.opentyphoon.ai/v1 (typhoon-v2.5-30b-…uct, тайский)",
+   "aihubmix.com/v1 (622, *-free: coding…glm, 100 RPD анонимной регистрации)",
    "api.bazaarlink.ai/v1 (150, abliterated-модели)",
    "ai-gateway.vercel.sh/v1 (572)"
   ],
-  "signup_requirement_counts": "registration: aethercomputee, kado, kiosapi, moark(phone), opentyphoon, hackrouter, aihubmix, bazaarlink; no: bf16, clod, inferbase, orcarouter, plugsky, runcrate, trueopen, vaaya, jina (но ключ всё равно нужен)"
+  "signup_requirement_counts": "registration: aether…tee, kado, kiosapi, moark(phone), opentyphoon, hackrouter, aihubmix, bazaarlink; no: bf16, clod, inferbase, orcarouter, plugsky, runcrate, trueopen, vaaya, jina (но ключ всё равно нужен)"
  },
  "cloudflare_ai_playground_keyless_ws": {
-  "endpoint": "wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>  (room = 'playground-'+25 случайных hex, pk = uuid)",
+  "endpoint": "wss://playground.ai.cloudflare.com/ag…nd/<room>?_pk=<uuid>  (room = 'playground-'+25 случайных hex, pk = uuid)",
   "protocol": [
-   "WsParty/PartySocket, RPC над cf_agent",
-   "1) {\"type\":\"cf_agent_stream_resume_request\",\"probeId\":\"p1\"}",
+   "WsPart…ket, RPC над cf_agent",
+   "1) {\"type\":\"cf_age…est\",\"probeId\":\"p1\"}",
    "2) {\"type\":\"rpc\",\"id\":\"getm\",\"method\":\"getModels\",\"args\":[]}  -> список моделей",
    "3) {\"type\":\"rpc\",\"id\":\"cfg1\",\"method\":\"setConfig\",\"args\":[{\"model\":\"@cf/...\",\"temperature\":0,\"stream\":true}]}",
-   "4) {\"id\":\"<chatId>\",\"init\":{\"method\":\"POST\",\"body\":\"{\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"parts\\\":[{\\\"type\\\":\\\"text\\\",\\\"text\\\":\\\"Reply with exactly: OK\\\"}],\\\"id\\\":\\\"m1\\\"}],\\\"trigger\\\":\\\"submit-message\\\"}\"},\"type\":\"cf_agent_use_chat_request\"}",
-   "Ответ: кадры cf_agent_use_chat_response, body.type = start | start-step | reasoning-start/delta | text-delta | finish"
+   "4) {\"id\":\"<chatId>\",\"init\":{\"method\":\"POST\",\"body\":\"{\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"parts\\\":[{\\\"type\\\":\\\"text\\\",\\\"text\\\":\\\"Reply with exactly: OK\\\"}],\\\"id\\\":\\\"m1\\\"}],\\\"trigger\\\":\\\"submit…age\\\"}\"},\"type\":\"cf_age…est\"}",
+   "Ответ: кадры cf_age…nse, body.type = start | start-step | reason…lta | text-delta | finish"
   ],
   "models_26": [
-   "@cf/thinkingmachines/inkling-2-small",
-   "@cf/openai/gpt-oss-120b",
-   "@cf/cloudflare/clairic-flash",
-   "@cf/meta/llama-guard-3-8b",
-   "@cf/mistral/mistral-7b-instruct-v0.2-lora",
-   "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
-   "@cf/zai-org/glm-5.3",
-   "@cf/utter-project/eurollm-9b-it",
-   "@cf/cloudflare/clef",
-   "@cf/zai-org/glm-4.7-flash",
-   "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-   "@cf/ibm-granite/granite-4.0-h-micro",
-   "@cf/cloudflare/clairic",
-   "@cf/cloudflare/clef-2",
-   "@cf/swiss-ai/apertus-v1.5-8b",
-   "@cf/cloudflare/clef-omni",
-   "@cf/qwen/qwen2.5-coder-32b-instruct",
-   "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
-   "@cf/google/gemma-4-26b-a4b-it",
-   "@cf/mistralai/mistral-small-3.1-24b-instruct",
-   "@cf/meta/llama-3.2-11b-vision-instruct",
-   "@cf/daily-co/phonellm-mini-alpha-2",
-   "@cf/qwen/qwen3.8-27b",
-   "@cf/openai/gpt-oss-20b",
-   "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "@cf/cloudflare/clef-flash"
+   "@cf/thi…all",
+   "@cf/ope…20b",
+   "@cf/clo…ash",
+   "@cf/met…-8b",
+   "@cf/mis…-v0.2-lora",
+   "@cf/dee…-v4.1-flash-1214",
+   "@cf/zai…m-5.3",
+   "@cf/utt…-it",
+   "@cf/clo…lef",
+   "@cf/zai…m-4.7-flash",
+   "@cf/met…a-3.3-70b-…ast",
+   "@cf/ibm…e-4.0-h-micro",
+   "@cf/clo…ric",
+   "@cf/clo…f-2",
+   "@cf/swi…-v1.5-8b",
+   "@cf/clo…mni",
+   "@cf/qwe…en2.5-code…uct",
+   "@cf/ais…-it",
+   "@cf/goo…-it",
+   "@cf/mis…l-3.1-24b-…uct",
+   "@cf/met…a-3.2-11b-…uct",
+   "@cf/dai…a-2",
+   "@cf/qwe…en3.8-27b",
+   "@cf/ope…20b",
+   "@cf/met…uct",
+   "@cf/clo…ash"
   ],
   "verified_200_ok": [
-   "@cf/openai/gpt-oss-120b",
-   "@cf/openai/gpt-oss-20b",
-   "@cf/thinkingmachines/inkling-2-small",
-   "@cf/zai-org/glm-4.7-flash",
-   "@cf/qwen/qwen3.8-27b",
-   "@cf/google/gemma-4-26b-a4b-it",
-   "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-   "@cf/qwen/qwen2.5-coder-32b-instruct",
-   "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "@cf/ibm-granite/granite-4.0-h-micro",
-   "@cf/mistralai/mistral-small-3.1-24b-instruct",
-   "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
-   "@cf/daily-co/phonellm-mini-alpha-2",
-   "@cf/mistral/mistral-7b-instruct-v0.2-lora"
+   "@cf/ope…20b",
+   "@cf/ope…20b",
+   "@cf/thi…all",
+   "@cf/zai…m-4.7-flash",
+   "@cf/qwe…en3.8-27b",
+   "@cf/goo…-it",
+   "@cf/met…a-3.3-70b-…ast",
+   "@cf/qwe…en2.5-code…uct",
+   "@cf/met…uct",
+   "@cf/ibm…e-4.0-h-micro",
+   "@cf/mis…l-3.1-24b-…uct",
+   "@cf/ais…-it",
+   "@cf/dai…a-2",
+   "@cf/mis…-v0.2-lora"
   ],
-  "flow_control": "модели с ответом :cloudflare/clef*, deepseek-v4.1-flash-1214, glm-5.3, eurollm, apertus-v1.5-8b, llama-3.2-11b-vision, llama-guard-3-8b отдают путь с '(3021: rate limiting: inference request per min rate reached)' — нужен интервал > 1 rps между запросами к разным моделям.",
+  "flow_control": "модели с ответом :cloudf…lef*, deepseek-v4.1-flash-1214, glm-5.3, eurollm, apertus-v1.5-8b, llama-3.2-11b-vision, llama-…-8b отдают путь с '(3021: rate limiting: inference request per min rate reached)' — нужен интервал > 1 rps между запросами к разным моделям.",
   "scripts": [
-   "scripts/cf_playground_chat.mjs <model>",
-   "scripts/cf_playground_models.mjs"
+   "script…hat.mjs <model>",
+   "script…els.mjs"
   ],
   "note": "Работает из обычного Node/curl (TLS не режет!), но именно за WebSocket-протокол. Без ключа, без аккаунта; Playwright/Chromium не обязателен (OmniRoute думал иначе).",
   "blank_models_and_reasons": {
-   "@cf/cloudflare/clef / clef-2 / clef-flash / clef-omni / clairic / clairic-flash": "5006: 'required properties at / are model,state,questions' — это Generative-Mode модели, нужны поля state+questions, а не messages",
+   "@cf/cloudflare/clef / clef-2 / clef-flash / clef-omni / clairic / clairic-flash": "5006: 'required properties at / are model,state,questions' — это Genera…ode модели, нужны поля state+…ons, а не messages",
    "@cf/meta/llama-3.2-11b-vision-instruct": "5016: требует сначала отправить промпт 'agree' (принятие Llama 3.2 Community License); попытка 'agree' в messages не сняла ошибку (возможно, нужен тот же чат/контекст) — не проверено дальше",
-   "@cf/utter-project/eurollm-9b-it / @cf/swiss-ai/apertus-v1.5-8b": "отвечают пустым текстом — вероятно пустой reasoning/text-delta или ошибка того же вида",
+   "@cf/utter-project/eurollm-9b-it / @cf/swiss-ai/apertus-v1.5-8b": "отвечают пустым текстом — вероятно пустой reason…lta или ошибка того же вида",
    "@cf/meta/llama-guard-3-8b": "guard-модель, выдаёт классы безопасности, а не 'OK'",
-   "@cf/deepseek-ai/deepseek-v4.1-flash-1214 / @cf/zai-org/glm-5.3": "rate occasional '3021: rate limiting: inference request per min rate reached' — нужно > 1 rps на egress IP; повтор через 2-3 с проходит (glm-5.3 и deepseek-1214 проверить позднее)"
+   "@cf/deepseek-ai/deepseek-v4.1-flash-1214 / @cf/zai-org/glm-5.3": "rate occasional '3021: rate limiting: inference request per min rate reached' — нужно > 1 rps на egress IP; повтор через 2-3 с проходит (glm-5.3 и deepse…214 проверить позднее)"
   },
   "verified_count": 14,
-  "reprod": "node scripts/cf_playground_chat.mjs '@cf/openai/gpt-120b'   # или любой из models_26"
+  "reprod": "node script…hat.mjs '@cf/ope…20b'   # или любой из models_26"
  },
  "web_provider_reversals_2026_12_31": {
-  "huggingchat": "huggingface.co/chat/conversation -> 302 на /oauth/authorize (Clerk-free HF OAuth, client_id 8f1a1d63-...); нужен HF-логин. Анонимного Chat API больше нет (раньше был guest).",
-  "freebuff_codebuff": "POST https://www.codebuff.com/api/v1/freebuff/session с x-freebuff-model и Bearer token; без Authorization -> 401 unauthorized. Токен берётся через browser device-code логин на freebuff.com. Модели маппятся на 'base2-free-*' (deepseek-v4-flash/pro, gpt-5.6-luna, minimax-m3, mimo-v2.5, glm-5.2, kimi-k3-eco, claude-fable-5, muse-spark-1.2).",
-  "chatplayground": "app.chatplayground.ai: нужны __client cookie + sid из Clerk __session JWT (или Clerk Bearer JWT). Clerk host clerk.chatplayground.ai, mint path /v1/client/sessions/{sid}/tokens. Проводники: azure (GPT/Claude/Gemini/DeepSeek/Mistral), lmsys (Kimi/Llama/Qwen/Grok/MiniMax/GLM), perplexity.",
-  "muse_spark_web_metaai": "wss к www.meta.ai, нужен cookie ecto_1_sess + WS-токен ecto1:* (тот, что в Authorization query). Токен живёт ~5 мин и берётся из HTML страницы meta.ai (прямой fetch даёт 403 JS-challenge — нужен браузер/Playwright). OmniRoute держит token-cache с TTL 4 мин.",
+  "huggingchat": "huggingface.co/cha…ion -> 302 на /oauth…ize (Clerk-free HF OAuth, client_id 8f1a1d63-...); нужен HF-логин. Анонимного Chat API больше нет (раньше был guest).",
+  "freebuff_codebuff": "POST https://www.codebuff.com/ap…ion с x-free…del и Bearer token; без Author…ion -> 401 unauthorized. Токен берётся через browser device-code логин на freebuff.com. Модели маппятся на 'base2-free-*' (deepse…pro, gpt-5.6-luna, minimax-m3, mimo-v2.5, glm-5.2, kimi-k3-eco, claude…e-5, muse-spark-1.2).",
+  "chatplayground": "app.chatpl…und.ai: нужны __client cookie + sid из Clerk __session JWT (или Clerk Bearer JWT). Clerk host clerk.chatpl…und.ai, mint path /v1/cl…ns/{sid}/tokens. Проводники: azure (GPT/Cl…ral), lmsys (Kimi/L…GLM), perplexity.",
+  "muse_spark_web_metaai": "wss к www.meta.ai, нужен cookie ecto_1_sess + WS-токен ecto1:* (тот, что в Author…ion query). Токен живёт ~5 мин и берётся из HTML страницы meta.ai (прямой fetch даёт 403 JS-challenge — нужен браузер/Playwright). OmniRoute держит token-cache с TTL 4 мин.",
   "note": "Все четыре требуют хоть какой-то cookie/token и не являются no-auth. В 'keyless' их записывать нельзя."
  },
  "zero_vai_keyless_2026_12_31": {
@@ -2935,39 +2935,39 @@
   "models": [
    "void-v1-flash (120B hybrid MoE VLM reasoning, 1M ctx, 12B active)"
   ],
-  "key": "не требуется: 12 подряд запросов к /chat/completions без Authorization — все 200",
+  "key": "не требуется: 12 подряд запросов к /chat/…ons без Author…ion — все 200",
   "verified": "content='OK', reasoning_content присутствует; 3 раза подряд OK, при 'hi' возвращает content='' с reasoning (нормально — модель уходит в reasoning)",
   "note": "На сайте заявлены опциональные free API keys (void_sk_...), но фактически анонимный доступ работает",
-  "src": "github.com/nconfigxz/0vai (README)"
+  "src": "github.com/nc…vai (README)"
  },
  "hopexai_keyless_mint_2026_12_31": {
   "base": "https://hopexfreeai.vercel.app/v1",
   "model": "hopexai",
-  "key_mint": "POST https://hopexfreeai.vercel.app/api/keys body {} -> {'id','api_key':'hx_v1.1798678081.…','prefix','created_at'} — БЕЗ аккаунта (бесплатно, троттлинг по IP)",
+  "key_mint": "POST https://hope…eai.vercel.app/api/keys body {} -> {'id','api_key':'hx_v1.1798678081.…','prefix','created_at'} — БЕЗ аккаунта (бесплатно, троттлинг по IP)",
   "verified_chat": "200 OK 'OK', usage 87 in / 32 out; 120 req/min на ключ",
-  "features": "Chat Completions + Responses, reasoning_content, reasoning_effort (minimal…maximum), tools, vision, 1M ctx, stateless signed keys",
+  "features": "Chat Completions + Responses, reason…ent, reason…ort (minimal…maximum), tools, vision, 1M ctx, stateless signed keys",
   "note": "Тоже ключесный, но ключ минтится анонимно (как FLOPMesh)"
  },
- "vlm_run_2026_12_31": "gateway.vlm.run/v1/openai и gateway.vlm.run/openai/chat/completions -> 403 Forbidden (Cloudflare/другой гейт) с нашего IP; раньше был 200",
+ "vlm_run_2026_12_31": "gateway.vlm.run/v1…nai и gateway.vlm.run/op…ons -> 403 Forbidden (Cloudflare/другой гейт) с нашего IP; раньше был 200",
  "free_llm_index_ons96_scan_2026_12_31": {
   "source": "https://raw.githubusercontent.com/ons96/free-llm-index/HEAD/free_llm_providers.json (86 провайдеров, signup-метод: github 12, email 26, invite 10, unknown 35, linuxdo 1, oauth 2)",
   "endpoints_200": [
    "aiapi-pro.com/v1 (112, чат 401)",
-   "opencsg.com/aigateway/v1 (25: auto, kimi-k3, qwen3.8-max, deepseek-v4-pro, glm-5.x; чат 401 'token invalid auth type')",
+   "opencsg.com/ai…/v1 (25: auto, kimi-k3, qwen3.8-max, deepse…pro, glm-5.x; чат 401 'token invalid auth type')",
    "api.impact-relay.com/v1 (48; чат 401)",
-   "api-inference.modelscope.cn/v1 (112)",
+   "api-in…nce.modelscope.cn/v1 (112)",
    "api.chatanywhere.tech/v1 401"
   ],
   "others": "agentrouter.org — 401 'unauthorized client detected'; 20+ New API панелей на inflight-доменах с 401 Invalid token; aaawinn.xyz / aiyiwei.vip / api.futureppo.top / api.juziai.cc / api.yisama.asia / beizhi.dedyn.io / bmapi.020212.xyz / docode.cc / freeapi.dgbmc.top / kiosapi.com / n.tokeness.dev / new.xinjianya.top / ultrarouter.org / vsllm.com / vyceai.com / x666.me — все 401"
  },
  "new_2026_12_31_ecosystem_sources": [
-  "https://computeradar.tech/api/v1/free-llms (19 live $0/$0 моделей; JSON; обновление каждые 6 ч)",
-  "https://github.com/ons96/free-llm-index — машиночитаемый free_llm_providers.json (86 провайдеров)",
-  "https://github.com/mvalentsev/awesome-free-ai-coding (★362, probe-verified, keyless-пробы)",
-  "https://github.com/nconfigxz/0vai + hopexfreeai",
-  "https://github.com/magnumopuscloud-eng/MagnumOpusRouter (198 моделей / 69 провайдеров, zero-key router)",
-  "https://github.com/kaiser-data/free-llm-proxy-router",
-  "https://github.com/rockbenben/free-llm-intel"
+  "https://comp…dar.tech/a…lms (19 live $0/$0 моделей; JSON; обновление каждые 6 ч)",
+  "https://github.com/on…dex — машиночитаемый free_l…ers.json (86 провайдеров)",
+  "https://github.com/mv…ing (★362, probe-…ied, keyless-пробы)",
+  "https://github.com/nc…vai + hopexfreeai",
+  "https://github.com/ma…ter (198 моделей / 69 провайдеров, zero-key router)",
+  "https://github.com/ka…ter",
+  "https://github.com/ro…tel"
  ],
  "grexlabs_keyless_2026_12_31": {
   "base": "https://www.grexlabs.in/api/v1  (документация: /free-anonymous-api, обновлено 2026-12-04)",
@@ -2975,47 +2975,47 @@
   "free_models": 21,
   "free_models_list": [
    "auto:free",
-   "deepseek/deepseek-v4:free",
-   "nvidia/nemotron-3-ultra-550b:free",
+   "deepse…-v4:free",
+   "nvidia…50b:free",
    "meta/llama-3.2-3b:free",
-   "google/gemma-3-4b:free",
-   "meta/llama-3-70b:free",
-   "mistralai/mistral-small-2409:free",
-   "meta/llama-4-maverick:free",
-   "moonshotai/kimi-k4:free",
+   "google…-4b:free",
+   "meta/l…70b:free",
+   "mistra…409:free",
+   "meta/l…ick:free",
+   "moonsh…-k4:free",
    "zhipu/glm-5.3:free",
-   "deepseek/deepseek-r2:free",
-   "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "baidu/ernie-5.5-flash-preview:free",
-   "nvidia/nemotron-3.5-super-vl:free",
-   "nvidia/nemotron-3.5-lightning:free",
-   "particle-ai/particle-1:free",
-   "inclusionai/ling-3.2-flash:free",
-   "recursive/flint-v1.0:free",
-   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-   "google/gemma-4-31b-it:free",
-   "google/gemma-4-26b-a4b-it:free"
+   "deepse…-r2:free",
+   "nvidia…55b:free",
+   "baidu/…e-5.5-flas…iew:free",
+   "nvidia…n-3.5-super-vl:free",
+   "nvidia…n-3.5-lightning:free",
+   "partic…e-1:free",
+   "inclus…g-3.2-flash:free",
+   "recurs…-v1.0:free",
+   "nvidia…ing:free",
+   "google…-it:free",
+   "google…-it:free"
   ],
-  "verified_200_OK": "19–20 из 21 (зависит от флоака апстримов: nvidia/nemotron-3.5-super-vl:free и google/gemma-4-26b-a4b-it:free периодически 503 'All LLM providers are unavailable')",
-  "sample": "auto:free, deepseek/deepseek-v4:free, nvidia/nemotron-3-ultra-550b:free, moonshotai/kimi-k4:free, zhipu/glm-5.3:free, deepseek/deepseek-r2:free, meta/llama-4-maverick:free, mistralai/mistral-small-2409:free, google/gemma-3-4b:free, meta/llama-3-70b:free, baidu/ernie-5.5-flash-preview:free, particle-ai/particle-1:free, inclusionai/ling-3.2-flash:free, recursive/flint-v1.0:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-31b-it:free",
-  "limits_per_docs": "20 req / 10 s, 60/min, 100 req/UTC-день на IP; SSE-стриминг и vision работают; /api/v1/search и /api/v1/images/generations тоже keyless (200, images provider a0)",
+  "verified_200_OK": "19–20 из 21 (зависит от флоака апстримов: nvidia…n-3.5-super-vl:free и google…-it:free периодически 503 'All LLM providers are unavailable')",
+  "sample": "auto:free, deepse…-v4:free, nvidia…50b:free, moonsh…-k4:free, zhipu/glm-5.3:free, deepse…-r2:free, meta/l…ick:free, mistra…409:free, google…-4b:free, meta/l…70b:free, baidu/…e-5.5-flas…iew:free, partic…e-1:free, inclus…g-3.2-flash:free, recurs…-v1.0:free, nvidia…n-3.5-super-vl:free, nvidia…n-3.5-lightning:free, nvidia…ing:free, google…-it:free",
+  "limits_per_docs": "20 req / 10 s, 60/min, 100 req/UTC-день на IP; SSE-стриминг и vision работают; /api/v…rch и /api/v…ons тоже keyless (200, images provider a0)",
   "gate": "`sk-gl-` ключ обязателен только для платных моделей; без ключа работают ТОЛЬКО id с суффиксом `:free` плюс `auto:free`. Иначе 401 'This model requires a valid GrexLabs API key (sk-gl-...)'",
-  "flakiness": "Cloudflare `cf-mitigated: challenge` (403 'Just a moment...') ловит часть запросов. Проходит с «браузерным» набором заголовков: User-Agent Chrome + Accept: */* + Origin/Referer + Accept-Language — 5/5 подряд 200",
+  "flakiness": "Cloudflare `cf-mitigated: challenge` (403 'Just a moment...') ловит часть запросов. Проходит с «браузерным» набором заголовков: User-Agent Chrome + Accept: */* + Origin…rer + Accept…age — 5/5 подряд 200",
   "sources": [
    "https://www.grexlabs.in/free-anonymous-api",
    "https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo"
   ],
-  "data_file": "data/grexlabs-free-ids.json (21 id)",
-  "tool_calling": "подтверждено: moonshotai/kimi-k4:free с tools -> finish_reason='tool_calls', tool_calls[0].function={'name':'calc','arguments':'{\"a\": 391, \"b\": 7}'} (vllm-0.32.0-2f1d8 upstream)",
-  "contexts": "auto:free 131072 | deepseek/deepseek-v4:free 200000 | nvidia/nemotron-3-ultra-550b:free 131072 | nvidia/nemotron-3-ultra-550b-a55b:free 262144 | meta/llama-4-maverick:free 1000000 | moonshotai/kimi-k4:free 262144 | zhipu/glm-5.3:free 200000 | deepseek/deepseek-r2:free 163840 | google/gemma-4-{31b-it,26b-a4b-it}:free 262144 | meta/llama-3-70b:free 8192 | mistralai/mistral-small-2409:free 32768"
+  "data_file": "data/g…ids.json (21 id)",
+  "tool_calling": "подтверждено: moonsh…-k4:free с tools -> finish…son='tool_calls', tool_calls[0].function={'name':'calc','arguments':'{\"a\": 391, \"b\": 7}'} (vllm-0.32.0-2f1d8 upstream)",
+  "contexts": "auto:free 131072 | deepse…-v4:free 200000 | nvidia…50b:free 131072 | nvidia…55b:free 262144 | meta/l…ick:free 1000000 | moonsh…-k4:free 262144 | zhipu/glm-5.3:free 200000 | deepse…-r2:free 163840 | google…-4-{31b-it,26b-a4b-it}:free 262144 | meta/l…70b:free 8192 | mistra…409:free 32768"
  },
  "keysapiai_keyless_2026_12_31": {
   "base": "https://api.keysapiaifree.com/v1",
   "models": [
    "free-ai"
   ],
-  "key": "не нужен (PHP/8.3.37, Cloudflare; x-related-apis: freeserp.ai, freenewsapi.ai, semalt, rixot, apkapi — сеть сервисов одного владельца)",
-  "limits_hdr": "x-ratelimit-limit-requests: 10000, x-ratelimit-limit-tokens: 10000000",
+  "key": "не нужен (PHP/8.3.37, Cloudflare; x-rela…pis: freeserp.ai, freenewsapi.ai, semalt, rixot, apkapi — сеть сервисов одного владельца)",
+  "limits_hdr": "x-rate…sts: 10000, x-rate…ens: 10000000",
   "verified": "4 запроса подряд -> 200, content='OK'"
  },
  "rexua_2026_12_31": {
@@ -3025,95 +3025,95 @@
    "mimo-v2.5",
    "deepseek-v4-flash"
   ],
-  "chat": "500 FUNCTION_INVOCATION_FAILED (hkg1:iad1) на всех 3",
+  "chat": "500 FUNCTI…LED (hkg1:iad1) на всех 3",
   "models_noauth": "200"
  },
  "pollinations_classic_2026_12_31": {
-  "keyless_endpoint": "POST https://text.pollinations.ai/openai/chat/completions (или /openai), model=openai-fast -> реально исполняет gpt-6-luna-classic",
-  "caching": "ответы кэшируются (cache-control: max-age=31536000, x-cache: HIT, x-cache-date 2026-12-10) — одинаковый промпт отдаётся из кэша мгновенно",
+  "keyless_endpoint": "POST https://text.pollinations.ai/ope…ons (или /openai), model=openai-fast -> реально исполняет gpt-6-…sic",
+  "caching": "ответы кэшируются (cache-…rol: max-age=31536000, x-cache: HIT, x-cache-date 2026-12-10) — одинаковый промпт отдаётся из кэша мгновенно",
   "limits_devto": "1 текстовый запрос / 45 с, 100 ответов/сутки на IP, промпт 16k символов, ответ до 1500 токенов",
   "errors_seen": "свежий уникальный промпт: 503 'The Classic API is at its limit right now. Retry after 10s' и 403 'Classic text isn't available from your region right now'",
-  "gen_endpoint": "https://gen.pollinations.ai/v1/chat/completions НЕ бесплатный: 401 'A valid API key is required' (ключ на enter.pollinations.ai или x402/USDC); /models там — 553 модели"
+  "gen_endpoint": "https://gen.pollinations.ai/v1/…ons НЕ бесплатный: 401 'A valid API key is required' (ключ на enter.pollinations.ai или x402/USDC); /models там — 553 модели"
  },
  "vireonix_2026_12_31": "vireonix.ai/v1 (model auto, заявлено 20M input/200k output токенов в час на IP) -> /models и /chat 502 'Vireonix is temporarily unavailable' (3 попытки)",
- "llmfaucet_2026_12_31": "github.com/llmfaucet/llmfaucet (роутер по keyless-источникам, Authorization: Bearer free) — домены api.llmfaucet.dev и llmfaucet.dev НЕ резолвятся (не задеплоен)",
+ "llmfaucet_2026_12_31": "github.com/ll…cet (роутер по keyless-источникам, Author…ion: Bearer free) — домены api.llmfaucet.dev и llmfaucet.dev НЕ резолвятся (не задеплоен)",
  "keenable_public_search_2026_12_31": {
-  "what": "https://api.keenable.ai/v1/search/public — поиск БЕЗ ключа (нужен только заголовок X-Keenable-Title), 10 результатов, mode=pro",
+  "what": "https://api.keenable.ai/v1/…lic — поиск БЕЗ ключа (нужен только заголовок X-Keen…tle), 10 результатов, mode=pro",
   "verified": "200: нашёл flm.stonech.at, grexlabs.in, freellmapi.co, dev.to-обзор, 0xzr/freellmpool, mrlupien-ai/free-llm-apis",
   "note": "приватный /v1/search требует бесплатный ключ (100k req/мес)"
  },
  "new_catalogs_2026_12_31": [
-  "https://llms.free/apis (9 verified-free API, ключ после регистрации)",
-  "https://freellmapi.co/free-llm-api-no-signup",
-  "https://github.com/0xzr/freellmpool",
-  "https://github.com/mrlupien-ai/free-llm-apis",
-  "https://github.com/RobertoTornel/free-inference",
-  "https://github.com/peter123023/awesome-free-llm-api"
+  "https://llms.free/apis (9 verifi…ree API, ключ после регистрации)",
+  "https://freellmapi.co/fre…nup",
+  "https://github.com/0x…ool",
+  "https://github.com/mr…pis",
+  "https://github.com/Ro…nce",
+  "https://github.com/pe…api"
  ],
  "freellmapi_link_data_2026_12_31": {
-  "file": "data/freellmapi-link-data.json (schema v2, last_updated 2026-12-30T03:51:31Z, 259 сайтов)",
-  "fields": "id,name,base_url,free_allowance,free_type,limits,card_required,phone_required,relay_risk,data_training,openai_compatible,tokens_per_day,free_type cчёт: ongoing 99, trial 96, Unspecified 56, with_paid 8",
-  "keyless_sites_по_notes": "vireonix(outage 502), kilo, ovh, blockrun, ai-horde, apisfreellm, grexlabs, vlm-run-gateway(403 на нашем IP), flm, tensornet(1 req/сутки), droprouter(ключ обязателен: 401 'Use a DropRouter API key', 732 модели), readyserver(только из его VPS)",
-  "scan": "141 base_url с card_required=No/Unspecified и free_type ongoing/Unspecified -> 58 отдали /models 200 (список в data/findings.json 2026-12-31)",
-  "chat_no_key_401": "из них чат без ключа: electronhub(ek-), naga, xkiro, crowllm, kenari, vaaya, unorouter, orcarouter, mervex(423), routeway/silvrai(403 cf), inferdex, nous(402), llmtr, mixlayer, inferall, meganova, hanzo, llmgateway, vercel-ai-gateway(ai-gateway.vercel.sh), cheapllm, coarena, neuro.mancer.tech, freemodel.in — все 401/402 (нужен ключ; у всех в /models есть `:free` или zero-priced модели)"
+  "file": "data/f…ata.json (schema v2, last_updated 2026-1…T03:51:31Z, 259 сайтов)",
+  "fields": "id,name,base_url,free_a…nce,free_type,limits,card_r…red,phone_…red,relay_risk,data_t…ing,openai…ble,tokens…day,free_type cчёт: ongoing 99, trial 96, Unspecified 56, with_paid 8",
+  "keyless_sites_по_notes": "vireonix(outage 502), kilo, ovh, blockrun, ai-horde, apisfreellm, grexlabs, vlm-ru…way(403 на нашем IP), flm, tensornet(1 req/сутки), droprouter(ключ обязателен: 401 'Use a DropRouter API key', 732 модели), readyserver(только из его VPS)",
+  "scan": "141 base_url с card_r…red=No/Uns…ied и free_type ongoin…ied -> 58 отдали /models 200 (список в data/f…ngs.json 2026-12-31)",
+  "chat_no_key_401": "из них чат без ключа: electronhub(ek-), naga, xkiro, crowllm, kenari, vaaya, unorouter, orcarouter, mervex(423), routew…rai(403 cf), inferdex, nous(402), llmtr, mixlayer, inferall, meganova, hanzo, llmgateway, vercel…way(ai-gateway.vercel.sh), cheapllm, coarena, neuro.mancer.tech, freemodel.in — все 401/402 (нужен ключ; у всех в /models есть `:free` или zero-priced модели)"
  },
  "apiaifree_keyless_2026_12_31": {
   "base": "https://api.apiaifree.com/v1",
   "models": [
    "free-ai"
   ],
-  "key": "НЕ НУЖЕН (PHP/8.3.37, тот же владелец что keysapiaifree: x-related-apis freeserp/freenewsapi/semalt/rixot/apkapi)",
+  "key": "НЕ НУЖЕН (PHP/8.3.37, тот же владелец что keysap…ree: x-rela…pis freese…api)",
   "verified": "3 запроса подряд 200 + уникальный промпт 'OK-1HVbEmo' -> точный ответ; usage 741 prompt / 8 completion / 749 total",
-  "limits_hdr": "x-ratelimit-limit-requests: 10000; сайт обещает 10 000 запросов/сутки на посетителя, без регистрации и карты",
-  "site": "https://apiaifree.com (заголовок 'Free AI API With No API Key | OpenAI-Compatible LLM')"
+  "limits_hdr": "x-rate…sts: 10000; сайт обещает 10 000 запросов/сутки на посетителя, без регистрации и карты",
+  "site": "https://apiaifree.com (заголовок 'Free AI API With No API Key | OpenAI…ble LLM')"
  },
  "freeinference_dev_catalog_2026_12_31": {
-  "what": "https://freeinference.dev — НЕ прокси, а верифицированный каталог $0-провайдеров",
+  "what": "https://free…nce.dev — НЕ прокси, а верифицированный каталог $0-провайдеров",
   "endpoints": "/v1/models (291 модель), /data/providers.json (53 провайдера, verified 2026-12-30), /llms.txt, /llms-full.txt",
-  "local_copy": "data/freeinference-dev-providers.json",
-  "chat": "POST /v1/chat/completions -> 405 'catalog_only_directory' (не исполняет)",
-  "scan_of_their_bases": "новые /models 200: synap402.com/v1 (synap-v1, чат 402 нужен sk-pool-), speka.me/v1 (nemotron-3-ultra-550b-a55b, чат 401 нужен sk-speka-live-), model.inferx.net/endpoints/v1 (401 no tenant context), api.scnet.cn/v1 404, cloud.amd.com/api/v1 NXDOMAIN, api.dots.ai/v1 NXDOMAIN, api.kimi.ai/coding/v1 401, api.kilo.ai/v1 404 html",
+  "local_copy": "data/f…ers.json",
+  "chat": "POST /v1/ch…ons -> 405 'catalo…ory' (не исполняет)",
+  "scan_of_their_bases": "новые /models 200: synap402.com/v1 (synap-v1, чат 402 нужен sk-pool-), speka.me/v1 (nemotr…55b, чат 401 нужен sk-spe…ve-), model.inferx.net/en…/v1 (401 no tenant context), api.scnet.cn/v1 404, cloud.amd.com/api/v1 NXDOMAIN, api.dots.ai/v1 NXDOMAIN, api.kimi.ai/coding/v1 401, api.kilo.ai/v1 404 html",
   "keyless_in_their_list": "только Omni Hub AI (omni-hub-api.vercel.app/v1) — уже в наших keyless"
  },
  "stillworks_supercapybara_2026_12_31": {
-  "what": "https://stillworks.supercapybara.com/api/llm/up — JSON-API: 50 keyless-эндпоинтов, проверяемых живым вызовом БЕЗ Authorization каждый час (ranked by recent success rate)",
-  "generated_at": "2026-12-31T01:21:48Z",
-  "local_copy": "data/stillworks-llm-up.json",
-  "fields": "endpoint, base_url, chat_path, auth_mode, model, chat_capable, openai_compatible, last_ok, latency_ms, capabilities{json_object,json_schema,tools,vision}",
-  "unique_bases": "api.free.ai, text.pollinations.ai/openai, oai.endpoints.kepler.ai.cloud.ovh.net/v1, api.kilo.ai/api/gateway, api.llm7.io/v1 — все уже в нашем keyless-списке",
-  "extra_models_confirmed": "kilo-auto/small -> 200 'OK' (новый id, tools/vision поддержка), reflection/beam-contributor -> 200 пустой content",
+  "what": "https://stillworks.superc…ara.com/ap…/up — JSON-API: 50 keyless-эндпоинтов, проверяемых живым вызовом БЕЗ Author…ion каждый час (ranked by recent success rate)",
+  "generated_at": "2026-1…T01:21:48Z",
+  "local_copy": "data/s…-up.json",
+  "fields": "endpoint, base_url, chat_path, auth_mode, model, chat_capable, openai…ble, last_ok, latency_ms, capabilities{json_object,json_schema,tools,vision}",
+  "unique_bases": "api.free.ai, text.pollinations.ai/openai, oai.endpoints.kepler.ai.cloud.ovh.net/v1, api.kilo.ai/api…way, api.llm7.io/v1 — все уже в нашем keyless-списке",
+  "extra_models_confirmed": "kilo-a…all -> 200 'OK' (новый id, tools/vision поддержка), reflec…tor -> 200 пустой content",
   "note": "Это лучший «пульс» keyless-эндпоинтов; можно дёргать в регулярном прогоне",
   "site_tables": "CTA 'Free LLM API List: Live-Tested Every Hour', ключевой приоритет keyless"
  },
  "aichat_fyi_2026_12_31": {
   "base": "https://aichat.fyi/v1  (+ /v1/messages Anthropic, /openrouter/v1, /mcp)",
-  "auth": "без ключа, но требуется SHA-256 proof-of-work через proxy.mjs (заголовок PoW)",
+  "auth": "без ключа, но требуется SHA-256 proof-…ork через proxy.mjs (заголовок PoW)",
   "models": "/v1/models 200; чат 'auto' -> 503 model_unavailable 'No live worker is available' (available_models: [])",
-  "status": "концепт живой (worker staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF), но воркеров нет"
+  "status": "концепт живой (worker staccs/Qwen3.5-9B-A…GUF), но воркеров нет"
  },
  "theoldllm_2026_12_31": "theoldllm.vercel.app (из stillworks) — 429 Vercel Security Checkpoint на /; /api/chatgpt -> 403 Forbidden",
  "shodan_pass7_rare_ports_2026_12_31": {
-  "script": "scripts/portscan2.py (порты 5001-5004,6006,7777,8001,8008,8082-8090,10000,12345,18789,18888,4000,7861,8888,9001,9090,11435 по 219 IP)",
-  "raw": "data/pscan_wave7.txt",
+  "script": "script…an2.py (порты 5001-5004,6006,7777,8001,8008,8082-8090,10000,12345,18789,18888,4000,7861,8888,9001,9090,11435 по 219 IP)",
+  "raw": "data/p…ve7.txt",
   "hits": 61,
   "chat200": 30,
   "new_keyless": {
    "157.245.193.55:4000": "LiteLLM-пул 60 моделей (gpt-6.2-astra/sol, gpt-6.1-sol, gpt-6-sol, gpt-6-luna …) -> 200 'OK'",
    "207.148.73.210:4000": "LiteLLM-пул 62 модели -> 200 'OK'",
    "45.32.114.54:4000": "LiteLLM-пул 62 модели -> 200 'OK'",
-   "121.28.167.242:8089": "llama.cpp Qwen4-35B-A3B-Uncensored-AD-IQ4_XS -> 200 'OK'",
-   "192.241.250.40:8001": "nemochonk-95b -> 200 'I should respond exactly OK.OK'",
-   "157.245.193.55:5001": "koboldcpp MN-12B-Mag-Mell-R1-Q5_K_M -> 200 'OK'",
-   "207.148.73.210:5001": "koboldcpp Llama-3.1-8B-Instruct-Q4_K_M -> 200 'OK'",
-   "45.32.114.54:5001": "koboldcpp gemma-3-12b-it-Q4_K_M -> 200 'OK'",
-   "192.222.55.165:8082/8083/8085/8087": "специализированные gguf-модели (alert-triage, search-rewriting, fraud-extraction-lfm25, compliance-filtering-lfm25) -> 200",
-   "113.98.53.29:8088": "Qwen3Guard-Gen-0.6B -> 200 (guard-модель)",
+   "121.28.167.242:8089": "llama.cpp Qwen4-…_XS -> 200 'OK'",
+   "192.241.250.40:8001": "nemoch…95b -> 200 'I should respond exactly OK.OK'",
+   "157.245.193.55:5001": "koboldcpp MN-12B…K_M -> 200 'OK'",
+   "207.148.73.210:5001": "koboldcpp Llama-3.1-8B-I…K_M -> 200 'OK'",
+   "45.32.114.54:5001": "koboldcpp gemma-…K_M -> 200 'OK'",
+   "192.222.55.165:8082/8083/8085/8087": "специализированные gguf-модели (alert-triage, search…ing, fraud-…m25, compli…m25) -> 200",
+   "113.98.53.29:8088": "Qwen3G…n-0.6B -> 200 (guard-модель)",
    "16.192.216.87:5001": "'gpt-3.5-turbo' -> 200 (но бредовый текст)",
-   "141.144.193.118:8001": "deepseek-coder -> 200 'I'm unable to complete that request.'",
-   "192.12.*:4000/8888/18789 + 192.48.80.108:4000/8888/18789": "те же 16-модельные LiteLLM-пулы (claude-opus-4-6/4-7, azure/gpt-5.5 …) -> 200 'OK' (уже были на 8000)"
+   "141.144.193.118:8001": "deepse…der -> 200 'I'm unable to complete that request.'",
+   "192.12.*:4000/8888/18789 + 192.48.80.108:4000/8888/18789": "те же 16-модельные LiteLLM-пулы (claude…4-7, azure/gpt-5.5 …) -> 200 'OK' (уже были на 8000)"
   },
   "auth_required": "47.237.106.163:{5001..11435} — один прокси на 25 портах, /models 200 (gpt-3.5-turbo-0613, gpt-4o-mini), чат 401 'Invalid proxy server token passed'; 106.51.65.175:8090 (12 qwen3.6-27B-*) -> 401 bearer; 113.98.53.29:8087 embedding -> 401",
-  "ноisy": "168.138.200.46:9090 — /models 16233 (!) 'i25629-test','mcp-cold-x1','loopback-proxy','rce-akb2-548487'… чат 500 'backend not found: llama-…'; 121.28.167.242:8085 bge-m3 -> 500 'no logits'",
+  "ноisy": "168.138.200.46:9090 — /models 16233 (!) 'i25629-test','mcp-cold-x1','loopba…oxy','rce-ak…487'… чат 500 'backend not found: llama-…'; 121.28.167.242:8085 bge-m3 -> 500 'no logits'",
   "итого": "открытых /v1 с рабочим чатом теперь ~151 (было 121)"
  },
  "secrets_wtf_hosts_2026_12_31": {
@@ -3121,22 +3121,22 @@
    "https://raw.githubusercontent.com/vibheksoni/secrets-wtf/main/data/hosts/ollama.json (94 хоста)",
    ".../lmstudio.json (87 хостов)"
   ],
-  "scanned": "181 endpoint (vibheksoni/secrets-wtf, opendoors.wtf) — 49 ответили /v1/models 200, 30 прошли chat 200",
-  "raw": "data/hosts_secrets-wtf.txt",
+  "scanned": "181 endpoint (vibhek…wtf, opendoors.wtf) — 49 ответили /v1/models 200, 30 прошли chat 200",
+  "raw": "data/h…wtf.txt",
   "fresh_oks": [
-   "http://119.235.52.53:1234 qwen/qwen3-vl-4b, qwen3-vl-30b-a3b-instruct -> 'OK'",
-   "http://184.170.166.250:1234 qwen/qwen4-35b-a3b, qwen/qwen3.8-27b, qwen4-35b-a3b@q6_k -> 'OK'",
-   "http://85.172.174.18:1234 qwen/qwen3-vl-30b, qwen2.5-vl-32b-instruct -> 'OK'",
-   "http://218.75.20.10:1234 qwen3.5-9b-mlx, qwen/qwen3-vl-8b -> 'OK'",
-   "http://89.147.102.97:1234 gemma-3n-e4b, phi-4-reasoning-plus -> 'OK'",
-   "http://204.216.137.135:1234 meta-llama-3.1-8b-instruct -> 'OK'",
-   "http://163.13.243.67:1234 gemma-3-4b-t1-it -> 'OK'",
-   "http://107.218.247.167:1234 dolphin-x1-8b -> 'OK.'",
+   "http://119.235.52.53:1234 qwen/q…-4b, qwen3-…uct -> 'OK'",
+   "http://184.170.166.250:1234 qwen/q…a3b, qwen/qwen3.8-27b, qwen4-…a3b@q6_k -> 'OK'",
+   "http://85.172.174.18:1234 qwen/q…30b, qwen2.5-vl-3…uct -> 'OK'",
+   "http://218.75.20.10:1234 qwen3.5-9b-mlx, qwen/q…-8b -> 'OK'",
+   "http://89.147.102.97:1234 gemma-3n-e4b, phi-4-…lus -> 'OK'",
+   "http://204.216.137.135:1234 meta-llama-3.1-8b-i…uct -> 'OK'",
+   "http://163.13.243.67:1234 gemma-…-it -> 'OK'",
+   "http://107.218.247.167:1234 dolphi…-8b -> 'OK.'",
    "http://95.215.71.174:1234 qwen/qwen3-1.7b -> '<think>…'",
    "http://209.14.143.82:11434 llama3.2:1b-instruct -> 'SYNC-OK'"
   ],
-  "empty_budget": "5 хостов с reasoning-моделями (qwen3.8-27b, gemma-4-26b-a4b-qat, gpt-oss-20b, muse-glimmer-1.5): content='' при max_tokens 20 — нужен больший бюджет",
-  "cloud_gateway_ollama": "несколько Ollama-хостов тянут ':cloud'-теги (glm-5.3:cloud, deepseek-v4.1-flash:cloud, minimax-m3:cloud, muse-spark-open:cloud) — т.е. бесплатный доступ к облачным моделям чужого аккаунта"
+  "empty_budget": "5 хостов с reasoning-моделями (qwen3.8-27b, gemma-…qat, gpt-oss-20b, muse-g…r-1.5): content='' при max_tokens 20 — нужен больший бюджет",
+  "cloud_gateway_ollama": "несколько Ollama-хостов тянут ':cloud'-теги (glm-5.3:cloud, deepseek-v4.1-flash:cloud, minimax-m3:cloud, muse-s…pen:cloud) — т.е. бесплатный доступ к облачным моделям чужого аккаунта"
  },
  "apillmfree_keyless_2026_12_31": {
   "base": "https://api.apillmfree.com/v1",
@@ -3145,7 +3145,7 @@
   ],
   "key": "НЕ НУЖЕН",
   "verified": "model=auto и free-ai -> 200; уникальный промпт 'OK-zz7' -> точный ответ",
-  "same_owner_network": "/v1/models отдаёт related_apis: freeserp.ai (web+site search, no key), freenewsapi.ai/v1/search, semalt, indexjump, rixot, apkapi, redditapp; также keysapiaifree.com и apiaifree.com — тот же free-ai, тот же PHP/8.3.37"
+  "same_owner_network": "/v1/models отдаёт related_apis: freeserp.ai (web+site search, no key), freenewsapi.ai/v1/search, semalt, indexjump, rixot, apkapi, redditapp; также keysap…ree.com и apiaifree.com — тот же free-ai, тот же PHP/8.3.37"
  },
  "freeserp_keyless_search_2026_12_31": {
   "what": "https://freeserp.ai/api.php?index=web&q=...&size=20 — глобальный веб-поиск БЕЗ ключа (bm25_trust, top-100, ~1.3s)",
@@ -3154,7 +3154,7 @@
  },
  "brave_ask_ai_keyless_protocol": {
   "source": "github.com/beast-ofcourse/atom-proxy proxy.js",
-  "protocol": "GET search.brave.com/ask/__data.json?q=...&x-sveltekit-invalidated=11 -> tapData.nonce+sig -> /api/tap/v1/new?symmetric_key&nonce&sig -> id -> /api/tap/v1/stream?id&query&symmetric_key -> SSE",
+  "protocol": "GET search.brave.com/as…ata.json?q=...&x-svel…ted=11 -> tapData.nonce+sig -> /api/t…new?symmet…key&nonce&sig -> id -> /api/t…eam?id&query&symmet…key -> SSE",
   "keyless": true,
   "account_required": false,
   "status_2026_12_31": "с нашего IP search.brave.com отдаёт 429 'Request refused' (и Node, и браузер); на /ask — капча 'Drag the slider', не пройдена",
@@ -3165,74 +3165,74 @@
    "ovh (8)",
    "pollinations openai-fast",
    "llm7 gpt-oss:20b",
-   "aihorde koboldcpp/Apertus-v1.5-8B"
+   "aihorde kobold…-v1.5-8B"
   ],
   "auto_ip_rotation": "freevpnapp.org/cli (freevpn alternate-ip) при 429 на всех бэкендах",
-  "script": "scripts/brave_ask_ai.mjs"
+  "script": "script…_ai.mjs"
  },
  "shodan_pass9_2026_12_31": {
-  "script": "scripts/portscan3.py (30 новых портов × 219 IP)",
-  "raw": "data/pscan_wave9.txt",
+  "script": "script…an3.py (30 новых портов × 219 IP)",
+  "raw": "data/p…ve9.txt",
   "hits": 40,
   "chat200": 11,
   "new": {
-   "121.11.248.22:8500": "DeepSeek-V4-Flash-0731 -> 200 'OK-ef152' (НОВЫЙ хост, keyless llama.cpp) ★",
+   "121.11.248.22:8500": "DeepSe…731 -> 200 'OK-ef152' (НОВЫЙ хост, keyless llama.cpp) ★",
    "157.245.193.55:3001": "LiteLLM 59 моделей (gpt-6.2-astra …) -> 200 'OK-ef152' (второй порт того же пула :4000)",
    "207.148.73.210:3001": "LiteLLM 57 моделей -> 200 'OK'",
    "45.32.114.54:3001": "LiteLLM 62 модели -> 200 'OK'",
    "217.77.11.55:8188": "Ollama 6 моделей (llama3.1:8b, llama3.2:3b, qwen2.5:7b, mistral:7b, deepseek-r1:8b) -> 200",
-   "192.222.55.165:8095": "mobile-intent-router-lfm25.gguf -> 200 'OK-ef152'",
+   "192.222.55.165:8095": "mobile…m25.gguf -> 200 'OK-ef152'",
    "192.12.x:3001 + 192.48.80.108:3001": "те же 16-модельные LiteLLM-пулы -> 200 OK"
   },
   "порт_размазан_прокси": "47.237.106.163 открыт на 35+ портах (5001..30000): /models 200, чат 401",
   "железо_без_ключа_но_404": "16.192.216.87:30000 и 56.228.34.255:3001 — 442 модели cc/claude-*, но чат 404 'No active credentials for provider: claude'"
  },
  "cisco_shodan_stack_2026_12_31": {
-  "paper": "blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama (1139 открытых Ollama)",
+  "paper": "blogs.cisco.com/se…ama (1139 открытых Ollama)",
   "ports_map": "Ollama 11434 | vLLM 8000 | llama.cpp 8000,8080 | LM Studio 1234 | GPT4All 4891 | LangChain 8000",
   "note": "порт 4891 (GPT4All) мы НЕ сканировали — добавить в следующую волну"
  },
  "shodan_pass10_2026_12_31": {
-  "script": "scripts/portscan4.py (порт GPT4All 4891 × 219 IP + 14 портов × 9 новых хостов)",
-  "raw": "data/pscan_wave10.txt",
+  "script": "script…an4.py (порт GPT4All 4891 × 219 IP + 14 портов × 9 новых хостов)",
+  "raw": "data/p…e10.txt",
   "hits": 30,
   "fully_open_stack": {
-   "157.245.193.55": "4000/3000/3001 LiteLLM, 11434 Ollama(21, есть :cloud), 1234 LM Studio, 8080 (gpt-4o/whisper/tts/sd), 8000 Qwen3-32B-FP8, 5001 koboldcpp — всё 200",
-   "207.148.73.210": "то же: 11434 (llama3.3:70b…), 1234, 8080, 8000 Qwen3-Coder-30B-A3B, 4000/3000/3001, 5001",
-   "45.32.114.54": "11434 (17), 1234, 8080, 8000 Qwen3-32B-FP8, 4000/3000/3001, 5001"
+   "157.245.193.55": "4000/3…001 LiteLLM, 11434 Ollama(21, есть :cloud), 1234 LM Studio, 8080 (gpt-4o…/sd), 8000 Qwen3-…FP8, 5001 koboldcpp — всё 200",
+   "207.148.73.210": "то же: 11434 (llama3.3:70b…), 1234, 8080, 8000 Qwen3-…A3B, 4000/3…001, 5001",
+   "45.32.114.54": "11434 (17), 1234, 8080, 8000 Qwen3-…FP8, 4000/3…001, 5001"
   },
   "nonce": "OK-2b414 — gpt-4o, Qwen3-32B-FP8, llama3:8b, llama3.3:70b, dolphin-mixtral:8x7b, gpt-6.2-astra → 200",
   "opencode_zen_bearer_public": {
    "source": "centopw/RRouter docs/FREE_MODE.md — анонимный Bearer public для 11 free-моделей",
-   "models_url": "https://opencode.ai/inference/v1/models (144, 11 free): big-pickle, deepseek-v4.1-flash-free, nemotron-3.5-lightning-free, nemotron-3.5-super-vl-free, mimo-v2.6-flash-free, iceman-free, jev-1.13-free, hy4-flash-free, muse-ember-1.1-free, flint-v1.1-free, crux-alpha-free",
-   "status": "с нашего IP 429 FreeUsageLimitError retry-after 3748"
+   "models_url": "https://opencode.ai/inf…els (144, 11 free): big-pickle, deepseek-v4.1-flash-free, nemotron-3.5-ligh…ree, nemotron-3.5-supe…ree, mimo-v2.6-flash-free, iceman-free, jev-1.13-free, hy4-fl…ree, muse-ember-1.1-free, flint-v1.1-free, crux-a…ree",
+   "status": "с нашего IP 429 FreeUs…ror retry-after 3748"
   },
   "workers_dev_401": [
-   "dorai-cloud-api.hrhabib.workers.dev/v1",
-   "void-ai-proxy.jacoboliverrevellangel.workers.dev/v1"
+   "dorai-…api.hrhabib.workers.dev/v1",
+   "void-a…oxy.jacobo…gel.workers.dev/v1"
   ],
   "port4891": "только 47.237.106.163 (401)"
  },
  "hf_spaces_keyless_2026_12_31": {
   "scripts": [
-   "scripts/hf_space_chat.py",
-   "scripts/hf_space_chat2.py"
+   "script…hat.py",
+   "script…at2.py"
   ],
-  "protocol": "GET /gradio_api/info -> POST /gradio_api/call/<name> {data:[...]} -> event_id -> GET /gradio_api/call/<name>/<eid> (SSE)",
+  "protocol": "GET /gradi…nfo -> POST /gradi…ll/<name> {data:[...]} -> event_id -> GET /gradi…ll/<name>/<eid> (SSE)",
   "spaces_scanned": 223,
   "working": {
-   "huggingface-projects/llama-2-13b-chat": "/gradio_api/call/generate -> стрим ' OK!' (keyless)",
-   "ResembleAI/Chatterbox": "generate_tts_audio -> audio.wav",
-   "ResembleAI/chatterbox-turbo-demo": "/gradio_api/call/generate -> audio.wav",
-   "toanthangle/pdf-rag-deepseek-ocr-chatbot": "chat_response 200 (RAG, нужен документ)",
-   "jyz2012/qwenchat": "проксирует chat.qwenlm.ai/api/chat/completions (504 с нашего IP)"
+   "huggingface-projects/llama-2-13b-chat": "/gradi…ate -> стрим ' OK!' (keyless)",
+   "ResembleAI/Chatterbox": "genera…dio -> audio.wav",
+   "ResembleAI/chatterbox-turbo-demo": "/gradi…ate -> audio.wav",
+   "toanthangle/pdf-rag-deepseek-ocr-chatbot": "chat_r…nse 200 (RAG, нужен документ)",
+   "jyz2012/qwenchat": "проксирует chat.qwenlm.ai/api…ons (504 с нашего IP)"
   },
   "gate": "ZeroGPU quota per IP: 'exceeded your ZeroGPU quota (90s requested vs 0s left)' / 'exceeded your ZeroGPU runs limit' — нужен бесплатный HF-токен",
   "note": "chat.qwen.ai и chat.qwenlm.ai /api/chat/completions -> 504 alibaba-ga с нашего IP"
  },
  "secrets_wtf_portscan_2026_12_31": {
-  "script": "scripts/portscan_sw.py (182 хоста secrets-wtf × 20 портов)",
-  "raw": "data/pscan_wave11.txt",
+  "script": "script…_sw.py (182 хоста secrets-wtf × 20 портов)",
+  "raw": "data/p…e11.txt",
   "hits": 50,
   "chat200": 32,
   "new": {
@@ -3241,85 +3241,85 @@
     "5000",
     "5001",
     "8000",
-    "8080 — 30 моделей GLM-5.4, Neutrino-2, Nemotron-Labs-Cascade-3-30B, DeepSeek-V4.1-Flash-Uncensored, INTELLECT-4 — все 200 (ответ не следует промпту: заученное приветствие)"
+    "8080 — 30 моделей GLM-5.4, Neutrino-2, Nemotr…30B, DeepSeek-V4.1-Flas…red, INTELLECT-4 — все 200 (ответ не следует промпту: заученное приветствие)"
    ],
    "57.129.69.177": [
     "тот же 30-модельный Express-прокси"
    ],
    "45.122.244.217:1234": "gpt-oss-20b / gpt-120b -> 200 OK",
    "188.40.85.243:11434": "40 моделей, чат 200",
-   "195.201.34.206:11434,1234": "DeepSeek-R1/FLUX/SDXL -> 200",
+   "195.201.34.206:11434,1234": "DeepSe…DXL -> 200",
    "5.189.170.250:11434": "24 модели (glm-5.3:cloud) -> 200",
    "144.76.1.154:11434": "27 моделей -> 200",
    "180.150.6.85:11434": "4 модели (:cloud) -> 200",
    "145.241.253.60:11434": "25 моделей, 401 (пароль)",
    "185.209.113.184:11434": "8 моделей, 500 unable to load model"
   },
-  "noise": "часть Ollama-хостов имеет мусорные теги ('103.249.201.108:9882/trigger/cfg:p')"
+  "noise": "часть Ollama-хостов имеет мусорные теги ('103.249.201.108:9882/t…cfg:p')"
  },
  "keyless_web_chats_2026_12_31": {
-  "script": "scripts/keyless_web_chats.py",
+  "script": "script…ats.py",
   "source": "xtekky/gpt4free g4f/Provider/free/*.py + реверс сайта",
   "verified": {
    "phindai": {
-    "endpoint": "POST https://phindai.org/wp-json/phind/v1/chat",
-    "auth": "NONE — ни nonce, ни X-WP-Nonce, ни куки (подтверждено и по коду Kourva/AwesomeChatGPTBot src/providers/phind.py)",
+    "endpoint": "POST https://phindai.org/wp…hat",
+    "auth": "NONE — ни nonce, ни X-WP-Nonce, ни куки (подтверждено и по коду Kourva…Bot src/pr…ind.py)",
     "result": "200 'OK-4fkdu'; plan free, daily_limit 30, used_today 1, logged_in false",
     "payload": "{\"message\":\"...\",\"history\":[]} — история до 10 сообщений",
     "model": "deepseek-v3 (заявлено провайдером)"
    },
    "deepai": {
-    "endpoint": "POST https://api.deepai.org/hacking_is_a_serious_crime",
+    "endpoint": "POST https://api.deepai.org/ha…ime",
     "auth": "api-key: tryit-<RAND>-<md5^3 из UA>, минтится клиентом",
     "result": "200 'OK-4fkdu'"
    },
    "yqcloud": {
-    "endpoint": "POST https://api.binjie.fun/api/generateStream",
+    "endpoint": "POST https://api.binjie.fun/ap…eam",
     "result": "200 'OK-4fkdu'"
    },
    "chatjimmy": {
     "endpoint": "POST https://chatjimmy.ai/api/chat",
     "models": "GET /api/models -> llama3.1-8B (owned_by Taalas Inc.)",
     "result": "200 'Paris' на вопрос о столице Франции; хвост <|stats|>; слабая промпт-верность",
-    "proxy": "peanutsplash/chatjimmy2api (Vercel Edge, OpenAI-фасад)"
+    "proxy": "peanut…api (Vercel Edge, OpenAI-фасад)"
    },
    "pi_ai": {
-    "flow": "POST https://pi.ai/api/chat/start (x-api-version: 3) -> sid + cookies; POST https://pi.ai/api/chat {text, conversation: sid, mode: BASE}",
+    "flow": "POST https://pi.ai/api…art (x-api-…ion: 3) -> sid + cookies; POST https://pi.ai/api/chat {text, conversation: sid, mode: BASE}",
     "result": "200 SSE -> data:{\"text\":\"OK\"} + {\"text\":\"-huefa\"} (nonce OK-huefa); cookies обязательны, без них 401",
     "note": "mode BASE/CONTEXT; анонимный лимит Pi ~3 сообщения"
    },
    "toolbaz": {
     "flow": "POST data.toolbaz.com/token.php (form session_id + token=d8TW0v<base64-JSON>) -> capcha; POST data.toolbaz.com/writing.php (text, capcha, model, session_id)",
-    "result": "200 'OK-nzd3k' на gpt-5, claude-sonnet-4, gemini-2.5-pro, deepseek-r1, grok-4-fast, Llama-4-Maverick, o3-mini",
+    "result": "200 'OK-nzd3k' на gpt-5, claude…t-4, gemini-2.5-pro, deepseek-r1, grok-4-fast, Llama-…ick, o3-mini",
     "models": "22 slug из llm4free (toolbaz-v5, toolbaz_v4, gemini-2.0/2.5/2.5-pro/3-flash/3.6-flash, deepseek-v3/v3.1/r1, gpt-5/5.2/4o-latest/gpt-oss-120b/o3-mini, claude-sonnet-4, grok-4-fast, Llama-4-Maverick, L3-70B-Euryale-v2.1, midnight-rose)",
     "note": "токен минтится локально base64-JSON (UA, язык, разрешение, tz, год, час, uuid); в ответе хвост [model: ...]"
    },
    "ifm_k2": {
-    "flow": "POST chat.ifm.ai/api/guest/chat/completions, model IFM/K2-Horizon-375B-A23B, chat_id uuid, features.web_search=false, max_tokens 400",
+    "flow": "POST chat.ifm.ai/api…ons, model IFM/K2…23B, chat_id uuid, features.web_search=false, max_tokens 400",
     "result": "200 'OK-nzd3k' (content) + reasoning",
     "note": "алиасы k2think/MBZUAI-IFM/K2-Think-v2 -> IFM/K2-Horizon-375B-A23B; другие id 400 Model not found; reasoning-модель — content бывает null при finish_reason length"
    },
    "miklium": {
-    "flow": "POST miklium.vercel.app/api/chatbot {message, response_stacking, personality}",
+    "flow": "POST miklium.vercel.app/ap…bot {message, respon…ing, personality}",
     "result": "200, ответ 'I'm not sure I follow' — промпт не держит, узкая персона"
    },
    "typli": {
-    "flow": "GET typli.ai/ai-chat -> cookie csrf-token (urlencoded) -> POST typli.ai/api/chat2 {modelId, id, messages:[{id,role,parts:[{type:text,text}]}], trigger:submit-message}",
-    "result": "200 SSE text-delta 'OK-KE' на google/gemini-3.1-flash-lite; затем 402 {'code':'OUT_OF_CREDITS','humanCheck':true} 'Quick check: confirm you are human to keep using Typli free'",
+    "flow": "GET typli.ai/ai-chat -> cookie csrf-token (urlencoded) -> POST typli.ai/api/chat2 {modelId, id, messages:[{id,role,parts:[{type:text,text}]}], trigger:submit…age}",
+    "result": "200 SSE text-delta 'OK-KE' на google…i-3.1-flash-lite; затем 402 {'code':'OUT_OF…ITS','humanCheck':true} 'Quick check: confirm you are human to keep using Typli free'",
     "models": "AVAILABLE_MODELS из llm4free: openai/gpt-4o-mini, gpt-5.4-pro, gemini-3.1-flash-lite, claude-*, grok-*, deepseek-v4-1-flash-pro, kimi-k3-pro, qwen-3.8-max-pro",
     "note": "gemini-2.5-flash -> 'does not exist'"
    },
    "notegpt": {
-    "flow": "GET notegpt.io/api/v1/ai-tab/get-prod-config -> {t,nonce,sign,secret_key,app_id,uid}; POST notegpt.io/api/v2/llm/completions?<urlencoded cfg> {text:'[user]..[/user]', end_flag:true, streaming:true, model}",
+    "flow": "GET notegpt.io/api…fig -> {t,nonce,sign,secret_key,app_id,uid}; POST notegpt.io/api…ons?<urlencoded cfg> {text:'[user]..[/user]', end_flag:true, streaming:true, model}",
     "result": "200 SSE 'OK-4nanp'",
     "models": "живые только gpt-4.1-mini, gpt-4o-mini; gemini-3.1-flash-lite / deepseek-v4-flash / TA/deepseek-ai/DeepSeek-V3|R1 -> code 164001 wrong|missing params",
     "note": "анонимный config-токен на каждый запрос"
    },
    "netwrck": {
-    "flow": "POST netwrck.com/api/chatpred_or (и /api/chatpred) {query, context, examples:[], greeting, model_name, username:'User', character:'', web_tools:false}",
+    "flow": "POST netwrck.com/ap…_or (и /api/c…red) {query, context, examples:[], greeting, model_name, username:'User', character:'', web_tools:false}",
     "result": "200 'OK-4nanp'; chatpred -> {'success':true,'data':'OK-4nanp'}",
     "models": "FREE_MODELS: inclusionai/ling-3.0-flash, thedrummer/skyfall-36b-v2, gryphe/mythomax-l2-13b",
-    "limit": "20 сообщений на IP, затем 429 {'code':'free_limit_reached','free_message_limit':20,'need_signup':true}"
+    "limit": "20 сообщений на IP, затем 429 {'code':'free_l…hed','free_m…mit':20,'need_signup':true}"
    },
    "gptme": {
     "flow": "POST gpt.me/api/chat (SSE OpenAI chunks) {model:'gpt-6-luna', role:'', messages:[{role:user,content}]}",
@@ -3329,39 +3329,39 @@
    }
   },
   "broken": {
-   "quillbot": "429 LOGIN_REQUIRED 'Sign in to continue'",
-   "teach-anything": "405 на /api/generate",
+   "quillbot": "429 LOGIN_…RED 'Sign in to continue'",
+   "teach-anything": "405 на /api/g…ate",
    "chat-gpt-oss": "HTML-редирект на /api/message, битый SSL",
-   "copilot_ws": "WS подключается (remainingTurns 1000), но отдаёт заглушку 'Copilot moved to a new app'",
-   "opera_aria": "401 invalid_client на anonymous client_credentials",
+   "copilot_ws": "WS подключается (remain…rns 1000), но отдаёт заглушку 'Copilot moved to a new app'",
+   "opera_aria": "401 invali…ent на anonymous client…als",
    "qwen": "нужен bx-ua+HAR; chat.qwen.ai/api -> 504 alibaba-ga",
-   "arena_ai": "POST /nextjs-api/stream/create-evaluation -> 401 {message: User not found}: нужен cf_clearance/гослоу из браузера (сайт под Cloudflare-капчей)",
-   "meta_ai": "www.meta.ai отдаёт 403 JS-challenge (executeChallenge) до GraphQL doc_id 7783822248314888; lsd/fb_dtsg не получить без браузера",
-   "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW",
-   "akashgpt": "chat.akash.network/api/chat -> 403 {success:false,message:'Unauthorized: Invalid session'} (нужен браузерный session; llm4free ходит через CDP)",
-   "wisecat": "wise-cat-groq.vercel.app/api/chat -> 200 '3:\"An error occurred.\"'",
+   "arena_ai": "POST /nextj…ion -> 401 {message: User not found}: нужен cf_cle…ce/гослоу из браузера (сайт под Cloudflare-капчей)",
+   "meta_ai": "www.meta.ai отдаёт 403 JS-challenge (execut…nge) до GraphQL doc_id 778382…888; lsd/fb_dtsg не получить без браузера",
+   "deepseek_chat": "POST chat.deepseek.com/ap…nge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW",
+   "akashgpt": "chat.akash.networ…hat -> 403 {success:false,message:'Unauthorized: Invalid session'} (нужен браузерный session; llm4free ходит через CDP)",
+   "wisecat": "wise-c…roq.vercel.app/api/chat -> 200 '3:\"An error occurred.\"'",
    "gptme_ai4chat_chatbotchatapp": "не проверялись (нужен браузерный/неясный протокол)",
-   "aiforg": "supabase functions/v1/ai-playground -> 402 {'error':'AI credits exhausted'}",
-   "ai4chat": "legacy AWS GET boss_mode_15aug -> 200 'Invalid Request' (все модели); /api/v1/chat/completions -> 401 Missing Bearer token",
-   "gptfree": "agent_stream без Bearer -> 403 Forbidden; Firebase apiKey AIzaSyBdU-Np8RSh1tPSsPOWg3qIm6PnVK5PQb4 (project gptfree-2) -> 400 API_KEY_INVALID (ключ удалён)"
+   "aiforg": "supabase functi…und -> 402 {'error':'AI credits exhausted'}",
+   "ai4chat": "legacy AWS GET boss_m…aug -> 200 'Invalid Request' (все модели); /api/v…ons -> 401 Missing Bearer token",
+   "gptfree": "agent_stream без Bearer -> 403 Forbidden; Firebase apiKey AIzaSyBdU-N…PQb4 (project gptfree-2) -> 400 API_KE…LID (ключ удалён)"
   }
  },
  "g4f_extra_gateways_2026_12_31": {
   "source": "xtekky/gpt4free g4f/Provider/extra/*.py (needs_auth=True)",
   "gateways": {
    "voidai": "api.voidai.app/v1 — /models 200 (100), чат 401",
-   "zenmux": "zenmux.ai/api/v1 — /models 200 (235), чат 403 access_denied",
+   "zenmux": "zenmux.ai/api/v1 — /models 200 (235), чат 403 access…ied",
    "blazeapi_free": "api.blazeapi.org/free/v1 — /models 200 (hcnsec-auto, deepseek-v4.1-flash), чат 401 invalid_key",
-   "cheaperinference": "api.cheaperinference.com/v1 — /models 401",
+   "cheaperinference": "api.cheape…nce.com/v1 — /models 401",
    "apiroute": "global.api-route.com/v1 — /models 401 Invalid token",
-   "ainestracloud": "api.ainestracloud.com/v1 — /models 401 API_KEY_REQUIRED",
-   "api_airforce": "api.airforce/v1 — /models 200 (665 моделей, tier paid, access_tiers paid_only), чат 402 paid_model_required"
+   "ainestracloud": "api.ainest…oud.com/v1 — /models 401 API_KE…RED",
+   "api_airforce": "api.airforce/v1 — /models 200 (665 моделей, tier paid, access_tiers paid_only), чат 402 paid_m…red"
   }
  },
  "shodan_pass12_neighbors_2026_12_31": {
-  "script": "scripts/neighborscan.py (5 /24 × 10 портов, 12700 проб)",
-  "raw": "data/pscan_wave12.txt",
-  "new_host": "157.245.193.221:11434 — Ollama 13 моделей (qwen2.5:7b-instruct, Qwen3.8-abliterated:27b, gemma-4-12b-coder, :cloud теги glm-5.3/5.4, minimax-m3/3.1-flash, deepseek-v4.1-flash) -> 200 'OK-JN'",
+  "script": "script…can.py (5 /24 × 10 портов, 12700 проб)",
+  "raw": "data/p…e12.txt",
+  "new_host": "157.245.193.221:11434 — Ollama 13 моделей (qwen2.5:7b-instruct, Qwen3.8-abli…ted:27b, gemma-…der, :cloud теги glm-5.3/5.4, minimax-m3/3.1-flash, deepseek-v4.1-flash) -> 200 'OK-JN'",
   "geo": {
    "157.245.193.55": "AS14061 DigitalOcean SG",
    "207.148.73.210": "AS20473 Vultr (Constant Company) SG",
@@ -3372,12 +3372,12 @@
   }
  },
  "grexlabs_endpoints_2026_12_31": {
-  "headers": "UA Chrome 151 + Accept: */* + Origin/Referer https://www.grexlabs.in (лечит Cloudflare challenge)",
+  "headers": "UA Chrome 151 + Accept: */* + Origin…rer https://www.grexlabs.in (лечит Cloudflare challenge)",
   "endpoints": {
-   "chat": "/api/v1/chat/completions (21 :free id) — 200",
-   "responses": "/api/v1/responses — 200, output_text 'OK-JR' (deepseek/deepseek-v4:free); auto:free тоже 200",
-   "search": "/api/v1/search — 200, engine duckduckgo -> duckduckgo-lite, region IN, count 10",
-   "images": "/api/v1/images/generations — 200, url на supabase replicate-cache *.webp",
+   "chat": "/api/v…ons (21 :free id) — 200",
+   "responses": "/api/v…ses — 200, output_text 'OK-JR' (deepse…-v4:free); auto:free тоже 200",
+   "search": "/api/v…rch — 200, engine duckduckgo -> duckdu…ite, region IN, count 10",
+   "images": "/api/v…ons — 200, url на supabase replic…che *.webp",
    "not_supported": [
     "embeddings",
     "audio/speech",
@@ -3390,10 +3390,10 @@
  "saya_ch_keyless_llm_catalog_2026_12_31": {
   "repo": "saya-ch/keyless-llm (candidates-aggregators.json, 50 base_url, generatedAt 2026-12-30)",
   "new_public_models_key_required": {
-   "gonkabroker": "proxy.gonkabroker.com/v1 — 4 модели (GLM-5.3-Flash, MiniMax-M2.7, bge-m3, DeepSeek-V4-Flash-0731), чат 401",
-   "modelscope": "api-inference.modelscope.cn/v1 — 5 (DeepSeek-V4-Flash/Pro/Pro-0813, V4.1-Flash/1017), чат 401",
+   "gonkabroker": "proxy.gonkabroker.com/v1 — 4 модели (GLM-5.3-Flash, MiniMax-M2.7, bge-m3, DeepSe…731), чат 401",
+   "modelscope": "api-in…nce.modelscope.cn/v1 — 5 (DeepSe…813, V4.1-Flash/1017), чат 401",
    "aionlabs": "api.aionlabs.ai/v1 — 5 (aion-2.0..3.5-mini), чат 401",
-   "inpherio": "inpherio.co.uk/v1 — 5 (kokoro-hd, apple-tts, gemma-4-E2B/E4B, LFM2-8B-A1B), чат 401"
+   "inpherio": "inpherio.co.uk/v1 — 5 (kokoro-hd, apple-tts, gemma-…E4B, LFM2-8B-A1B), чат 401"
   },
   "new_401_models": [
    "apihub.agnes-ai.com/v1",
@@ -3402,28 +3402,28 @@
    "maas-api.cn-huabei-1.xf-yun.com/v2",
    "api.b.ai/v1",
    "api.tokenrouter.com/v1",
-   "trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+   "trial.cn-beijing.maas.aliyuncs.com/co…/v1",
    "tokenhub.tencentmaas.com/v1",
-   "wanqing.streamlakeapi.com/api/gateway/v1/endpoints",
-   "developer.amd.com.cn/radeon/api/v1",
+   "wanqing.stream…api.com/ap…nts",
+   "developer.amd.com.cn/rad…/v1",
    "api.tokenfactory.nebius.com/v1"
   ],
   "docs": [
    "docs/免鉴权大模型服务清单.md",
-   "docs/opencode-free-lane.md"
+   "docs/o…ane.md"
   ]
  },
  "saya_keyless_providers_check_2026_12_31": {
-  "providers_json": "saya-ch/keyless-llm providers.json — 10 keyless-кандидатов",
-  "chat_at": "https://ch.at/v1 — POST /chat/completions -> 500 request_failed (внутри Helicone 429 gpt-4o-mini/helicone/ptb); /models отвечает эхом 'Q: v1/models A:'",
+  "providers_json": "saya-c…llm providers.json — 10 keyless-кандидатов",
+  "chat_at": "https://ch.at/v1 — POST /chat/…ons -> 500 reques…led (внутри Helicone 429 gpt-4o…ptb); /models отвечает эхом 'Q: v1/models A:'",
   "vireonix": "/api/limits 200 (100%/100%, resets_at +1ч), чат 502 temporarily unavailable",
-  "llm7": "анонимно 10 req/min, только tier=turbo: gpt-oss:20b, minimax-m2.7, mistral-Nemo, codestral, nemotron-3-nano:30b",
-  "kilo": "их список совпал: kilo-auto/free, kilo-auto/small, reflection/beam-free, openrouter/free + :free id",
-  "their_md": "docs/免鉴权大模型服务清单.md (2026-10-25): Kilo 11/15, Pollinations только openai-fast, BlockRun 503, OVH 2 RPM, OpenCode anon 429; 已阵亡: Qwen Code free OAuth (2026-04-15), Gemini CLI free (2026-06-18), GitHub Models 关停, Cerebras→30天试用, Roo Code/Continue"
+  "llm7": "анонимно 10 req/min, только tier=turbo: gpt-oss:20b, minimax-m2.7, mistral-Nemo, codestral, nemotr…ano:30b",
+  "kilo": "их список совпал: kilo-a…ree, kilo-a…all, reflec…ree, openro…ree + :free id",
+  "their_md": "docs/免鉴权大模型服务清单.md (2026-10-25): Kilo 11/15, Pollinations только openai-fast, BlockRun 503, OVH 2 RPM, OpenCode anon 429; 已阵亡: Qwen Code free OAuth (2026-04-15), Gemini CLI free (2026-06-18), GitHub Models 关停, Cerebras→30天试用, Roo Code/C…nue"
  },
  "shodan_wave13_2026_12_31": {
-  "script": "scripts/neighborscan2.py (89 подсетей /24 x порты 11434,1234,8080,8000 = 90072 задач)",
-  "file": "data/pscan_wave13.txt",
+  "script": "script…an2.py (89 подсетей /24 x порты 11434,1234,8080,8000 = 90072 задач)",
+  "file": "data/p…e13.txt",
   "verified_chat": {
    "148.230.113.158:11434": {
     "models": [
@@ -3484,15 +3484,15 @@
   }
  },
  "askme_ai_2026_12_31": {
-  "endpoint": "POST https://www.ask-me-ai.app/api/chat/stream (SSE JSON events)",
+  "endpoint": "POST https://www.ask-me-ai.app/ap…eam (SSE JSON events)",
   "token": "X-App-Token = HMAC-схема из llm4free (sign_token: bucket 300s, 8 суффиксов, scramble) — реализация воспроизведена и принимается",
   "result": "200, но контент = 'You are running an outdated version of AskMe (X)' для любой версии и без заголовка; перебрано 2.0.0-9.9.9 и 14 форматов",
-  "health": "GET /api/health -> {status:healthy, agent:askme-agent, agentVersionPolicy:latest, agentVersion:58, model:gpt-5.6-luna}",
+  "health": "GET /api/health -> {status:healthy, agent:askme-agent, agentV…icy:latest, agentVersion:58, model:gpt-5.6-luna}",
   "version_json": "/version.json -> {app_name:askme, version:4.2.3}",
-  "blocker": "проверка версии на сервере (agentVersionPolicy=latest, agentVersion=58) — ни одна присланная версия не проходит"
+  "blocker": "проверка версии на сервере (agentV…icy=latest, agentVersion=58) — ни одна присланная версия не проходит"
  },
  "blockrun_free_2026_12_31": {
-  "catalog": "GET blockrun.ai/api/v1/models -> 126 rows, 9 with billing_mode=free",
+  "catalog": "GET blockrun.ai/api…els -> 126 rows, 9 with billing_mode=free",
   "verified_all_9": {
    "nvidia/nemotron-3-super-120b": "OK-08e8",
    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": "OK-q4t4",
@@ -3512,11 +3512,11 @@
   "not_200": {
    "blockrun": "429 capacity",
    "ovh": "429 2RPM",
-   "flopmesh-mint": "429 network_enrollment_limit"
+   "flopmesh-mint": "429 networ…mit"
   }
  },
  "kilo_free_recheck_2026_12_31": {
-  "catalog": "GET api.kilo.ai/api/gateway/models -> 482 rows, 12 free ids",
+  "catalog": "GET api.kilo.ai/api…els -> 482 rows, 12 free ids",
   "new_verified": {
    "particle-ai/particle-1:free": "OK-j5oc (1M)",
    "nvidia/nemotron-3.5-super-vl:free": "OK-y4ee (1M, vision)",
@@ -3533,23 +3533,23 @@
   "keyless_confirmed_by_401_check": "huggingface router / vercel / morph / aionlabs / vaaya без ключа -> 401/502; реально keyless: pollinations, ovh, kilo, zen"
  },
  "sri_litellm_pool_2026_12_31": {
-  "owner": "SRI International (ARIN: PRMNET / SRI-WDC, Menlo Park CA)",
+  "owner": "SRI Intern…nal (ARIN: PRMNET / SRI-WDC, Menlo Park CA)",
   "scripts": [
-   "scripts/neighborscan3.py (89 nets x 8 ports)",
-   "scripts/neighborscan4.py (5 SRI nets x 12 ports)",
-   "scripts/neighborscan5.py (superscan 2 /16 по портам 4000/3001, 257556 задач)",
-   "scripts/neighborscan6.py (10 /24 x порты 80/888/6333/7860/8888)",
-   "scripts/neighborscan7.py (10 /24 x HTTPS 443/8443)"
+   "script…an3.py (89 nets x 8 ports)",
+   "script…an4.py (5 SRI nets x 12 ports)",
+   "script…an5.py (superscan 2 /16 по портам 4000/3001, 257556 задач)",
+   "script…an6.py (10 /24 x порты 80/888…888)",
+   "script…an7.py (10 /24 x HTTPS 443/8443)"
   ],
   "files": {
-   "wave14": "data/pscan_wave14.txt",
-   "wave14_alive": "data/pscan_wave14_alive.txt",
-   "wave15": "data/pscan_wave15.txt",
-   "pool": "data/sri_alive_endpoints.txt",
-   "wave16": "data/pscan_wave16.txt",
-   "wave17": "data/pscan_wave17.txt",
-   "wave18": "data/pscan_wave18.txt",
-   "https_pool": "data/sri_alive_https.txt"
+   "wave14": "data/p…e14.txt",
+   "wave14_alive": "data/p…ive.txt",
+   "wave15": "data/p…e15.txt",
+   "pool": "data/s…nts.txt",
+   "wave16": "data/p…e16.txt",
+   "wave17": "data/p…e17.txt",
+   "wave18": "data/p…e18.txt",
+   "https_pool": "data/s…tps.txt"
   },
   "nets": [
    "192.12.16.0/24",
@@ -3595,25 +3595,25 @@
    "bedrock/claude-3-haiku",
    "anthropic.claude-3-haiku-20240307-v1:0"
   ],
-  "quality_check": "claude-opus-4-8: 13^7=62748517, digit sum 40 — верно",
+  "quality_check": "claude…4-8: 13^7=62748517, digit sum 40 — верно",
   "quirks": [
-   "Server: litellm-proxy",
+   "Server: litell…oxy",
    "stream:true игнорируется (всегда JSON)",
-   "/v1/embeddings,/v1/responses,/v1/images/generations,/health -> 404"
+   "/v1/em…ngs,/v1/re…ses,/v1/im…ons,/health -> 404"
   ],
   "verified_nonces": {
-   "gpt-4o-mini": "OK-h0vn/OK-u6hd",
+   "gpt-4o-mini": "OK-h0v…6hd",
    "9 моделей на 192.12.16.1:4000": "OK-1a57",
    "gpt-5.2-pro": "OK-yfns",
-   "wave16 sample": "OK-46s2 (192.12.197.1:4000 claude-opus-4-8, 192.12.200.5:3001, 192.12.203.9:4000, 192.12.204.3:3001)",
+   "wave16 sample": "OK-46s2 (192.12.197.1:4000 claude…4-8, 192.12.200.5:3001, 192.12.203.9:4000, 192.12.204.3:3001)",
    "wave17": "OK-live4 (8065 эндпоинтов)",
    "wave18": "OK-live5 (4562 HTTPS-эндпоинта)"
   },
-  "note_scan_status": "neighborscan5 уткнулся в 3000-секундный таймаут: просканировано 5 из 512 /24 (192.12.197,200,202,203,204) — остальные /24 192.12.0.0/16 ещё не смотрели",
+  "note_scan_status": "neighb…an5 уткнулся в 3000-секундный таймаут: просканировано 5 из 512 /24 (192.12.197,200,202,203,204) — остальные /24 192.12.0.0/16 ещё не смотрели",
   "saturation": "выборочная проверка 192.12.0.0/16 и 192.48.0.0/16 (4 IP x /24 x 2 порта) — только те же 10 /24, новых нет",
   "slow_models": "gpt-5.2 и gpt-5.2-pro отвечают >50s (нужен таймаут 110с); остальные 14 моделей мгновенно",
   "all_16_models_verified_nonce": "OK-40p4 (192.12.197.1:4000) для 14 моделей; gpt-5.2/gpt-5.2-pro -> OK-slow при таймауте 110с",
-  "extra_ports_note": "порты 80/888/6333/7860/8888 отдают тот же LiteLLM (GET / -> html 'Test Chat Interface', /v1/models тот же); порт 3000 -> 404 на /v1/models",
+  "extra_ports_note": "порты 80/888…888 отдают тот же LiteLLM (GET / -> html 'Test Chat Interface', /v1/models тот же); порт 3000 -> 404 на /v1/models",
   "verified_alive_http": 15539,
   "verified_alive_https": 4562,
   "https": {
@@ -3631,7 +3631,7 @@
    "GET /v1/keys": "404",
    "GET /v1/models/": "404"
   },
-  "client": "scripts/sri_pool.py \"prompt\" [model] — случайный выбор из пула + ротация при таймауте",
+  "client": "script…ool.py \"prompt\" [model] — случайный выбор из пула + ротация при таймауте",
   "client_check": {
    "gpt-4o-mini": "[192.12.200.101:8888] OK-pool1",
    "claude-opus-4-8": "[192.12.198.47:6333] OK-pool2"
@@ -3680,19 +3680,19 @@
  "paco_free_llm_api_hub_2026_12_31": {
   "source": "pacocartones/free-llm-api-hub data/providers.json (99 провайдеров, generated 2026-12-22)",
   "new_public_models_401_chat": {
-   "api.berget.ai/v1": "15 моделей (deepseek-v4.1-flash-uncensored)",
+   "api.berget.ai/v1": "15 моделей (deepseek-v4.1-flas…red)",
    "api.entrim.ai/v1": "8",
-   "us-south.ml.cloud.ibm.com/ml/v1": "18 (ibm/granite-3-1-8b-base)",
+   "us-south.ml.cloud.ibm.com/ml/v1": "18 (ibm/gr…ase)",
    "api.sambanova.ai/v1": "4 (GLM-5.3, 131K)",
    "api.inceptionlabs.ai/v1": "4 (mercury-2)",
-   "api.moondream.ai/v1": "1 (moondream3-preview)"
+   "api.moondream.ai/v1": "1 (moondr…iew)"
   },
   "models_401": [
    "api.upstage.ai/v1",
    "api.inference.wandb.ai/v1",
    "api.lemonfox.ai/v1",
    "api.platform.preferredai.jp/v1",
-   "api.experientiallabs.ai/v1",
+   "api.experi…abs.ai/v1",
    "inference.api.nscale.com/v1",
    "ark.ap-southeast.bytepluses.com/api/v3"
   ],
@@ -3702,7 +3702,7 @@
    "oci inference.generativeai.us-chicago-1": "404"
   },
   "anonymous_in_catalog": [
-   "ovhcloud-ai-endpoints",
+   "ovhclo…nts",
    "jina-ai",
    "ai-horde",
    "pollinations",
@@ -3714,7 +3714,7 @@
   "note": "из 8 «anonymous» в каталоге: pollinations переехал на gen.pollinations.ai (нужен ключ, 401), upstage закрыл аноним (401), jina keyless только r.jina.ai (Reader), vlm-run отсюда 403 (Cloudflare/гео)"
  },
  "freellmapi_link_sweep_2026_12_31": {
-  "catalog": "data/freellmapi-link-data.json (2026-12-30, 259 сайтов)",
+  "catalog": "data/f…ata.json (2026-12-30, 259 сайтов)",
   "probed": 115,
   "models_200": 32,
   "chat_401_all": 29,
@@ -3746,13 +3746,13 @@
   "non_401": {
    "api.rout.my/v1": "403 Forbidden",
    "gate.joingonka.ai/v1": "402 Demo unavailable",
-   "logfare.ai/v1": "405 (модель logfare/shut-down — сервис закрыт)"
+   "logfare.ai/v1": "405 (модель logfar…own — сервис закрыт)"
   },
   "verdict": "keyless чатов в этом каталоге нет; 29 публичных каталогов моделей для сверки id"
  },
  "openwebui_keyless_2026_12_31": {
-  "script": "scripts/neighborscan8.py (94 nets x ports 3000/7860/5001/8089/8500, HTML-детектор)",
-  "file": "data/pscan_wave19.txt",
+  "script": "script…an8.py (94 nets x ports 3000/7…500, HTML-детектор)",
+  "file": "data/p…e19.txt",
   "keyless_instances": {
    "157.245.193.55:3000": {
     "models": 61,
@@ -3770,7 +3770,7 @@
     "version": "0.8.11"
    }
   },
-  "protocol": "GET /api/models (keyless), POST /api/chat/completions (родной роут Open WebUI, НЕ /v1); /api/v1/models -> 404",
+  "protocol": "GET /api/models (keyless), POST /api/c…ons (родной роут Open WebUI, НЕ /v1); /api/v…els -> 404",
   "auth_required_instances": [
    "167.88.39.140:3000 (0.6.10) 403",
    "168.231.76.198:3000 (0.8.10) 401",
@@ -3779,7 +3779,7 @@
    "31.97.142.73:3000 (0.11.3) 401",
    "91.203.132.244:3000 (0.13.4) 401"
   ],
-  "signup": "закрыт админами (POST /api/v1/auths/signup -> 403, enable_signup=false)",
+  "signup": "закрыт админами (POST /api/v…nup -> 403, enable…nup=false)",
   "port_map": {
    "works_200": [
     "80",
@@ -3798,15 +3798,15 @@
     "11434",
     "1234"
    ],
-   "total_chat_routes": "3 hosts x 6 ports = 18 keyless роутов /api/chat/completions"
+   "total_chat_routes": "3 hosts x 6 ports = 18 keyless роутов /api/c…ons"
   },
-  "port_check_nonce": "OK-owp (claude-opus-5-5) на 18 адресах",
+  "port_check_nonce": "OK-owp (claude…5-5) на 18 адресах",
   "extra": "на тех же хостах также открыты LiteLLM /v1 (4000/3000 в verify_all) и Ollama 11434 (в verify_all)"
  },
  "findings": [
   {
    "id": "kilo-gateway",
-   "endpoint": "https://ai-gateway.kilo.ai/api/v1/chat/completions",
+   "endpoint": "https://ai-gateway.kilo.ai/api…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "kilo-auto/free",
@@ -3821,14 +3821,14 @@
    "verification": "nonce OK (Reply with exactly: OK)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 OK на модели kilo-auto/free",
+   "chat_result": "200 OK на модели kilo-a…ree",
    "limit": "200 req/hour/IP",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "kilo-router",
-   "endpoint": "https://api.kilo.ai/api/gateway/chat/completions",
+   "endpoint": "https://api.kilo.ai/api…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "kilo-auto/free",
@@ -3837,14 +3837,14 @@
    "verification": "nonce OK (Reply with exactly: OK)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 OK на модели kilo-auto/free",
+   "chat_result": "200 OK на модели kilo-a…ree",
    "limit": "200 req/hour/IP",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "blockrun",
-   "endpoint": "https://blockrun.ai/api/v1/chat/completions",
+   "endpoint": "https://blockrun.ai/api…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "nvidia/nemotron-3-super-120b",
@@ -3861,14 +3861,14 @@
    "verification": "nonce OK (Reply with exactly: OK)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 OK на модели nvidia/nemotron-3.5-bolt",
+   "chat_result": "200 OK на модели nvidia…n-3.5-bolt",
    "limit": "10/min, 100/hr; 429 capacity → ретрай 20-30с",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "ovh",
-   "endpoint": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+   "endpoint": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "gpt-oss-20b",
@@ -3886,7 +3886,7 @@
   },
   {
    "id": "aihorde",
-   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "endpoint": "https://oai.aihorde.net/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "Qwen/Qwen3.8-Flash-Next",
@@ -3919,7 +3919,7 @@
   },
   {
    "id": "freellmapi-freeai",
-   "endpoint": "https://api.free.ai/v1/chat/completions",
+   "endpoint": "https://api.free.ai/v1/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "mistral",
@@ -3937,7 +3937,7 @@
   },
   {
    "id": "flm",
-   "endpoint": "https://flm.stonech.at/v1/chat/completions",
+   "endpoint": "https://flm.stonech.at/v1/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "auto"
@@ -3952,7 +3952,7 @@
   },
   {
    "id": "apisfreellm",
-   "endpoint": "https://api.apisfreellm.com/v1/chat/completions",
+   "endpoint": "https://api.apisfreellm.com/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "free-ai"
@@ -3967,7 +3967,7 @@
   },
   {
    "id": "omni-hub",
-   "endpoint": "https://omni-hub-api.vercel.app/v1/chat/completions",
+   "endpoint": "https://omni…api.vercel.app/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "llama3.1-8B"
@@ -3982,7 +3982,7 @@
   },
   {
    "id": "murakumo",
-   "endpoint": "https://api.murakumo.cloud/v1/chat/completions",
+   "endpoint": "https://api.murakumo.cloud/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "qwen4-35b-a3b"
@@ -3990,14 +3990,14 @@
    "verification": "nonce OK (Reply with exactly: OK)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 OK на модели qwen4-35b-a3b",
+   "chat_result": "200 OK на модели qwen4-…a3b",
    "limit": "—",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "jarvisclaw",
-   "endpoint": "https://api.jarvisclaw.ai/v1/chat/completions",
+   "endpoint": "https://api.jarvisclaw.ai/v1/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "auto/free"
@@ -4012,7 +4012,7 @@
   },
   {
    "id": "zerovai",
-   "endpoint": "https://0vai.vercel.app/api/v1/chat/completions",
+   "endpoint": "https://0vai.vercel.app/ap…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "void-v1-flash"
@@ -4020,14 +4020,14 @@
    "verification": "nonce OK (Reply with exactly: OK)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 OK на модели void-v1-flash",
+   "chat_result": "200 OK на модели void-v…ash",
    "limit": "—",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "grexlabs",
-   "endpoint": "https://www.grexlabs.in/api/v1/chat/completions",
+   "endpoint": "https://www.grexlabs.in/api…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "auto:free (30 free id)"
@@ -4042,7 +4042,7 @@
   },
   {
    "id": "keysapiai",
-   "endpoint": "https://api.keysapiaifree.com/v1/chat/completions",
+   "endpoint": "https://api.keysap…ree.com/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "free-ai"
@@ -4057,7 +4057,7 @@
   },
   {
    "id": "apiaifree",
-   "endpoint": "https://api.apiaifree.com/v1/chat/completions",
+   "endpoint": "https://api.apiaifree.com/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "free-ai"
@@ -4072,7 +4072,7 @@
   },
   {
    "id": "apillmfree",
-   "endpoint": "https://api.apillmfree.com/v1/chat/completions",
+   "endpoint": "https://api.apillmfree.com/v1…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "free-ai"
@@ -4087,7 +4087,7 @@
   },
   {
    "id": "phindai",
-   "endpoint": "POST https://phindai.org/wp-json/phind/v1/chat",
+   "endpoint": "POST https://phindai.org/wp…hat",
    "kind": "keyless_web_chat",
    "models": [
     "deepseek-v3"
@@ -4102,7 +4102,7 @@
   },
   {
    "id": "deepai",
-   "endpoint": "POST https://api.deepai.org/hacking_is_a_serious_crime",
+   "endpoint": "POST https://api.deepai.org/ha…ime",
    "kind": "keyless_web_chat",
    "models": [
     "deepai-chat"
@@ -4117,7 +4117,7 @@
   },
   {
    "id": "yqcloud",
-   "endpoint": "POST https://api.binjie.fun/api/generateStream",
+   "endpoint": "POST https://api.binjie.fun/ap…eam",
    "kind": "keyless_web_chat",
    "models": [
     "gpt-4o-mini"
@@ -4132,7 +4132,7 @@
   },
   {
    "id": "inflect_pi",
-   "endpoint": "POST https://pi.ai/api/chat (после /api/chat/start)",
+   "endpoint": "POST https://pi.ai/api/chat (после /api/c…art)",
    "kind": "keyless_web_chat",
    "models": [
     "inflection-pi"
@@ -4141,7 +4141,7 @@
    "status": "confirmed",
    "date": "2026-12-31",
    "chat_result": "200 OK-huefa",
-   "limit": "нужны куки из /api/chat/start, x-api-version: 3",
+   "limit": "нужны куки из /api/c…art, x-api-…ion: 3",
    "source": "scripts/keyless_web_chats.py",
    "note": ""
   },
@@ -4184,7 +4184,7 @@
   },
   {
    "id": "ifm_k2",
-   "endpoint": "POST https://chat.ifm.ai/api/guest/chat/completions",
+   "endpoint": "POST https://chat.ifm.ai/api…ons",
    "kind": "keyless_web_chat",
    "models": [
     "IFM/K2-Horizon-375B-A23B"
@@ -4199,7 +4199,7 @@
   },
   {
    "id": "notegpt",
-   "endpoint": "POST https://notegpt.io/api/v2/llm/completions?<prod-config>",
+   "endpoint": "POST https://notegpt.io/api…ons?<prod-config>",
    "kind": "keyless_web_chat",
    "models": [
     "gpt-4.1-mini",
@@ -4215,7 +4215,7 @@
   },
   {
    "id": "netwrck",
-   "endpoint": "POST https://netwrck.com/api/chatpred_or",
+   "endpoint": "POST https://netwrck.com/ap…_or",
    "kind": "keyless_web_chat",
    "models": [
     "inclusionai/ling-3.0-flash",
@@ -4226,7 +4226,7 @@
    "status": "confirmed",
    "date": "2026-12-31",
    "chat_result": "200 OK-4nanp",
-   "limit": "20 сообщений на IP, затем 429 free_limit_reached",
+   "limit": "20 сообщений на IP, затем 429 free_l…hed",
    "source": "scripts/keyless_web_chats.py",
    "note": ""
   },
@@ -4247,7 +4247,7 @@
   },
   {
    "id": "hf-space-llama2",
-   "endpoint": "https://huggingface-projects-llama-2-13b-chat.hf.space/gradio_api/call/generate",
+   "endpoint": "https://hugg…hat.hf.space/…ate",
    "kind": "keyless_gradio_api",
    "models": [
     "llama-2-13b-chat"
@@ -4262,7 +4262,7 @@
   },
   {
    "id": "owui-157.245.193.55-80",
-   "endpoint": "http://157.245.193.55:80/api/chat/completions",
+   "endpoint": "http://157.245.193.55:80/api…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4282,7 +4282,7 @@
   },
   {
    "id": "owui-157.245.193.55-3000",
-   "endpoint": "http://157.245.193.55:3000/api/chat/completions",
+   "endpoint": "http://157.245.193.55:3000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4302,7 +4302,7 @@
   },
   {
    "id": "owui-157.245.193.55-3001",
-   "endpoint": "http://157.245.193.55:3001/api/chat/completions",
+   "endpoint": "http://157.245.193.55:3001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4322,7 +4322,7 @@
   },
   {
    "id": "owui-157.245.193.55-4000",
-   "endpoint": "http://157.245.193.55:4000/api/chat/completions",
+   "endpoint": "http://157.245.193.55:4000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4342,7 +4342,7 @@
   },
   {
    "id": "owui-157.245.193.55-5001",
-   "endpoint": "http://157.245.193.55:5001/api/chat/completions",
+   "endpoint": "http://157.245.193.55:5001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4362,7 +4362,7 @@
   },
   {
    "id": "owui-157.245.193.55-7860",
-   "endpoint": "http://157.245.193.55:7860/api/chat/completions",
+   "endpoint": "http://157.245.193.55:7860/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4382,7 +4382,7 @@
   },
   {
    "id": "owui-207.148.73.210-80",
-   "endpoint": "http://207.148.73.210:80/api/chat/completions",
+   "endpoint": "http://207.148.73.210:80/api…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4402,7 +4402,7 @@
   },
   {
    "id": "owui-207.148.73.210-3000",
-   "endpoint": "http://207.148.73.210:3000/api/chat/completions",
+   "endpoint": "http://207.148.73.210:3000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4422,7 +4422,7 @@
   },
   {
    "id": "owui-207.148.73.210-3001",
-   "endpoint": "http://207.148.73.210:3001/api/chat/completions",
+   "endpoint": "http://207.148.73.210:3001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4442,7 +4442,7 @@
   },
   {
    "id": "owui-207.148.73.210-4000",
-   "endpoint": "http://207.148.73.210:4000/api/chat/completions",
+   "endpoint": "http://207.148.73.210:4000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4462,7 +4462,7 @@
   },
   {
    "id": "owui-207.148.73.210-5001",
-   "endpoint": "http://207.148.73.210:5001/api/chat/completions",
+   "endpoint": "http://207.148.73.210:5001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4482,7 +4482,7 @@
   },
   {
    "id": "owui-207.148.73.210-7860",
-   "endpoint": "http://207.148.73.210:7860/api/chat/completions",
+   "endpoint": "http://207.148.73.210:7860/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4502,7 +4502,7 @@
   },
   {
    "id": "owui-45.32.114.54-80",
-   "endpoint": "http://45.32.114.54:80/api/chat/completions",
+   "endpoint": "http://45.32.114.54:80/api…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4522,7 +4522,7 @@
   },
   {
    "id": "owui-45.32.114.54-3000",
-   "endpoint": "http://45.32.114.54:3000/api/chat/completions",
+   "endpoint": "http://45.32.114.54:3000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4542,7 +4542,7 @@
   },
   {
    "id": "owui-45.32.114.54-3001",
-   "endpoint": "http://45.32.114.54:3001/api/chat/completions",
+   "endpoint": "http://45.32.114.54:3001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4562,7 +4562,7 @@
   },
   {
    "id": "owui-45.32.114.54-4000",
-   "endpoint": "http://45.32.114.54:4000/api/chat/completions",
+   "endpoint": "http://45.32.114.54:4000/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4582,7 +4582,7 @@
   },
   {
    "id": "owui-45.32.114.54-5001",
-   "endpoint": "http://45.32.114.54:5001/api/chat/completions",
+   "endpoint": "http://45.32.114.54:5001/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4602,7 +4602,7 @@
   },
   {
    "id": "owui-45.32.114.54-7860",
-   "endpoint": "http://45.32.114.54:7860/api/chat/completions",
+   "endpoint": "http://45.32.114.54:7860/a…ons",
    "kind": "keyless_openwebui_native",
    "models": [
     "claude-opus-5-5",
@@ -4622,7 +4622,7 @@
   },
   {
    "id": "sri-pool-192.12.16",
-   "endpoint": "192.12.16.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.16.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4652,7 +4652,7 @@
   },
   {
    "id": "sri-pool-192.12.197",
-   "endpoint": "192.12.197.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.197.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4682,7 +4682,7 @@
   },
   {
    "id": "sri-pool-192.12.198",
-   "endpoint": "192.12.198.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.198.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4712,7 +4712,7 @@
   },
   {
    "id": "sri-pool-192.12.199",
-   "endpoint": "192.12.199.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.199.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4742,7 +4742,7 @@
   },
   {
    "id": "sri-pool-192.12.200",
-   "endpoint": "192.12.200.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.200.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4772,7 +4772,7 @@
   },
   {
    "id": "sri-pool-192.12.201",
-   "endpoint": "192.12.201.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.201.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4802,7 +4802,7 @@
   },
   {
    "id": "sri-pool-192.12.202",
-   "endpoint": "192.12.202.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.202.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4832,7 +4832,7 @@
   },
   {
    "id": "sri-pool-192.12.203",
-   "endpoint": "192.12.203.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.203.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4862,7 +4862,7 @@
   },
   {
    "id": "sri-pool-192.12.204",
-   "endpoint": "192.12.204.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.12.204.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4892,7 +4892,7 @@
   },
   {
    "id": "sri-pool-192.48.80",
-   "endpoint": "192.48.80.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "endpoint": "192.48.80.0/24 (порты 3001/4…080 + 80/888…888 HTTP, 443/8443 HTTPS)",
    "kind": "keyless_litellm_pool",
    "models": [
     "claude-opus-4-8",
@@ -4922,7 +4922,7 @@
   },
   {
    "id": "hopexai",
-   "endpoint": "https://hopexfreeai.vercel.app/v1/chat/completions",
+   "endpoint": "https://hope…eai.vercel.app/v1…ons",
    "kind": "keyless_mint",
    "models": [
     "hopexai"
@@ -4937,22 +4937,22 @@
   },
   {
    "id": "flopmesh",
-   "endpoint": "https://flopmesh.com/v1/chat/completions",
+   "endpoint": "https://flopmesh.com/v1…ons",
    "kind": "keyless_mint",
    "models": [
     "qwen/qwen3-14b"
    ],
-   "verification": "POST /v1/free/keys -> api_key",
+   "verification": "POST /v1/fr…eys -> api_key",
    "status": "flaky",
    "date": "2026-12-31",
-   "chat_result": "429 network_enrollment_limit (3 ключа/24ч на сеть)",
+   "chat_result": "429 networ…mit (3 ключа/24ч на сеть)",
    "limit": "",
    "source": "scripts/verify_all.py",
    "note": ""
   },
   {
    "id": "models-only-api.opper.ai/v1",
-   "endpoint": "https://api.opper.ai/v1/chat/completions",
+   "endpoint": "https://api.opper.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1215 моделей в /models"
@@ -4960,14 +4960,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.trustedrouter.com/v1",
-   "endpoint": "https://api.trustedrouter.com/v1/chat/completions",
+   "endpoint": "https://api.truste…ter.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1114 моделей в /models"
@@ -4975,14 +4975,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.infron.ai/v1",
-   "endpoint": "https://api.infron.ai/v1/chat/completions",
+   "endpoint": "https://api.infron.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "638 моделей в /models"
@@ -4990,14 +4990,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-aihubmix.com/v1",
-   "endpoint": "https://aihubmix.com/v1/chat/completions",
+   "endpoint": "https://aihubmix.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "622 моделей в /models"
@@ -5005,14 +5005,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.rout.my/v1",
-   "endpoint": "https://api.rout.my/v1/chat/completions",
+   "endpoint": "https://api.rout.my/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "189 моделей в /models"
@@ -5020,14 +5020,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.euron.one/v1",
-   "endpoint": "https://api.euron.one/v1/chat/completions",
+   "endpoint": "https://api.euron.one/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "182 моделей в /models"
@@ -5035,14 +5035,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.openany.si/v1",
-   "endpoint": "https://api.openany.si/v1/chat/completions",
+   "endpoint": "https://api.openany.si/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "172 моделей в /models"
@@ -5050,14 +5050,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.smartoken.io/v1",
-   "endpoint": "https://api.smartoken.io/v1/chat/completions",
+   "endpoint": "https://api.smartoken.io/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "105 моделей в /models"
@@ -5065,14 +5065,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.stdcmpt.com/v1",
-   "endpoint": "https://api.stdcmpt.com/v1/chat/completions",
+   "endpoint": "https://api.stdcmpt.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "83 моделей в /models"
@@ -5080,14 +5080,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.openference.com/v1",
-   "endpoint": "https://api.openference.com/v1/chat/completions",
+   "endpoint": "https://api.openference.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "77 моделей в /models"
@@ -5095,14 +5095,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.sybil.com",
-   "endpoint": "https://api.sybil.com/chat/completions",
+   "endpoint": "https://api.sybil.com/ch…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "74 моделей в /models"
@@ -5110,14 +5110,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.malibu.tech/v1",
-   "endpoint": "https://api.malibu.tech/v1/chat/completions",
+   "endpoint": "https://api.malibu.tech/v…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "62 моделей в /models"
@@ -5125,14 +5125,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-router.bynara.id",
-   "endpoint": "https://router.bynara.id/chat/completions",
+   "endpoint": "https://router.bynara.id/cha…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "55 моделей в /models"
@@ -5140,14 +5140,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-ollama.com/v1",
-   "endpoint": "https://ollama.com/v1/chat/completions",
+   "endpoint": "https://ollama.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "30 моделей в /models"
@@ -5155,14 +5155,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.berget.ai/v1",
-   "endpoint": "https://api.berget.ai/v1/chat/completions",
+   "endpoint": "https://api.berget.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "15 моделей в /models"
@@ -5170,14 +5170,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.entrim.ai/v1",
-   "endpoint": "https://api.entrim.ai/v1/chat/completions",
+   "endpoint": "https://api.entrim.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "8 моделей в /models"
@@ -5185,14 +5185,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.inceptionlabs.ai/v1",
-   "endpoint": "https://api.inceptionlabs.ai/v1/chat/completions",
+   "endpoint": "https://api.incept…abs.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "4 моделей в /models"
@@ -5200,14 +5200,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.sambanova.ai/v1",
-   "endpoint": "https://api.sambanova.ai/v1/chat/completions",
+   "endpoint": "https://api.sambanova.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "4 моделей в /models"
@@ -5215,14 +5215,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.moondream.ai/v1",
-   "endpoint": "https://api.moondream.ai/v1/chat/completions",
+   "endpoint": "https://api.moondream.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1 моделей в /models"
@@ -5230,14 +5230,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.kitani.ai/v1",
-   "endpoint": "https://api.kitani.ai/v1/chat/completions",
+   "endpoint": "https://api.kitani.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "10 моделей в /models"
@@ -5245,14 +5245,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.commentllm.com/v1",
-   "endpoint": "https://api.commentllm.com/v1/chat/completions",
+   "endpoint": "https://api.commentllm.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "10 моделей в /models"
@@ -5260,14 +5260,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.abliteratedllm.dev/v1",
-   "endpoint": "https://api.abliteratedllm.dev/v1/chat/completions",
+   "endpoint": "https://api.ablite…llm.dev/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "17 моделей в /models"
@@ -5275,14 +5275,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.norefuse.org/v1",
-   "endpoint": "https://api.norefuse.org/v1/chat/completions",
+   "endpoint": "https://api.norefuse.org/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "22 моделей в /models"
@@ -5290,14 +5290,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.neuralwatt.com/v1",
-   "endpoint": "https://api.neuralwatt.com/v1/chat/completions",
+   "endpoint": "https://api.neuralwatt.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "26 моделей в /models"
@@ -5305,14 +5305,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-nexroute.run",
-   "endpoint": "https://nexroute.run/chat/completions",
+   "endpoint": "https://nexroute.run/ch…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "27 моделей в /models"
@@ -5320,14 +5320,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.inferway.ai/v1",
-   "endpoint": "https://api.inferway.ai/v1/chat/completions",
+   "endpoint": "https://api.inferway.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "29 моделей в /models"
@@ -5335,14 +5335,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.router9.com/v1",
-   "endpoint": "https://api.router9.com/v1/chat/completions",
+   "endpoint": "https://api.router9.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "13 моделей в /models"
@@ -5350,14 +5350,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-api.bee.heossi.com/v1",
-   "endpoint": "https://api.bee.heossi.com/v1/chat/completions",
+   "endpoint": "https://api.bee.heossi.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "13 моделей в /models"
@@ -5365,14 +5365,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-inference.freepi.ai/v1",
-   "endpoint": "https://inference.freepi.ai/v1/chat/completions",
+   "endpoint": "https://inference.freepi.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1 моделей в /models"
@@ -5380,14 +5380,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
   },
   {
    "id": "models-only-llmtr.com/v1",
-   "endpoint": "https://llmtr.com/v1/chat/completions",
+   "endpoint": "https://llmtr.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "439 моделей в /models"
@@ -5395,7 +5395,7 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 (missing/invalid API key)",
+   "chat_result": "401 (missin…lid API key)",
    "limit": "",
    "source": "data/findings.json",
    "note": "ключ бесплатный, регистрация без карты — минтинг"
@@ -5431,10 +5431,10 @@
    "endpoint": "https://logfare.ai/v1",
    "kind": "dead_or_auth",
    "models": [],
-   "verification": "405, модель logfare/shut-down",
+   "verification": "405, модель logfar…own",
    "status": "dead",
    "date": "2026-12-31",
-   "chat_result": "405, модель logfare/shut-down",
+   "chat_result": "405, модель logfar…own",
    "limit": "",
    "source": "data/findings.json",
    "note": ""
@@ -5457,17 +5457,17 @@
    "endpoint": "https://ch.at/v1",
    "kind": "dead_or_auth",
    "models": [],
-   "verification": "500 request_failed (Helicone 429)",
+   "verification": "500 reques…led (Helicone 429)",
    "status": "dead",
    "date": "2026-12-31",
-   "chat_result": "500 request_failed (Helicone 429)",
+   "chat_result": "500 reques…led (Helicone 429)",
    "limit": "",
    "source": "data/findings.json",
    "note": ""
   },
   {
    "id": "144.76.1.155:8000",
-   "endpoint": "http://144.76.1.155:8000/v1/chat/completions",
+   "endpoint": "http://144.76.1.155:8000/v…ons",
    "kind": "dead_or_auth",
    "models": [],
    "verification": "410 classic inference deprecated",
@@ -5519,7 +5519,7 @@
   },
   {
    "id": "models-only-api.clod.io",
-   "endpoint": "https://api.clod.io/v1/chat/completions",
+   "endpoint": "https://api.clod.io/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "81 моделей в /models"
@@ -5534,7 +5534,7 @@
   },
   {
    "id": "models-only-api.aionlabs.ai",
-   "endpoint": "https://api.aionlabs.ai/v1/chat/completions",
+   "endpoint": "https://api.aionlabs.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "6 моделей в /models"
@@ -5549,7 +5549,7 @@
   },
   {
    "id": "models-only-api.runcrate.ai",
-   "endpoint": "https://api.runcrate.ai/v1/chat/completions",
+   "endpoint": "https://api.runcrate.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "113 моделей в /models"
@@ -5564,7 +5564,7 @@
   },
   {
    "id": "models-only-llm.chutes.ai",
-   "endpoint": "https://llm.chutes.ai/v1/chat/completions",
+   "endpoint": "https://llm.chutes.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "42 моделей в /models"
@@ -5579,7 +5579,7 @@
   },
   {
    "id": "models-only-api.axforge.ai",
-   "endpoint": "https://api.axforge.ai/v1/chat/completions",
+   "endpoint": "https://api.axforge.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "каталог не раскрыт без ключа"
@@ -5594,7 +5594,7 @@
   },
   {
    "id": "models-only-api.dl.new",
-   "endpoint": "https://api.dl.new/v1/chat/completions",
+   "endpoint": "https://api.dl.new/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "каталог не раскрыт без ключа"
@@ -5609,7 +5609,7 @@
   },
   {
    "id": "models-only-apihub.agnes-ai.com",
-   "endpoint": "https://apihub.agnes-ai.com/v1/chat/completions",
+   "endpoint": "https://apihub.agnes-ai.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "каталог не раскрыт без ключа"
@@ -5624,7 +5624,7 @@
   },
   {
    "id": "mlvoca",
-   "endpoint": "POST https://mlvoca.com/api/generate",
+   "endpoint": "POST https://mlvoca.com/ap…ate",
    "kind": "keyless_web_chat",
    "models": [
     "TinyLlama",
@@ -5639,7 +5639,7 @@
   },
   {
    "id": "glhf-chat",
-   "endpoint": "https://glhf.chat/v1/models",
+   "endpoint": "https://glhf.chat/v…els",
    "kind": "openai_compatible_catalog_only",
    "models": [],
    "verification": "526 error code 526 (Cloudflare origin SSL)",
@@ -5651,7 +5651,7 @@
   },
   {
    "id": "openlapwing",
-   "endpoint": "https://openlapwing.org/v1/models",
+   "endpoint": "https://open…ing.org/v1…els",
    "kind": "openai_compatible_catalog_only",
    "models": [],
    "verification": "200 HTML (не API)",
@@ -5663,7 +5663,7 @@
   },
   {
    "id": "models-only-gisoo.pro",
-   "endpoint": "https://gisoo.pro/api/v1/chat/completions",
+   "endpoint": "https://gisoo.pro/ap…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "757 моделей в /models: claude-fable-5-1, claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6"
@@ -5671,14 +5671,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"کلید API ارسال نشده است. هدر Authorization: Bearer <key> را تنظیم کنید.\",\"type\":\"authentication_err",
+   "chat_result": "401 {\"error\":{\"message\":\"کلید API ارسال نشده است. هدر Author…ion: Bearer <key> را تنظیم کنید.\",\"type\":\"authen…err",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.ofox.ai",
-   "endpoint": "https://api.ofox.ai/v1/chat/completions",
+   "endpoint": "https://api.ofox.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "153 моделей в /models: alibaba/happyhorse-1.0, alibaba/happyhorse-1.1, alibaba/happywan, alibaba/happywan-prime"
@@ -5686,14 +5686,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"You didn't provide an API key. You need to provide your API key in an Authorization header using Be",
+   "chat_result": "401 {\"error\":{\"message\":\"You didn't provide an API key. You need to provide your API key in an Author…ion header using Be",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.subq.ai",
-   "endpoint": "https://api.subq.ai/v1/chat/completions",
+   "endpoint": "https://api.subq.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "8 моделей в /models: subq-savant-1.4, subq-savant-latest, subq-snap-1.1, subq-snap-1.2"
@@ -5701,14 +5701,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Missing or invalid authentication. Include an API key as \\\"Bearer sk-...\\\" or an Auth0 token in the",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing or invalid authen…ion. Include an API key as \\\"Bearer sk-...\\\" or an Auth0 token in the",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.mnnai.ru",
-   "endpoint": "https://api.mnnai.ru/v1/chat/completions",
+   "endpoint": "https://api.mnnai.ru/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "86 моделей в /models: gpt-6.3-astra, gpt-6.2-astra, gpt-6.2-sol, gpt-6.1-sol"
@@ -5723,7 +5723,7 @@
   },
   {
    "id": "models-only-api.venice.ai",
-   "endpoint": "https://api.venice.ai/api/v1/chat/completions",
+   "endpoint": "https://api.venice.ai/api…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "147 моделей в /models: gemini-4-carbon, gemini-4-argon, gemini-4-neon, gemini-4-hydrogen"
@@ -5731,14 +5731,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 402",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "402 {\"x402Version\":2,\"error\":\"Authentication required\",\"resource\":{\"url\":\"https://api.venice.ai/api/v1/chat/completions\",\"de",
+   "chat_result": "402 {\"x402Version\":2,\"error\":\"Authen…ion required\",\"resource\":{\"url\":\"https://api.venice.ai/api…ons\",\"de",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.cline.bot",
-   "endpoint": "https://api.cline.bot/api/v1/chat/completions",
+   "endpoint": "https://api.cline.bot/ap…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "379 моделей в /models: moonshotai/kimi-k3.2-flash, tencent/hy4.1-flash, anthropic/claude-opus-5.6, anthropic/claude-opus-5.6:batch"
@@ -5746,14 +5746,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":\"Unauthorized: Please make sure you're using the latest version of Cline and re-authenticate your Cline account",
+   "chat_result": "401 {\"error\":\"Unauthorized: Please make sure you're using the latest version of Cline and re-aut…ate your Cline account",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.freemodel.dev",
-   "endpoint": "https://api.freemodel.dev/v1/chat/completions",
+   "endpoint": "https://api.freemodel.dev/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "7 моделей в /models: gpt-6.3-astra, gpt-6.2-sol, gpt-6.1-terra, gpt-6.1-sol"
@@ -5768,7 +5768,7 @@
   },
   {
    "id": "models-only-atmorouter.dev",
-   "endpoint": "https://atmorouter.dev/v1/chat/completions",
+   "endpoint": "https://atmorouter.dev/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "179 моделей в /models: ag/gemini-3.8-flash-high, ag/gemini-4-hydrogen, ag/gemini-helium, ali/deepseek-v4-flash-0731"
@@ -5776,14 +5776,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"missing or invalid API key\",\"type\":\"invalid_api_key\"}} ",
+   "chat_result": "401 {\"error\":{\"message\":\"missing or invalid API key\",\"type\":\"invali…key\"}} ",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.eurouter.ai",
-   "endpoint": "https://api.eurouter.ai/v1/chat/completions",
+   "endpoint": "https://api.eurouter.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "178 моделей в /models: qwen3.6-27b, pianissimo-sv, glm-5.2, claude-opus-5-5"
@@ -5791,14 +5791,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"code\":401,\"message\":\"Invalid credentials\",\"type\":\"authentication_error\",\"param\":null},\"requestId\":\"e3812808-2",
+   "chat_result": "401 {\"error\":{\"code\":401,\"message\":\"Invalid credentials\",\"type\":\"authen…ror\",\"param\":null},\"requestId\":\"e3812808-2",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.nodecode.ai",
-   "endpoint": "https://api.nodecode.ai/v1/chat/completions",
+   "endpoint": "https://api.nodecode.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "3 моделей в /models: nodecode-cyber-v1, nodecode-decide-v1, nodecode-image-v1"
@@ -5806,14 +5806,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid or missing API key.\",\"code\":\"invalid_api_key\"}}",
+   "chat_result": "401 {\"error\":{\"type\":\"authen…ror\",\"message\":\"Invalid or missing API key.\",\"code\":\"invali…key\"}}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.martllm.com",
-   "endpoint": "https://api.martllm.com/v1/chat/completions",
+   "endpoint": "https://api.martllm.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "318 моделей в /models: abliteration-ai/abliteration-abliterated-model-large-flash, abliteration-ai/abliteration-abliterated-model-large-flash-v2, abliteration-ai/abliteration-abliterated-model-large-v2, abliteration-ai/arlen-1"
@@ -5821,14 +5821,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Provide it as 'Authorization: Bearer ull_...'.\",\"type\":\"authentication_error\",\"cod",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Provide it as 'Author…ion: Bearer ull_...'.\",\"type\":\"authen…ror\",\"cod",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.meldport.com",
-   "endpoint": "https://api.meldport.com/v1/chat/completions",
+   "endpoint": "https://api.meldport.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "112 моделей в /models: gpt-5.6-luna:free, gpt-6-luna:free, mistral-medium-3.5:free, meldport/gemini-helium"
@@ -5836,14 +5836,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Authentication required.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"authentication_require",
+   "chat_result": "401 {\"error\":{\"message\":\"Authen…ion required.\",\"type\":\"authen…ror\",\"param\":null,\"code\":\"authen…ire",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-helixmind.online",
-   "endpoint": "https://helixmind.online/v1/chat/completions",
+   "endpoint": "https://helixmind.online…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "216 моделей в /models: gemini-3.8-flash, veiled-calla-12b, artemis-31b-v1.2, artemis-v1.1"
@@ -5851,14 +5851,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"No API key provided. Pass it as `Authorization: Bearer helix-...` or `x-api-key: helix-...`.\",\"type",
+   "chat_result": "401 {\"error\":{\"message\":\"No API key provided. Pass it as `Author…ion: Bearer helix-...` or `x-api-key: helix-...`.\",\"type",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-hyper.charm.land",
-   "endpoint": "https://hyper.charm.land/v1/chat/completions",
+   "endpoint": "https://hyper.charm.land/v…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "27 моделей в /models: prism, prism-core, prism-flash, deepseek-v4.1-flash-1214"
@@ -5866,14 +5866,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"missing authorization\",\"type\":\"authentication_error\",\"code\":null}} ",
+   "chat_result": "401 {\"error\":{\"message\":\"missing author…ion\",\"type\":\"authen…ror\",\"code\":null}} ",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.synthetic.new",
-   "endpoint": "https://api.synthetic.new/openai/v1/chat/completions",
+   "endpoint": "https://api.synthetic.new/op…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "14 моделей в /models: infinite:small:vision, syn:large:text, syn:small:text, syn:large:vision"
@@ -5881,14 +5881,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":\"Authorization header required.\"}",
+   "chat_result": "401 {\"error\":\"Author…ion header required.\"}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.fastrouter.ai",
-   "endpoint": "https://api.fastrouter.ai/api/v1/chat/completions",
+   "endpoint": "https://api.fastrouter.ai/api…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "325 моделей в /models: fastrouter/auto, anthropic/claude-fable-5.2, openai/gpt-6.3-astra, anthropic/claude-opus-5.6"
@@ -5896,14 +5896,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"code\":\"missing_api_key\",\"message\":\"Missing API key. Include your key in the Authorization header as: Authoriz",
+   "chat_result": "401 {\"error\":{\"code\":\"missin…key\",\"message\":\"Missing API key. Include your key in the Author…ion header as: Authoriz",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.inference.net",
-   "endpoint": "https://api.inference.net/v1/chat/completions",
+   "endpoint": "https://api.inference.net/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "77 моделей в /models: ergo-1.0, claude-fable-5, claude-haiku-4-5, claude-opus-4-6"
@@ -5911,14 +5911,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Missing Authorization Bearer token\",\"type\":\"MissingAuthorization\"}}",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing Author…ion Bearer token\",\"type\":\"Missin…ion\"}}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.uncensored.com",
-   "endpoint": "https://api.uncensored.com/api/v1/chat/completions",
+   "endpoint": "https://api.uncensored.com/ap…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "132 моделей в /models: kimi-k3.1-pro-abliterated, glm-5.3-uncensored, glm-5.3-abliterated, deepseek-v4.1-flash-abliterated"
@@ -5926,14 +5926,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Authentication required. Provide JWT, API key, or trial cookie.\",\"type\":\"authentication_error\",\"par",
+   "chat_result": "401 {\"error\":{\"message\":\"Authen…ion required. Provide JWT, API key, or trial cookie.\",\"type\":\"authen…ror\",\"par",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.ainative.studio",
-   "endpoint": "https://api.ainative.studio/api/v1/chat/completions",
+   "endpoint": "https://api.ainative.studio…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "53 моделей в /models: claude-3-sonnet, claude-opus-4, claude-opus-4-5, claude-opus-4-6"
@@ -5941,14 +5941,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"detail\":\"No authentication credentials provided\",\"error_code\":\"AUTH_REQUIRED\",\"next_action\":\"refresh_token\"}",
+   "chat_result": "401 {\"detail\":\"No authen…ion credentials provided\",\"error_code\":\"AUTH_R…RED\",\"next_action\":\"refres…ken\"}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.getwaterfall.org",
-   "endpoint": "https://api.getwaterfall.org/v1/chat/completions",
+   "endpoint": "https://api.getwaterfall.org/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "388 моделей в /models: auto, waterfall/free-smart, minimax-m2.7, glm-5"
@@ -5956,14 +5956,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 402",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "402 {\"error\":\"payment_required\",\"message\":\"This endpoint requires payment. Send $0.002 USDC on Base to use auto.\",\"model\":\"a",
+   "chat_result": "402 {\"error\":\"paymen…red\",\"message\":\"This endpoint requires payment. Send $0.002 USDC on Base to use auto.\",\"model\":\"a",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.getmegabrain.com",
-   "endpoint": "https://api.getmegabrain.com/api/openrouter/v1/chat/completions",
+   "endpoint": "https://api.getmegabrain.com/ap…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "40 моделей в /models: anthropic/claude-opus-4.8, moonshotai/kimi-k3, anthropic/claude-sonnet-4.6, google/gemini-3.1-pro-preview"
@@ -5978,7 +5978,7 @@
   },
   {
    "id": "models-only-agent-router.gaib.ai",
-   "endpoint": "https://agent-router.gaib.ai/v1/chat/completions",
+   "endpoint": "https://agen…ter.gaib.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "425 моделей в /models: auto-cheap, auto, auto-quality, kimi-k3.2-flash"
@@ -5986,14 +5986,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":\"UNAUTHORIZED\",\"message\":\"Missing or invalid Authorization header\"}",
+   "chat_result": "401 {\"error\":\"UNAUTHORIZED\",\"message\":\"Missing or invalid Author…ion header\"}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-composite.lucidity.sh",
-   "endpoint": "https://composite.lucidity.sh/v1/chat/completions",
+   "endpoint": "https://composite.lucidity.sh/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1516 моделей в /models: composite/anthropic-router, composite/gemini-router, composite/gpt-router, composite/planning-router"
@@ -6001,14 +6001,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Authorization header required\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\",",
+   "chat_result": "401 {\"error\":{\"message\":\"Author…ion header required\",\"type\":\"authen…ror\",\"param\":null,\"code\":\"invali…key\",",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.abliteratedllm.dev",
-   "endpoint": "https://api.abliteratedllm.dev/v1/chat/completions",
+   "endpoint": "https://api.ablite…llm.dev/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "17 моделей в /models: glm-5.3-flash-abliterated, glm-5.3-cyber-abliterated, kimi-k3.1-pro-abliterated, deepseek-v4.1-flash-1017"
@@ -6016,14 +6016,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"Missing or invalid API key.\"}}",
+   "chat_result": "401 {\"error\":{\"type\":\"authen…ror\",\"code\":\"invali…key\",\"message\":\"Missing or invalid API key.\"}}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.plugsky.com",
-   "endpoint": "https://api.plugsky.com/v1/chat/completions",
+   "endpoint": "https://api.plugsky.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "45 моделей в /models: plugsky-micro, plugsky-lite, plugsky-plus, plugsky-translate"
@@ -6031,14 +6031,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Pass `x-api-key: sk-live-...`, `Authorization: Bearer sk-live-...`, or `X-Plugsky-",
+   "chat_result": "401 {\"error\":{\"message\":\"Missing API key. Pass `x-api-key: sk-live-...`, `Author…ion: Bearer sk-live-...`, or `X-Plugsky-",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.hanzo.ai",
-   "endpoint": "https://api.hanzo.ai/v1/chat/completions",
+   "endpoint": "https://api.hanzo.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "621 моделей в /models: aion-labs/aion-2.0, aion-labs/aion-3.0, aion-labs/aion-3.0-mini, aion-labs/aion-3.5"
@@ -6046,14 +6046,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"status\":\"error\",\"msg\":\"authentication required: send Authorization: Bearer \\u003cAPI key\\u003e, created at https://con",
+   "chat_result": "401 {\"status\":\"error\",\"msg\":\"authen…ion required: send Author…ion: Bearer \\u003cAPI key\\u003e, created at https://con",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.orcarouter.ai",
-   "endpoint": "https://api.orcarouter.ai/v1/chat/completions",
+   "endpoint": "https://api.orcarouter.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "220 моделей в /models: orcarouter/pod, orcarouter/free, orcarouter/fusion, orcarouter/fusion-flash"
@@ -6061,14 +6061,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"code\":\"\",\"message\":\"Invalid API key (request id: 202612310655093542524118268d9d6yh4KN9CC)\",\"type\":\"orcarouter",
+   "chat_result": "401 {\"error\":{\"code\":\"\",\"message\":\"Invalid API key (request id: 202612…9CC)\",\"type\":\"orcarouter",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.poixe.com",
-   "endpoint": "https://api.poixe.com/v1/chat/completions",
+   "endpoint": "https://api.poixe.com/v1…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "188 моделей в /models: claude-opus-4-5-20251101, claude-opus-4-8, claude-opus-5-5, claude-fable-5-2"
@@ -6076,14 +6076,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 400",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "400 {\"error\":{\"message\":\"Incorrect API key provided. Ensure your key is valid and passed via Authorization: Bearer \\u003ckey",
+   "chat_result": "400 {\"error\":{\"message\":\"Incorrect API key provided. Ensure your key is valid and passed via Author…ion: Bearer \\u003ckey",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-api.kado.so",
-   "endpoint": "https://api.kado.so/v1/chat/completions",
+   "endpoint": "https://api.kado.so/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "1 моделей в /models: kado"
@@ -6091,14 +6091,14 @@
    "verification": "GET /models -> 200, чат без ключа -> 401",
    "status": "requires_key",
    "date": "2026-12-31",
-   "chat_result": "401 {\"error\":{\"message\":\"Invalid or missing Kado AI API key.\",\"type\":\"invalid_api_key\",\"code\":\"invalid_api_key\"}}",
+   "chat_result": "401 {\"error\":{\"message\":\"Invalid or missing Kado AI API key.\",\"type\":\"invali…key\",\"code\":\"invali…key\"}}",
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
   },
   {
    "id": "models-only-router.inference.ai.exchange",
-   "endpoint": "https://router.inference.ai.exchange/v1/chat/completions",
+   "endpoint": "https://router.inference.ai.exchan…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "748 моделей в /models: architect.auto, architect.free, abliterated-model, abliterated-model-large"
@@ -6113,7 +6113,7 @@
   },
   {
    "id": "ollama-217-11-84",
-   "endpoint": "http://217.77.11.84:11434/v1/chat/completions",
+   "endpoint": "http://217.77.11.84:11434/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "i1726r2-217-77-11-84:latest",
@@ -6130,7 +6130,7 @@
   },
   {
    "id": "granite-91-203-132-198",
-   "endpoint": "http://91.203.132.198:8000/v1/chat/completions",
+   "endpoint": "http://91.203.132.198:8000/v…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "ibm-granite/granite-3.3-2b-instruct"
@@ -6145,7 +6145,7 @@
   },
   {
    "id": "lmstudio-93-81-254-200",
-   "endpoint": "http://93.81.254.200:1234/v1/chat/completions",
+   "endpoint": "http://93.81.254.200:1234/v…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "meta/muse-glimmer-1.5",
@@ -6157,7 +6157,7 @@
     "qwen/qwen3.5-35b-a3b",
     "qwen/qwen3-coder-next"
    ],
-   "verification": "nonce OK-w22npy (google/gemma-4-31b)",
+   "verification": "nonce OK-w22npy (google…31b)",
    "status": "confirmed",
    "date": "2026-12-31",
    "chat_result": "200 OK-w22npy",
@@ -6167,22 +6167,22 @@
   },
   {
    "id": "qwen38-49-50-117-68",
-   "endpoint": "http://49.50.117.68:8080/v1/chat/completions",
+   "endpoint": "http://49.50.117.68:8080/v…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf"
    ],
-   "verification": "chat 200, ответ в reasoning_content (нужен больший max_tokens)",
+   "verification": "chat 200, ответ в reason…ent (нужен больший max_tokens)",
    "status": "confirmed",
    "date": "2026-12-31",
-   "chat_result": "200 (reasoning_content)",
+   "chat_result": "200 (reason…ent)",
    "limit": "1 модель",
    "source": "scripts/neighborscan10.py",
    "note": "llama.cpp keyless"
   },
   {
    "id": "qwen15-46-202-155-169",
-   "endpoint": "http://46.202.155.169:8080/v1/chat/completions",
+   "endpoint": "http://46.202.155.169:8080/v…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "qwen1_5-0_5b-chat-q4_k_m.gguf"
@@ -6197,7 +6197,7 @@
   },
   {
    "id": "qwen38-112-19-56-225",
-   "endpoint": "http://112.19.56.225:1234/v1/chat/completions",
+   "endpoint": "http://112.19.56.225:1234/v…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "qwen/qwen3.8-27b",
@@ -6213,7 +6213,7 @@
   },
   {
    "id": "ollama-157-245-193-221",
-   "endpoint": "http://157.245.193.221:11434/v1/chat/completions",
+   "endpoint": "http://157.245.193.221:11434/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "qwen2.5:7b-instruct",
@@ -6233,7 +6233,7 @@
   },
   {
    "id": "models-only-api.bazaarlink.ai",
-   "endpoint": "https://api.bazaarlink.ai/v1/chat/completions",
+   "endpoint": "https://api.bazaarlink.ai/v1/…ons",
    "kind": "openai_compatible_catalog_only",
    "models": [
     "каталог открыт (glm-5.4-abliterated, ...)"
@@ -6248,7 +6248,7 @@
   },
   {
    "id": "olem-217-77-11-55",
-   "endpoint": "http://217.77.11.55:11434/v1/chat/completions",
+   "endpoint": "http://217.77.11.55:11434/…ons",
    "kind": "keyless_openai_compatible",
    "models": [
     "llama3.1:8b",
@@ -6258,11 +6258,11 @@
     "deepseek-r1:8b",
     "nomic-embed-text:latest"
    ],
-   "verification": "chat 200, но nonce не соблюдён ('I am here.', prompt_tokens=8)",
+   "verification": "chat 200, но nonce не соблюдён ('I am here.', prompt…ens=8)",
    "status": "flaky",
    "date": "2026-12-31",
    "chat_result": "200 'I am here.' (промпт перезаписан)",
-   "limit": "6 моделей, 4 порта (1234/7860/8000/11434)",
+   "limit": "6 моделей, 4 порта (1234/7…434)",
    "source": "scripts/neighborscan11.py",
    "note": "слабая промпт-верность — вероятно заглушка/прокси"
   }
@@ -6282,8 +6282,8 @@
  },
  "findings_generated_at": "2026-12-31",
  "wave20_owui_neighborscan9": {
-  "script": "scripts/neighborscan9.py",
-  "file": "data/pscan_wave20.txt",
+  "script": "script…an9.py",
+  "file": "data/p…e20.txt",
   "scope": "49 /24 из secrets-wtf хостов x порты 3000/7860/5001 = 37 338 задач",
   "found": [
    {
@@ -6310,21 +6310,21 @@
   "note": "все 4 — уже известные OWUI с закрытой регистрацией (enable_signup=false); новых keyless-инстансов нет"
  },
  "new_catalogs_2026_12_31_b": {
-  "trefeon/freelane": "keyless-роутер с лейнами kilo/ovh/flm/apiaifree/pollinations (README, self-host)",
-  "mlvoca.com": "keyless TinyLlama/DeepSeek-R1 (TCP timeout)",
+  "trefeon/freelane": "keyless-роутер с лейнами kilo/o…ons (README, self-host)",
+  "mlvoca.com": "keyless TinyLl…-R1 (TCP timeout)",
   "awesome-free-llm-apis/data.json (mnfst)": "53 хоста-источника, новых keyless нет",
   "open-free-llm-api/awesome-freellm-apis": "48 хостов; api.aionlabs.ai (6 моделей, 401), api.clod.io (81, 401)",
   "runcrate.ai": "113 моделей /v1/models, чат 401 rc_live_",
   "llm.chutes.ai": "42 TEE-модели, чат 401",
-  "keenable search": "нашёл dev.to/poixeai/freellmapi.co/BlockRun/GrexLabs — уже в README"
+  "keenable search": "нашёл dev.to/poi…api.co/Blo…abs — уже в README"
  },
  "keenable_public_search_dorks": [
   "keyless free llm api endpoint no signup",
   "github list of free llm api without api key"
  ],
  "wave21_gateway_catalogs": {
-  "script": "scripts/gw_models_scan.py",
-  "data": "data/gateway_catalogs.json",
+  "script": "script…can.py",
+  "data": "data/g…ogs.json",
   "source": "yanstd888/9routerx internal/providers/providers.go (381 провайдер)",
   "tested": 100,
   "models_200": 36,
@@ -6538,8 +6538,8 @@
   "note": "все 34 публичных каталога отдают /models без ключа, но чат везде 401/403 — keyless-инференса нет; самые крупные: composite.lucidity.sh (1516), gisoo.pro (757), router.inference.ai.exchange (748), api.hanzo.ai (621)"
  },
  "wave22_full_rescan_2026_12_31": {
-  "script": "scripts/neighborscan10.py",
-  "file": "data/pscan_wave22.txt",
+  "script": "script…n10.py",
+  "file": "data/p…e22.txt",
   "scope": "94 /24 x порты 8000/8080/1234/11434/4000 = 119 380 задач, nonce OK-w2261",
   "alive_with_models": 3888,
   "nonce_yes": 3817,
@@ -6558,8 +6558,8 @@
   "note": "сплошной перепод про всех 94 /24 подтвердил насыщение: новых ключевых пулов нет; SRI-подсети дают по ~760 host:port на порт"
  },
  "wave23_rich_nets_2026_12_31": {
-  "script": "scripts/neighborscan11.py",
-  "file": "data/pscan_wave23.txt",
+  "script": "script…n11.py",
+  "file": "data/p…e23.txt",
   "scope": "5 /24 с 2+ keyless-хостами (157.245.193, 207.148.73, 45.32.114, 93.81.254, 217.77.11) x 20 портов",
   "owui_hosts": [
    "157.245.193.55",
@@ -6580,7 +6580,7 @@
    "8080",
    "11434"
   ],
-  "owui_https_ok": "https://<host>:443/api/chat/completions -> 200 (самоподписанный серт)",
+  "owui_https_ok": "https://<host>:443/ap…ons -> 200 (самоподписанный серт)",
   "keyless_models_hosts": {
    "157.245.193.221:11434": "13 моделей, nonce OK",
    "93.81.254.200:1234": "12, nonce OK",

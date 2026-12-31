@@ -1,0 +1,3707 @@
+{
+ "date": "2026-12-31",
+ "nonce": "OK-rl0uf",
+ "note": "пары (хост релея -> ключ) из утечек scangit/GitHub; проверено GET /v1/models и чат с nonce",
+ "hosts": 239,
+ "with_working_key": 6,
+ "nonce_ok": 2,
+ "devices": [
+  {
+   "host": "download.openmmlab.com",
+   "base": "https://download.openmmlab.com/v1",
+   "keys_found": 57,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "mmdetection"
+   ],
+   "evidence": "https://raw.githubusercontent.com/open-mmlab/mmdetection/HEAD/configs/gn+ws/metafile.yml"
+  },
+  {
+   "host": "www.amazon.com",
+   "base": "https://www.amazon.com/v1",
+   "keys_found": 31,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "playground",
+    "utils"
+   ],
+   "evidence": "https://raw.githubusercontent.com/an…ils.html"
+  },
+  {
+   "host": "www.sci.domains",
+   "base": "https://www.sci.domains/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "snaps-registry"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MetaMask/snaps-registry/HEAD/src/registry.json"
+  },
+  {
+   "host": "sci.domains",
+   "base": "https://sci.domains/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "snaps-registry"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MetaMask/snaps-registry/HEAD/src/registry.json"
+  },
+  {
+   "host": "www.bistcrunch.com",
+   "base": "https://www.bistcrunch.com/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "snaps-registry"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MetaMask/snaps-registry/HEAD/src/registry.json"
+  },
+  {
+   "host": "unleashnfts.com",
+   "base": "https://unleashnfts.com/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "snaps-registry"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MetaMask/snaps-registry/HEAD/src/registry.json"
+  },
+  {
+   "host": "magic-shallot-f",
+   "base": "https://magic-shallot-f/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "all-notion-site"
+   ],
+   "evidence": "https://raw.githubusercontent.com/fa…p-0.xml"
+  },
+  {
+   "host": "www.amazon.co.uk",
+   "base": "https://www.amazon.co.uk/v1",
+   "keys_found": 30,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "utils"
+   ],
+   "evidence": "https://raw.githubusercontent.com/tr…ats"
+  },
+  {
+   "host": "api.holdai.top",
+   "base": "https://api.holdai.top/v1",
+   "keys_found": 15,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "LZ-litchi",
+    "dillon-admin-pro",
+    "eap-boot",
+    "easegen-admin",
+    "my-ruoyi-mall"
+   ],
+   "evidence": "https://raw.githubusercontent.com/SpringSunYY/LZ-litchi/HEAD/sql/mysql/litchi-simp.sql"
+  },
+  {
+   "host": "api.dev88.tech",
+   "base": "https://api.dev88.tech/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "529961.com",
+   "base": "https://529961.com/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "api.codeqaq.com",
+   "base": "https://api.codeqaq.com/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "api.kkyyxx.xyz",
+   "base": "https://api.kkyyxx.xyz/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "anyrouter.cloud",
+   "base": "https://anyrouter.cloud/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "newapi.netlib.re",
+   "base": "https://newapi.netlib.re/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "gyapi.zxiaoruan.cn",
+   "base": "https://gyapi.zxiaoruan.cn/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "veloera.henryyang.net",
+   "base": "https://veloera.henryyang.net/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "sdwfger.edu.kg",
+   "base": "https://sdwfger.edu.kg/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "api.nyxar.org",
+   "base": "https://api.nyxar.org/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "b4u.qzz.io",
+   "base": "https://b4u.qzz.io/v1",
+   "keys_found": 13,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MADOLA"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…fig.json"
+  },
+  {
+   "host": "java.nat300.top",
+   "base": "https://java.nat300.top/v1",
+   "keys_found": 11,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "dillon-admin-pro",
+    "eap-boot",
+    "easegen-admin",
+    "my-ruoyi-mall"
+   ],
+   "evidence": "https://raw.githubusercontent.com/eaopen/eap-boot/HEAD/eap-server/src/main/resources/application.yaml"
+  },
+  {
+   "host": "api.gptsapi.net",
+   "base": "https://api.gptsapi.net/v1",
+   "keys_found": 11,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "HuLa-Server",
+    "dillon-admin-pro",
+    "eap-boot",
+    "easegen-admin",
+    "my-ruoyi-mall"
+   ],
+   "evidence": "https://raw.githubusercontent.com/eaopen/eap-boot/HEAD/eap-server/src/main/resources/application.yaml"
+  },
+  {
+   "host": "maps.googleapis.com",
+   "base": "https://maps.googleapis.com/v1",
+   "keys_found": 10,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "EV",
+    "EVNotifyPWA",
+    "JetiLuaDFM",
+    "LPPDT",
+    "cowen_current_favorites"
+   ],
+   "evidence": "https://raw.githubusercontent.com/meshmakers/fire-guardians/HEAD/src/FireGuardiansWebApp/ClientApp/src/app/home/home.component.ts"
+  },
+  {
+   "host": "eastusprejade.openai.azure.com",
+   "base": "https://eastusprejade.openai.azure.com/v1",
+   "keys_found": 9,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "dillon-admin-pro",
+    "my-ruoyi-mall"
+   ],
+   "evidence": "https://raw.githubusercontent.com/lwdillon/dillon-admin-pro/HEAD/dillon-server/src/main/resources/application.yaml"
+  },
+  {
+   "host": "accounts.google.com",
+   "base": "https://accounts.google.com/v1",
+   "keys_found": 9,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "1Key",
+    "agent-git"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ro…ase.kt"
+  },
+  {
+   "host": "test.litchi.iocoder.cn",
+   "base": "https://test.litchi.iocoder.cn/v1",
+   "keys_found": 8,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "LZ-litchi"
+   ],
+   "evidence": "https://raw.githubusercontent.com/SpringSunYY/LZ-litchi/HEAD/sql/mysql/litchi-simp.sql"
+  },
+  {
+   "host": "identitytoolkit.googleapis.com",
+   "base": "https://identitytoolkit.googleapis.com/v1",
+   "keys_found": 6,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "9router-pro",
+    "HelpFull2",
+    "NovaRoute",
+    "getjmanga",
+    "gspro-shotcast"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gi…urf.js"
+  },
+  {
+   "host": "s3-alpha.figma.com",
+   "base": "https://s3-alpha.figma.com/v1",
+   "keys_found": 6,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "NovalCast-Web_DEV",
+    "Student-Research-Work-RAG-System",
+    "flutter_bloc_app",
+    "quantfun-web",
+    "telegram-bot-builder"
+   ],
+   "evidence": "https://raw.githubusercontent.com/V1…des.json"
+  },
+  {
+   "host": "api.agnes-ai.cn",
+   "base": "https://api.agnes-ai.cn/v1",
+   "keys_found": 5,
+   "working_key": "sk-qeSAXtAL…Zj9m",
+   "models_count": 13,
+   "models_sample": [
+    "agnes-2.5-flash",
+    "agnes-2.5-pro",
+    "agnes-2.5-pro-alpha",
+    "agnes-2.5-pro-beta",
+    "agnes-2.5-pro-theta",
+    "agnes-3.0-flash",
+    "agnes-3.0-pro",
+    "agnes-image-2.1-flash"
+   ],
+   "chat_http": "200",
+   "nonce_ok": true,
+   "snippet": "{\"id\":\"a1711c…8ff\",\"created\":1798710479,\"model\":\"agnes-2.5-flash\",\"object\":\"chat.completion\",\"choices\":[{\"finish…son\":\"stop\",\"index\":0,\"message\":{\"content\":\"OK-rl0uf\",\"role\":\"assistant\"},\"provid…lds\":{",
+   "repos": [
+    "DSHAPP",
+    "SFT-Launcher-v3",
+    "dsh-android",
+    "ximo-Agent"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ph…dex.js"
+  },
+  {
+   "host": "www.google.com",
+   "base": "https://www.google.com/v1",
+   "keys_found": 4,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Server",
+    "course-project-consortium-website",
+    "elastic-path-demo",
+    "homer-reader"
+   ],
+   "evidence": "https://raw.githubusercontent.com/johnhboyer-sys/homer-reader/HEAD/sources/kosmos/homeric-iliad.html"
+  },
+  {
+   "host": "www.googleapis.com",
+   "base": "https://www.googleapis.com/v1",
+   "keys_found": 4,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "custom-fonts",
+    "locket-mini",
+    "playground",
+    "xorizn-bot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/anvaka/playground/HEAD/field-play/src/lib/shortener.js"
+  },
+  {
+   "host": "lh3.googleusercontent.com",
+   "base": "https://lh3.googleusercontent.com/v1",
+   "keys_found": 4,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "OpSo",
+    "s2609-skillup",
+    "watiq-web"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ta…log.jsx"
+  },
+  {
+   "host": "apihub.agnes-ai.com",
+   "base": "https://apihub.agnes-ai.com/v1",
+   "keys_found": 3,
+   "working_key": "sk-BP2U8Rof…VNDf",
+   "models_count": 14,
+   "models_sample": [
+    "agnes-2.5-pro-alpha",
+    "agnes-2.5-pro-theta",
+    "agnes-video-2.5-flash",
+    "agnes-3.0-flash",
+    "agnes-image-2.1-flash",
+    "agnes-video-2.5",
+    "agnes-image-2.0-flash",
+    "agnes-2.5-flash"
+   ],
+   "chat_http": "200",
+   "nonce_ok": true,
+   "snippet": "{\"id\":\"1248b5…560\",\"created\":1798710488,\"model\":\"agnes-2.5-pro-alpha\",\"object\":\"chat.completion\",\"choices\":[{\"finish…son\":\"length\",\"index\":0,\"message\":{\"content\":\"\",\"role\":\"assistant\",\"reason…ent\":\"The user i",
+   "repos": [
+    "crypto-intel",
+    "one-harness",
+    "trainning"
+   ],
+   "evidence": "https://raw.githubusercontent.com/mo…age.json"
+  },
+  {
+   "host": "www.dmxapi.cn",
+   "base": "https://www.dmxapi.cn/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MobileMem"
+   ],
+   "evidence": "https://raw.githubusercontent.com/zjunlp/MobileMem/HEAD/omni/eval/membase/lightmem/experiments/locomo/add_locomo.py"
+  },
+  {
+   "host": "platform.openai.com",
+   "base": "https://platform.openai.com/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "HotKeyIM",
+    "UNIQUE-MD-V2",
+    "chatgpt-data"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MYXHCoder/chatgpt-data/HEAD/chatgpt-data-app/src/main/resources/application-dev.yml"
+  },
+  {
+   "host": "platform.stability.ai",
+   "base": "https://platform.stability.ai/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rep-chrome"
+   ],
+   "evidence": "https://raw.githubusercontent.com/repplus/rep-chrome/HEAD/rules/stabilityai.yaml"
+  },
+  {
+   "host": "docs.litellm.ai",
+   "base": "https://docs.litellm.ai/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "canary"
+   ],
+   "evidence": "https://raw.githubusercontent.com/yu…A7B.json"
+  },
+  {
+   "host": "username2",
+   "base": "https://username2/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "ecommerce-cms"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ch…mit.sh"
+  },
+  {
+   "host": "chaos-19",
+   "base": "https://chaos-19/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "ecommerce-cms"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ch…mit.sh"
+  },
+  {
+   "host": "olfira45",
+   "base": "https://olfira45/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "ecommerce-cms"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ch…mit.sh"
+  },
+  {
+   "host": "x.sh",
+   "base": "https://x.sh/v1",
+   "keys_found": 3,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "honest-jev"
+   ],
+   "evidence": "https://raw.githubusercontent.com/bitskc/honest-jev/HEAD/evals/guard.jsonl"
+  },
+  {
+   "host": "evidence.example.test",
+   "base": "https://evidence.example.test/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "probity"
+   ],
+   "evidence": "https://raw.githubusercontent.com/probityai/probity/HEAD/crates/ssf-evidence/vectors/cases/refuse-evidence-wrong-subject.json"
+  },
+  {
+   "host": "20.246.64.40",
+   "base": "https://20.246.64.40/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "QianYuan.AIAgenticFramework"
+   ],
+   "evidence": "https://raw.githubusercontent.com/zhouguoqing/QianYuan.AIAgen…ges.patch"
+  },
+  {
+   "host": "nvd.nist.gov",
+   "base": "https://nvd.nist.gov/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lightx",
+    "PotatoTool"
+   ],
+   "evidence": "https://raw.githubusercontent.com/on…554.yaml"
+  },
+  {
+   "host": "webwin-api-service-eus.azurewebsites.net",
+   "base": "https://webwin-api-service-eus.azurewebsites.net/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Web_win"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ulquira/Web_win/HEAD/.env.production"
+  },
+  {
+   "host": "ops.gdgjakarta.com",
+   "base": "https://ops.gdgjakarta.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "gdgjakarta-organizer-dashboard"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gdgjakarta/gdgjakarta-organizer-dashboard/HEAD/wrangler.jsonc"
+  },
+  {
+   "host": "api.doku.com",
+   "base": "https://api.doku.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "gdgjakarta-organizer-dashboard"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gdgjakarta/gdgjakarta-organizer-dashboard/HEAD/wrangler.jsonc"
+  },
+  {
+   "host": "assets.gdgjakarta.org",
+   "base": "https://assets.gdgjakarta.org/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "gdgjakarta-organizer-dashboard"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gdgjakarta/gdgjakarta-organizer-dashboard/HEAD/wrangler.jsonc"
+  },
+  {
+   "host": "www.hebdevelopment.com",
+   "base": "https://www.hebdevelopment.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "vanilla-cookbook"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jt…705.html"
+  },
+  {
+   "host": "firestore.googleapis.com",
+   "base": "https://firestore.googleapis.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "mongolian-bank-exchange-rate"
+   ],
+   "evidence": "https://raw.githubusercontent.com/btseee/mongolian-bank-exchange-rate/HEAD/app/config.py"
+  },
+  {
+   "host": "securetoken.googleapis.com",
+   "base": "https://securetoken.googleapis.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "locketlam",
+    "partiful-api-mcp-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/le…ion.py"
+  },
+  {
+   "host": "mail.company.com",
+   "base": "https://mail.company.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "1Key"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ro…ase.kt"
+  },
+  {
+   "host": "chase.com",
+   "base": "https://chase.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "1Key"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ro…ase.kt"
+  },
+  {
+   "host": "ghp",
+   "base": "https://ghp/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "CatraMMSJavaLib",
+    "arrvantage"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Kazwahs/arrvantage/HEAD/arrvantagecompose.yml"
+  },
+  {
+   "host": "burntfeather.devianta",
+   "base": "https://burntfeather.devianta/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "crvideo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/chrisrobison/crvideo/HEAD/series/vsauce/series.json"
+  },
+  {
+   "host": "soundcloud.com",
+   "base": "https://soundcloud.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "crvideo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/chrisrobison/crvideo/HEAD/series/vsauce/series.json"
+  },
+  {
+   "host": "www.smbc-comics.com",
+   "base": "https://www.smbc-comics.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "crvideo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/chrisrobison/crvideo/HEAD/series/vsauce/series.json"
+  },
+  {
+   "host": "nickholmes.tumblr.com",
+   "base": "https://nickholmes.tumblr.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "crvideo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/chrisrobison/crvideo/HEAD/series/vsauce/series.json"
+  },
+  {
+   "host": "casetext",
+   "base": "https://casetext/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "passopolis-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/WeAreWizards/passopolis-server/HEAD/java/server/src/co/mitro/core/server/service_list.json"
+  },
+  {
+   "host": "casetext.com",
+   "base": "https://casetext.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "passopolis-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/WeAreWizards/passopolis-server/HEAD/java/server/src/co/mitro/core/server/service_list.json"
+  },
+  {
+   "host": "websavvy.freshdesk.com",
+   "base": "https://websavvy.freshdesk.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "passopolis-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/WeAreWizards/passopolis-server/HEAD/java/server/src/co/mitro/core/server/service_list.json"
+  },
+  {
+   "host": "i.pinimg.com",
+   "base": "https://i.pinimg.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "injective-lists"
+   ],
+   "evidence": "https://raw.githubusercontent.com/InjectiveLabs/injective-lists/HEAD/src/generated/tokens/externalTokens.json"
+  },
+  {
+   "host": "discord.com",
+   "base": "https://discord.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Antinomie"
+   ],
+   "evidence": "https://raw.githubusercontent.com/MoreMorePwn/Antinomie/HEAD/src/antinomie/monitor/crates/monitor-core/src/strings_regex/tests.rs"
+  },
+  {
+   "host": "example.test",
+   "base": "https://example.test/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "foundry-mcp"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Li…est.js"
+  },
+  {
+   "host": "api.imagga.com",
+   "base": "https://api.imagga.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "pictureminer.api"
+   ],
+   "evidence": "https://raw.githubusercontent.com/workshopapps/pictureminer.api/HEAD/config-sample.yaml"
+  },
+  {
+   "host": "test.oss.renren.io",
+   "base": "https://test.oss.renren.io/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "chatgpt-java-uniapp"
+   ],
+   "evidence": "https://raw.githubusercontent.com/sh…gpt.sql"
+  },
+  {
+   "host": "momoyu-chatgpt.oss-cn-chengdu.aliyuncs.com",
+   "base": "https://momoyu-chatgpt.oss-cn-chengdu.aliyuncs.com/v1",
+   "keys_found": 2,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "chatgpt-java-uniapp"
+   ],
+   "evidence": "https://raw.githubusercontent.com/sh…gpt.sql"
+  },
+  {
+   "host": "sklr.app",
+   "base": "https://sklr.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "SKLR"
+   ],
+   "evidence": "https://raw.githubusercontent.com/hamarshehmhmd/SKLR/HEAD/lib/Support/supportFinder.dart"
+  },
+  {
+   "host": "infra-monitor.cybershark-tools.com",
+   "base": "https://infra-monitor.cybershark-tools.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "gcd-authz"
+   ],
+   "evidence": "https://raw.githubusercontent.com/cy…ir2.json"
+  },
+  {
+   "host": "api.zhizengzeng.com",
+   "base": "https://api.zhizengzeng.com/v1",
+   "keys_found": 1,
+   "working_key": "sk-zk247ec5…bf49",
+   "models_count": 20,
+   "models_sample": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna"
+   ],
+   "chat_http": "401",
+   "nonce_ok": false,
+   "snippet": "{\"error\":{\"message\":\"Author…ion is wrong. Note: You don’t need openai key, you need zhizenzeng key.\",\"type\":\"authen…ror\",\"param\":\"\",\"code\":\"401\"}}",
+   "repos": [
+    "Multi-Agent-Reasoning-for-Code-Authorship"
+   ],
+   "evidence": "https://raw.githubusercontent.com/28…ent.py"
+  },
+  {
+   "host": "www.codex.hair",
+   "base": "https://www.codex.hair/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Openterm"
+   ],
+   "evidence": "https://raw.githubusercontent.com/va…App.tsx"
+  },
+  {
+   "host": "ai.n1ghtw1nd.com",
+   "base": "https://ai.n1ghtw1nd.com/v1",
+   "keys_found": 1,
+   "working_key": "sk-ZIK8Hygx…gDcu",
+   "models_count": 18,
+   "models_sample": [
+    "claude-sonnet-4-6",
+    "claude-sonnet-4-7",
+    "claude-sonnet-4-8",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5",
+    "claude-opus-4-6",
+    "claude-opus-4-7",
+    "claude-opus-4-8"
+   ],
+   "chat_http": "200",
+   "nonce_ok": false,
+   "snippet": "{\"id\":\"chatcm…e12\",\"object\":\"chat.completion\",\"created\":1798710614,\"model\":\"claude…4-6\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"```text\\n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\\n@@",
+   "repos": [
+    "fake-ai-api"
+   ],
+   "evidence": "https://raw.githubusercontent.com/XT…AD/.env"
+  },
+  {
+   "host": "free.v36.cm",
+   "base": "https://free.v36.cm/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "HelloWorld"
+   ],
+   "evidence": "https://raw.githubusercontent.com/moodHappy/HelloWorld/HEAD/Highlight/单词高亮.js"
+  },
+  {
+   "host": "fanconnact.com",
+   "base": "https://fanconnact.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "fanconnact-web"
+   ],
+   "evidence": "https://raw.githubusercontent.com/techhpantherr-droid/fanconnact-web/HEAD/login.html"
+  },
+  {
+   "host": "ark.cn-beijing.volces.com",
+   "base": "https://ark.cn-beijing.volces.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "nautilus-compass"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ch…dge.ps1"
+  },
+  {
+   "host": "newapi.07211996.xyz",
+   "base": "https://newapi.07211996.xyz/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "nautilus-compass"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ch…dge.ps1"
+  },
+  {
+   "host": "flyai.open.fliggy.com",
+   "base": "https://flyai.open.fliggy.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "FlyClaw"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AI…mcp.py"
+  },
+  {
+   "host": "fumin.ai",
+   "base": "https://fumin.ai/v1",
+   "keys_found": 1,
+   "working_key": "sk-tUbIRBFg…QZMM",
+   "models_count": 3,
+   "models_sample": [
+    "deepseek-v4-pro-0813",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-1017"
+   ],
+   "chat_http": "403",
+   "nonce_ok": false,
+   "snippet": "{\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄-0.058384 (request id: 202612…UjL)\",\"type\":\"new_ap…ror\",\"param\":\"\",\"code\":\"insuff…ota\"}}",
+   "repos": [
+    "ai-quant-trading-system"
+   ],
+   "evidence": "https://raw.githubusercontent.com/51…rch.json"
+  },
+  {
+   "host": "api.cipsup.cn",
+   "base": "https://api.cipsup.cn/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MCP_based_KG_construction"
+   ],
+   "evidence": "https://raw.githubusercontent.com/tu…v_e.py"
+  },
+  {
+   "host": "api.moonshot.ai",
+   "base": "https://api.moonshot.ai/v1",
+   "keys_found": 1,
+   "working_key": "sk-fGGTkz6v…4ami",
+   "models_count": 7,
+   "models_sample": [
+    "kimi-k3.2-flash",
+    "kimi-k3.1-pro-highspeed",
+    "kimi-k3",
+    "kimi-k3.1-pro",
+    "kimi-k2.6",
+    "kimi-k2.7-code-highspeed",
+    "kimi-k2.7-code"
+   ],
+   "chat_http": "429",
+   "nonce_ok": false,
+   "snippet": "{\"error\":{\"message\":\"Your account org-f6…0df \\u003ca…5g1\\u003e is suspended due to insufficient balance, please recharge your account or check your plan and billing details\",\"type\":\"exceed…rre",
+   "repos": [
+    "dotfiles"
+   ],
+   "evidence": "https://raw.githubusercontent.com/dandavison/dotfiles/HEAD/kimi-code/config.toml"
+  },
+  {
+   "host": "docs.google.com",
+   "base": "https://docs.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "PodcastClient"
+   ],
+   "evidence": "https://raw.githubusercontent.com/holgerkrupp/PodcastClient/HEAD/RegExTests.playground/Contents.swift"
+  },
+  {
+   "host": "api.red-pill.ai",
+   "base": "https://api.red-pill.ai/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Yield"
+   ],
+   "evidence": "https://raw.githubusercontent.com/vs…gpt.js"
+  },
+  {
+   "host": "api.stability.ai",
+   "base": "https://api.stability.ai/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "PicassoPro"
+   ],
+   "evidence": "https://raw.githubusercontent.com/theashiq/PicassoPro/HEAD/PicassoPro/ImageGenerators/StabilityAIImageGenerator.swift"
+  },
+  {
+   "host": "figure.jiangsuocean.cn",
+   "base": "https://figure.jiangsuocean.cn/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Tutu-Studio"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ChunShingLee/Tutu-Studio/HEAD/generate_plaza_images.sh"
+  },
+  {
+   "host": "pbcdn.aoneroom.com",
+   "base": "https://pbcdn.aoneroom.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "hub2stream"
+   ],
+   "evidence": "https://raw.githubusercontent.com/mp…ded.json"
+  },
+  {
+   "host": "118.195.190.35",
+   "base": "https://118.195.190.35/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "QianYuan.AIAgenticFramework"
+   ],
+   "evidence": "https://raw.githubusercontent.com/zhouguoqing/QianYuan.AIAgenticFramework/HEAD/src/QianYuan.Api/appsettings.json"
+  },
+  {
+   "host": "api.openai-proxy.org",
+   "base": "https://api.openai-proxy.org/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "AiCodeAudit"
+   ],
+   "evidence": "https://raw.githubusercontent.com/xy…fig.py"
+  },
+  {
+   "host": "ai.mascm.top",
+   "base": "https://ai.mascm.top/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "tikplay"
+   ],
+   "evidence": "https://raw.githubusercontent.com/mhfed/tikplay/HEAD/opencode.jsonc"
+  },
+  {
+   "host": "www.rapid7.com",
+   "base": "https://www.rapid7.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lightx"
+   ],
+   "evidence": "https://raw.githubusercontent.com/on…554.yaml"
+  },
+  {
+   "host": "documentation.solarwinds.com",
+   "base": "https://documentation.solarwinds.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lightx"
+   ],
+   "evidence": "https://raw.githubusercontent.com/on…554.yaml"
+  },
+  {
+   "host": "www.solarwinds.com",
+   "base": "https://www.solarwinds.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lightx"
+   ],
+   "evidence": "https://raw.githubusercontent.com/on…554.yaml"
+  },
+  {
+   "host": "blogger.googleusercontent.com",
+   "base": "https://blogger.googleusercontent.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "meGPT"
+   ],
+   "evidence": "https://raw.githubusercontent.com/adrianco/meGPT/HEAD/mcp_resources/virtual_adrianco/mcp_resource.json"
+  },
+  {
+   "host": "nangeai.top",
+   "base": "https://nangeai.top/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "RagWithMilvusTest"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Na…er/.env"
+  },
+  {
+   "host": "yt3.ggpht.com",
+   "base": "https://yt3.ggpht.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "epg"
+   ],
+   "evidence": "https://raw.githubusercontent.com/zz…rld.m3u"
+  },
+  {
+   "host": "yt3.ggpht.c",
+   "base": "https://yt3.ggpht.c/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "epg"
+   ],
+   "evidence": "https://raw.githubusercontent.com/zz…cal.m3u"
+  },
+  {
+   "host": "152.136.169.127",
+   "base": "https://152.136.169.127/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "reverse-ai-engine"
+   ],
+   "evidence": "https://raw.githubusercontent.com/70…mes.yaml"
+  },
+  {
+   "host": "gpt-agent.cc",
+   "base": "https://gpt-agent.cc/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "GraphMatch"
+   ],
+   "evidence": "https://raw.githubusercontent.com/foursoils/GraphMatch/HEAD/configs/hallu_detect.yaml"
+  },
+  {
+   "host": "telegra.ph",
+   "base": "https://telegra.ph/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "VENOM-MD"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Br…set.js"
+  },
+  {
+   "host": "142.93.64.125",
+   "base": "https://142.93.64.125/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "supermind_admin"
+   ],
+   "evidence": "https://raw.githubusercontent.com/JamesWangDev/supermind_admin/HEAD/next.config.js"
+  },
+  {
+   "host": "laravel.pixelstrap.net",
+   "base": "https://laravel.pixelstrap.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "supermind_admin"
+   ],
+   "evidence": "https://raw.githubusercontent.com/JamesWangDev/supermind_admin/HEAD/next.config.js"
+  },
+  {
+   "host": "beta.openai.com",
+   "base": "https://beta.openai.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "WaBot-OpenAI"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Se…eku.js"
+  },
+  {
+   "host": "sociabuzz.com",
+   "base": "https://sociabuzz.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "WaBot-OpenAI"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Se…key.json"
+  },
+  {
+   "host": "jantt-cloud-default-rtdb.firebaseio.com",
+   "base": "https://jantt-cloud-default-rtdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Jantt"
+   ],
+   "evidence": "https://raw.githubusercontent.com/AhmadHassan-BTed/Jantt/HEAD/apps/playground/src/firebase/firebaseConfig.ts"
+  },
+  {
+   "host": "bitworkshop-b7a2a.firebaseio.com",
+   "base": "https://bitworkshop-b7a2a.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "8bitworkshop"
+   ],
+   "evidence": "https://raw.githubusercontent.com/8b…ync.ts"
+  },
+  {
+   "host": "fiery-heat-7952.firebaseio.com",
+   "base": "https://fiery-heat-7952.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "dozerdb"
+   ],
+   "evidence": "https://raw.githubusercontent.com/DozerDB/dozerdb/HEAD/browser/src/shared/modules/settings/settingsDuck.ts"
+  },
+  {
+   "host": "neo4j-sync.auth0.com",
+   "base": "https://neo4j-sync.auth0.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "dozerdb"
+   ],
+   "evidence": "https://raw.githubusercontent.com/DozerDB/dozerdb/HEAD/browser/src/shared/modules/settings/settingsDuck.ts"
+  },
+  {
+   "host": "quantified-self-io.firebaseio.com",
+   "base": "https://quantified-self-io.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "quantified-self"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jimmykane/quantified-self/HEAD/src/environments/environment.local.prod-functions.ts"
+  },
+  {
+   "host": "requestly-dev.firebaseio.com",
+   "base": "https://requestly-dev.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "interceptor"
+   ],
+   "evidence": "https://raw.githubusercontent.com/requestly/interceptor/HEAD/app/.env"
+  },
+  {
+   "host": "antigravity.google.com",
+   "base": "https://antigravity.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "botark"
+   ],
+   "evidence": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/src/main/antigravity/antigravityProtocol.ts"
+  },
+  {
+   "host": "aicode.clients6.google.com",
+   "base": "https://aicode.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "botark"
+   ],
+   "evidence": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/src/main/antigravity/antigravityProtocol.ts"
+  },
+  {
+   "host": "translate-pa.googleapis.com",
+   "base": "https://translate-pa.googleapis.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "agy-powertools",
+    "xitter",
+    "xitter-space"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Xittered/xitter/HEAD/src/translate.ts"
+  },
+  {
+   "host": "ror.entur.io",
+   "base": "https://ror.entur.io/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "abzu"
+   ],
+   "evidence": "https://raw.githubusercontent.com/entur/abzu/HEAD/public/dev.json"
+  },
+  {
+   "host": "tradeapp-602ed.firebaseio.com",
+   "base": "https://tradeapp-602ed.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "bitmain"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ntrix/bitmain/HEAD/src/environments/environment.prod.ts"
+  },
+  {
+   "host": "travel…tdb.asia-southeast1.firebasedatabase.app",
+   "base": "https://travelcostnative-default-rtdb.asia-southeast1.firebasedatabase.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "TravelCostNative"
+   ],
+   "evidence": "https://raw.githubusercontent.com/HaDuve/TravelCostNative/HEAD/TravelCostApp/util/firebase-auth.ts"
+  },
+  {
+   "host": "3e7c55d51f4a39c51e572c19cf24bf46",
+   "base": "https://3e7c55d51f4a39c51e572c19cf24bf46/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "kosmo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/byulmaru/kosmo/HEAD/apps/app/src/config/public.ts"
+  },
+  {
+   "host": "resume-172205.firebaseio.com",
+   "base": "https://resume-172205.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "resume"
+   ],
+   "evidence": "https://raw.githubusercontent.com/FlandersBurger/resume/HEAD/src/client/services/firebase.ts"
+  },
+  {
+   "host": "metilda-c5ed6.firebaseio.com",
+   "base": "https://metilda-c5ed6.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "metilda"
+   ],
+   "evidence": "https://raw.githubusercontent.com/metilda-uw/metilda/HEAD/frontend/src/Firebase/firebase.ts"
+  },
+  {
+   "host": "aisandbox-pa-webchannel.clients6.google.com",
+   "base": "https://aisandbox-pa-webchannel.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "flowgoogle2api"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ia…ser.ts"
+  },
+  {
+   "host": "kipr-321905-default-rtdb.firebaseio.com",
+   "base": "https://kipr-321905-default-rtdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Simulator"
+   ],
+   "evidence": "https://raw.githubusercontent.com/kipr/Simulator/HEAD/src/firebase/config.ts"
+  },
+  {
+   "host": "ipinfo.io",
+   "base": "https://ipinfo.io/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "finanz"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ent.development.ts"
+  },
+  {
+   "host": "push.herdrup.app",
+   "base": "https://push.herdrup.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "herdrup-desktop"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jerryfane/herdrup-desktop/HEAD/app/desk_push.go"
+  },
+  {
+   "host": "sil-bloomlibrary.firebaseio.com",
+   "base": "https://sil-bloomlibrary.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "BloomLibrary2"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Bl…ase.ts"
+  },
+  {
+   "host": "futbol-9013e-default-rtdb.europe-west1.firebasedatabase.app",
+   "base": "https://futb…tdb.europe-west1.firebasedatabase.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "3-2-1-Futbol"
+   ],
+   "evidence": "https://raw.githubusercontent.com/bu…ase.ts"
+  },
+  {
+   "host": "ourlime-919f2-default-rtdb.firebaseio.com",
+   "base": "https://ourlime-919f2-default-rtdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Ourlime-Mobile"
+   ],
+   "evidence": "https://raw.githubusercontent.com/uptechinc/Ourlime-Mobile/HEAD/lib/firebaseConfig.ts"
+  },
+  {
+   "host": "angularexamples-b69f4.firebaseio.com",
+   "base": "https://angularexamples-b69f4.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "wol-sok-mono"
+   ],
+   "evidence": "https://raw.githubusercontent.com/WolfSoko/wol-sok-mono/HEAD/libs/shared/data-access/src/environments/environment.ts"
+  },
+  {
+   "host": "app.excalidraw.com",
+   "base": "https://app.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "json.excalidraw.com",
+   "base": "https://json.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "plus.excalidraw.com",
+   "base": "https://plus.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "us-central1-excalidraw-room-persistence.cloudfunctions.net",
+   "base": "https://us-c…nce.cloudfunctions.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "libraries.excalidraw.com",
+   "base": "https://libraries.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "oss-collab.excalidraw.com",
+   "base": "https://oss-collab.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig",
+    "yaseen-docs-app"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "oss-ai.excalidraw.com",
+   "base": "https://oss-ai.excalidraw.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "opal_note",
+    "pig"
+   ],
+   "evidence": "https://raw.githubusercontent.com/li…TET.js"
+  },
+  {
+   "host": "ais-de…198.asia-southeast1.run.app",
+   "base": "https://ais-…198.asia-southeast1.run.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MediMitra"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Su…ser.ino"
+  },
+  {
+   "host": "jnn-pa.googleapis.com",
+   "base": "https://jnn-pa.googleapis.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "LastWave-Desktop",
+    "grayjay-plugin-youtube",
+    "music_player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/kuumoneko/music_player/HEAD/src/bun/music/youtube/botguard.ts"
+  },
+  {
+   "host": "koino-dev-default-rtdb.europe-west1.firebasedatabase.app",
+   "base": "https://koino-dev-default-rtdb.europe-west1.firebasedatabase.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Koino-codex"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ak…ing.json"
+  },
+  {
+   "host": "koino-codex-default-rtdb.europe-west1.firebasedatabase.app",
+   "base": "https://koino-codex-default-rtdb.europe-west1.firebasedatabase.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Koino-codex"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ak…ion.json"
+  },
+  {
+   "host": "www.getpicode.app",
+   "base": "https://www.getpicode.app/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "PiCode"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Tomas-Platero/PiCode/HEAD/product.json"
+  },
+  {
+   "host": "firebase.google.com",
+   "base": "https://firebase.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "SubNation2"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ah…AD/.gitleaks.toml"
+  },
+  {
+   "host": "checklists-staging-486418.ew.r.appspot.com",
+   "base": "https://checklists-staging-486418.ew.r.appspot.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "checklists-frontend-react"
+   ],
+   "evidence": "https://raw.githubusercontent.com/kewne/checklists-frontend-react/HEAD/.env.staging"
+  },
+  {
+   "host": "excalidraw-room-persistence.firebaseio.com",
+   "base": "https://excalidraw-room-persistence.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "yaseen-docs-app"
+   ],
+   "evidence": "https://raw.githubusercontent.com/yaseenarshad/yaseen-docs-app/HEAD/engine/.env.production"
+  },
+  {
+   "host": "data-repository-932c1-default-rtdb.firebaseio.com",
+   "base": "https://data-repository-932c1-default-rtdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Proyecto03-Dashboard"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ro…ase.ts"
+  },
+  {
+   "host": "agentesgrok.com",
+   "base": "https://agentesgrok.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "meu-bot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/diegofornalha/meu-bot/HEAD/conta-api/wrangler.toml"
+  },
+  {
+   "host": "conta.agentesgrok.com",
+   "base": "https://conta.agentesgrok.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "meu-bot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/diegofornalha/meu-bot/HEAD/conta-api/wrangler.toml"
+  },
+  {
+   "host": "auth.agentesgrok.com",
+   "base": "https://auth.agentesgrok.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "meu-bot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/diegofornalha/meu-bot/HEAD/conta-api/wrangler.toml"
+  },
+  {
+   "host": "console.agentesgrok.com",
+   "base": "https://console.agentesgrok.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "meu-bot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/diegofornalha/meu-bot/HEAD/conta-api/wrangler.toml"
+  },
+  {
+   "host": "rhythm-3ef06.firebaseio.com",
+   "base": "https://rhythm-3ef06.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "CodeX"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Jaagrav/CodeX/HEAD/src/components/firebase.js"
+  },
+  {
+   "host": "console.cloud.google.com",
+   "base": "https://console.cloud.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "codepilot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/CodePilotai/codepilot/HEAD/services.config.js"
+  },
+  {
+   "host": "register.windsurf.com",
+   "base": "https://register.windsurf.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "9router-pro",
+    "NovaRoute",
+    "xrouter"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gi…urf.js"
+  },
+  {
+   "host": "server.codeium.com",
+   "base": "https://server.codeium.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "9router-pro",
+    "NovaRoute",
+    "xrouter"
+   ],
+   "evidence": "https://raw.githubusercontent.com/gi…uth.js"
+  },
+  {
+   "host": "tenor.googleapis.com",
+   "base": "https://tenor.googleapis.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "YukiBot-MD"
+   ],
+   "evidence": "https://raw.githubusercontent.com/iamDestroy/YukiBot-MD/HEAD/cmds/stickers/emojimix.js"
+  },
+  {
+   "host": "sheets.googleapis.com",
+   "base": "https://sheets.googleapis.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "poncho"
+   ],
+   "evidence": "https://raw.githubusercontent.com/argob/poncho/HEAD/src/js/gapi-sheet-data/gapi-sheet-data.js"
+  },
+  {
+   "host": "calendar.google.com",
+   "base": "https://calendar.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "LumaBrowser"
+   ],
+   "evidence": "https://raw.githubusercontent.com/amurgola/LumaBrowser/HEAD/extensions/personal-hub/calendar/providers/GoogleSessionCalendarProvider.js"
+  },
+  {
+   "host": "translate.googleapis.com",
+   "base": "https://translate.googleapis.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "agy-powertools"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Wh…tor.mjs"
+  },
+  {
+   "host": "vuefire-auth-example.firebaseio.com",
+   "base": "https://vuefire-auth-example.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "vuefire-auth-demo"
+   ],
+   "evidence": "https://raw.githubusercontent.com/chrisbraddock/vuefire-auth-demo/HEAD/index.html"
+  },
+  {
+   "host": "admin-panel-76a17-default-rtdb.firebaseio.com",
+   "base": "https://admin-panel-76a17-default-rtdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "admin-panel-react-firebase"
+   ],
+   "evidence": "https://raw.githubusercontent.com/muhammadhurarah/admin-panel-react-firebase/HEAD/public/firebase-messaging-sw.js"
+  },
+  {
+   "host": "waa-pa.clients6.google.com",
+   "base": "https://waa-pa.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "AIStudioToAPI"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Na…_go.go"
+  },
+  {
+   "host": "alkalimakersuite-pa.clients6.google.com",
+   "base": "https://alkalimakersuite-pa.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "AIStudioToAPI"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Na…_go.go"
+  },
+  {
+   "host": "kantelabs-threejs.firebaseio.com",
+   "base": "https://kantelabs-threejs.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Music-Visualizer"
+   ],
+   "evidence": "https://raw.githubusercontent.com/KanteLabs/Music-Visualizer/HEAD/index.html"
+  },
+  {
+   "host": "realtime-database-d8707-default-rtdb.firebaseio.com",
+   "base": "https://real…tdb.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Nova"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Br…ase.js"
+  },
+  {
+   "host": "people-pa.clients6.google.com",
+   "base": "https://people-pa.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Osint-ToolKit"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ayxkaddd/Osint-ToolKit/HEAD/services/mailbox_service.py"
+  },
+  {
+   "host": "photos.google.com",
+   "base": "https://photos.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Osint-ToolKit"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ayxkaddd/Osint-ToolKit/HEAD/services/mailbox_service.py"
+  },
+  {
+   "host": "geminiweb-pa.clients6.google.com",
+   "base": "https://geminiweb-pa.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "agy-proxy"
+   ],
+   "evidence": "https://raw.githubusercontent.com/kq…est.py"
+  },
+  {
+   "host": "gemini.google.com",
+   "base": "https://gemini.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "agy-proxy"
+   ],
+   "evidence": "https://raw.githubusercontent.com/kq…est.py"
+  },
+  {
+   "host": "api.partiful.com",
+   "base": "https://api.partiful.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "partiful-api-mcp-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/cotletdev/partiful-api-mcp-server/HEAD/partiful_api_mcp/partiful/client.py"
+  },
+  {
+   "host": "partiful.com",
+   "base": "https://partiful.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "partiful-api-mcp-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/cotletdev/partiful-api-mcp-server/HEAD/partiful_api_mcp/app.py"
+  },
+  {
+   "host": "playbooks-pa.clients6.google.com",
+   "base": "https://playbooks-pa.clients6.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "openshelf"
+   ],
+   "evidence": "https://raw.githubusercontent.com/SanHsien/openshelf/HEAD/openshelf/playbooks.py"
+  },
+  {
+   "host": "play.google.com",
+   "base": "https://play.google.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "openshelf"
+   ],
+   "evidence": "https://raw.githubusercontent.com/SanHsien/openshelf/HEAD/openshelf/playbooks.py"
+  },
+  {
+   "host": "esm.run",
+   "base": "https://esm.run/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Synapse"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Sa…ot1.php"
+  },
+  {
+   "host": "laravel6-94e18.firebaseio.com",
+   "base": "https://laravel6-94e18.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "laravel_nuxt_api"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ma…se5.js"
+  },
+  {
+   "host": "compltit-2019.firebaseio.com",
+   "base": "https://compltit-2019.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "task-manager"
+   ],
+   "evidence": "https://raw.githubusercontent.com/RezaulAlamOni/task-manager/HEAD/resources/js/init-firebase.js"
+  },
+  {
+   "host": "shorttermrental-8c9e6.firebaseio.com",
+   "base": "https://shorttermrental-8c9e6.firebaseio.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "task-manager"
+   ],
+   "evidence": "https://raw.githubusercontent.com/RezaulAlamOni/task-manager/HEAD/resources/js/firebase-messaging-sw.js"
+  },
+  {
+   "host": "busapp.avianjay.sbs",
+   "base": "https://busapp.avianjay.sbs/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "yetanotherbusapp"
+   ],
+   "evidence": "https://raw.githubusercontent.com/YetAnotherBusDeveloper/yetanotherbusapp/HEAD/lib/core/firebase_bootstrap.dart"
+  },
+  {
+   "host": "i.discogs.com",
+   "base": "https://i.discogs.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Sonaa"
+   ],
+   "evidence": "https://raw.githubusercontent.com/massivemedias/Sonaa/HEAD/src/data/labels-actu.json"
+  },
+  {
+   "host": "www.discogs.com",
+   "base": "https://www.discogs.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Sonaa"
+   ],
+   "evidence": "https://raw.githubusercontent.com/massivemedias/Sonaa/HEAD/src/data/labels-actu.json"
+  },
+  {
+   "host": "1f916.ai",
+   "base": "https://1f916.ai/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "1f916"
+   ],
+   "evidence": "https://raw.githubusercontent.com/1f…-14.jsonl"
+  },
+  {
+   "host": "octopart.com",
+   "base": "https://octopart.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "esp32-web-radio"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Li…dio.BomDoc"
+  },
+  {
+   "host": "player.cuevana3.eu",
+   "base": "https://player.cuevana3.eu/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "webstreamr"
+   ],
+   "evidence": "https://raw.githubusercontent.com/webstreamr/webstreamr/HEAD/src/source/__fixtures__/Cuevana/https:ww1.cuevana3.isepis…o-1"
+  },
+  {
+   "host": "agent.teleai.com.cn",
+   "base": "https://agent.teleai.com.cn/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "dsh-codearts-auth"
+   ],
+   "evidence": "https://raw.githubusercontent.com/an…uct.ts"
+  },
+  {
+   "host": "relay.yevgeni.eu.cc",
+   "base": "https://relay.yevgeni.eu.cc/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Trace"
+   ],
+   "evidence": "https://raw.githubusercontent.com/To…ngs.jsx"
+  },
+  {
+   "host": "web-gateway.booksy.com",
+   "base": "https://web-gateway.booksy.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "booksy-api-mcp-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/cotletdev/booksy-api-mcp-server/HEAD/booksy_api_mcp/booksy/client.py"
+  },
+  {
+   "host": "dkorablin",
+   "base": "https://dkorablin/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Plugin.ByteCodeView",
+    "Plugin.WcfClient"
+   ],
+   "evidence": "https://raw.githubusercontent.com/DKorablin/Plugin.ByteCodeView/HEAD/.gitmodules"
+  },
+  {
+   "host": "arthurbeloagelo-afk",
+   "base": "https://arthurbeloagelo-afk/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Repo-Ios-Noob-Pro"
+   ],
+   "evidence": "https://raw.githubusercontent.com/arthurbeloagelo-afk/Repo-Ios-Noob-Pro/HEAD/.git-credentials"
+  },
+  {
+   "host": "developer.android.com",
+   "base": "https://developer.android.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "MvvmHelper"
+   ],
+   "evidence": "https://raw.githubusercontent.com/hegaojian/MvvmHelper/HEAD/gradle.properties"
+  },
+  {
+   "host": "x-access-token",
+   "base": "https://x-access-token/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "grind"
+   ],
+   "evidence": "https://raw.githubusercontent.com/FlorianRiquelme/grind/HEAD/src/observe.rs"
+  },
+  {
+   "host": "nicolazz92",
+   "base": "https://nicolazz92/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "CryptoScalpingBot"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ni…ile"
+  },
+  {
+   "host": "sonarcloud.io",
+   "base": "https://sonarcloud.io/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "idp"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ba…fig.production.yaml"
+  },
+  {
+   "host": "gitee.com",
+   "base": "https://gitee.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Ant-Forest"
+   ],
+   "evidence": "https://raw.githubusercontent.com/TonyJiangWJ/Ant-Forest/HEAD/config.js"
+  },
+  {
+   "host": "images-na.ssl-images-amazon.com",
+   "base": "https://images-na.ssl-images-amazon.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "playground"
+   ],
+   "evidence": "https://raw.githubusercontent.com/an…ils.html"
+  },
+  {
+   "host": "billing.internal.example",
+   "base": "https://billing.internal.example/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "api-surface"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ma…app.py"
+  },
+  {
+   "host": "securityonline.info",
+   "base": "https://securityonline.info/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lightx",
+    "PotatoTool"
+   ],
+   "evidence": "https://raw.githubusercontent.com/po…482.yaml"
+  },
+  {
+   "host": "daios.",
+   "base": "https://daios./v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "reactor-wallet"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ma…ist.json"
+  },
+  {
+   "host": "www.canva.com",
+   "base": "https://www.canva.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "blog"
+   ],
+   "evidence": "https://raw.githubusercontent.com/unhappychoice/blog/HEAD/source/images/ogp_base.png:Zone.Identifier"
+  },
+  {
+   "host": "export-download.canva.com",
+   "base": "https://export-download.canva.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "blog"
+   ],
+   "evidence": "https://raw.githubusercontent.com/unhappychoice/blog/HEAD/source/images/ogp_base.png:Zone.Identifier"
+  },
+  {
+   "host": "download.java.net",
+   "base": "https://download.java.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Mycat2"
+   ],
+   "evidence": "https://raw.githubusercontent.com/My…ile"
+  },
+  {
+   "host": "dzfv99wxq6tx0.cloudfront.net",
+   "base": "https://dzfv99wxq6tx0.cloudfront.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "Lecue-Server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Te…nse.java"
+  },
+  {
+   "host": "amazon.com",
+   "base": "https://amazon.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "CMS-ACME-Phase3"
+   ],
+   "evidence": "https://raw.githubusercontent.com/Ap…ion.yml"
+  },
+  {
+   "host": "www.browserstack.com",
+   "base": "https://www.browserstack.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "SHONiR-CMS",
+    "noty"
+   ],
+   "evidence": "https://raw.githubusercontent.com/needim/noty/HEAD/browserstack-session.json"
+  },
+  {
+   "host": "www.terraform.io",
+   "base": "https://www.terraform.io/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "security_content"
+   ],
+   "evidence": "https://raw.githubusercontent.com/splunk/security_content/HEAD/data_sources/aws_cloudtrail_deletegroup.yml"
+  },
+  {
+   "host": "0.0.0.0",
+   "base": "https://0.0.0.0/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "finmars-core"
+   ],
+   "evidence": "https://raw.githubusercontent.com/finmars-platform/finmars-core/HEAD/local-development/run_documentation.sh"
+  },
+  {
+   "host": "cdn.v2ex.com",
+   "base": "https://cdn.v2ex.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "v2ex-hot-hub"
+   ],
+   "evidence": "https://raw.githubusercontent.com/lo…-01.json"
+  },
+  {
+   "host": "www.v2ex.com",
+   "base": "https://www.v2ex.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "v2ex-hot-hub"
+   ],
+   "evidence": "https://raw.githubusercontent.com/lo…-01.json"
+  },
+  {
+   "host": "assets.buttondown.email",
+   "base": "https://assets.buttondown.email/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "studio-thing"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jthingelstad/studio-thing/HEAD/notes/audits/llm-audit.json"
+  },
+  {
+   "host": "fastly.live.brightcove.com",
+   "base": "https://fastly.live.brightcove.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "ed5ov1.live.opencaster.com",
+   "base": "https://ed5ov1.live.opencaster.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "5ff3d9babae13.streamlock.net",
+   "base": "https://5ff3d9babae13.streamlock.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "upload.wikimedia.org",
+   "base": "https://upload.wikimedia.org/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "145.239.5.177",
+   "base": "https://145.239.5.177/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "i.imgur.com",
+   "base": "https://i.imgur.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player",
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "89.137.197.15",
+   "base": "https://89.137.197.15/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "live.telemadrid.cross-media.es",
+   "base": "https://live.telemadrid.cross-media.es/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "59d39900ebfb8.streamlock.net",
+   "base": "https://59d39900ebfb8.streamlock.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "rnttwmjcin.turknet.ercdn.net",
+   "base": "https://rnttwmjcin.turknet.ercdn.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "rtelevision"
+   ],
+   "evidence": "https://raw.githubusercontent.com/rainygirl/rtelevision/HEAD/resources/seed-playlist.m3u"
+  },
+  {
+   "host": "tzamsbbpygevsdvugdbv.supabase.co",
+   "base": "https://tzamsbbpygevsdvugdbv.supabase.co/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "declic-bite-app"
+   ],
+   "evidence": "https://raw.githubusercontent.com/mi…AD/.env"
+  },
+  {
+   "host": "jmp2.uk",
+   "base": "https://jmp2.uk/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "images.pluto.tv",
+   "base": "https://images.pluto.tv/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "tv.ondadigital.pe",
+   "base": "https://tv.ondadigital.pe/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "stmv4.voxtvhd.com.br",
+   "base": "https://stmv4.voxtvhd.com.br/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "170.82.202.31",
+   "base": "https://170.82.202.31/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "stream.radiosmundiales.com",
+   "base": "https://stream.radiosmundiales.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "i.ibb.co",
+   "base": "https://i.ibb.co/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "177.52.24.163",
+   "base": "https://177.52.24.163/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "tv2.fastcast4u.com",
+   "base": "https://tv2.fastcast4u.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "rjr-fame.akamaized.net",
+   "base": "https://rjr-fame.akamaized.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "122.248.43.242",
+   "base": "https://122.248.43.242/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "stream.mcquack.net",
+   "base": "https://stream.mcquack.net/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "88.212.15.19",
+   "base": "https://88.212.15.19/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "aenetworks-insidecrime-rakuten.amagi.tv",
+   "base": "https://aenetworks-insidecrime-rakuten.amagi.tv/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "en.imamhossaintv.com",
+   "base": "https://en.imamhossaintv.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv",
+   "base": "https://amg0…095.playout.now3.amagi.tv/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "v2.tustrea",
+   "base": "https://v2.tustrea/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "media4.tripsmarter.com",
+   "base": "https://media4.tripsmarter.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "takeoff.jetstre.am",
+   "base": "https://takeoff.jetstre.am/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "IPTV-Player"
+   ],
+   "evidence": "https://raw.githubusercontent.com/jo…ist.m3u"
+  },
+  {
+   "host": "dcgrjhqwuekusptmxfiw.supabase.co",
+   "base": "https://dcgrjhqwuekusptmxfiw.supabase.co/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "home-server"
+   ],
+   "evidence": "https://raw.githubusercontent.com/fd…dex.js"
+  },
+  {
+   "host": "static.example.com",
+   "base": "https://static.example.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "vitrine"
+   ],
+   "evidence": "https://raw.githubusercontent.com/ecrou-exact/vitrine/HEAD/site/examples.html"
+  },
+  {
+   "host": "projectmood.marianatek.com",
+   "base": "https://projectmood.marianatek.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "capacity-research-tool"
+   ],
+   "evidence": "https://raw.githubusercontent.com/mrkylemac/capacity-research-tool/HEAD/src/config/api.ts"
+  },
+  {
+   "host": "x.com",
+   "base": "https://x.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "farcooler"
+   ],
+   "evidence": "https://raw.githubusercontent.com/taneliang/farcooler/HEAD/crates/core/src/redact.rs"
+  },
+  {
+   "host": "superset.finmars.com",
+   "base": "https://superset.finmars.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "finmars-core"
+   ],
+   "evidence": "https://raw.githubusercontent.com/finmars-platform/finmars-core/HEAD/local-development/run_documentation.sh"
+  },
+  {
+   "host": "dexscreener.com",
+   "base": "https://dexscreener.com/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "afterhours"
+   ],
+   "evidence": "https://raw.githubusercontent.com/0x…ken.json"
+  },
+  {
+   "host": "lczzyelucnfvkicwdbbe.supabase.co",
+   "base": "https://lczzyelucnfvkicwdbbe.supabase.co/v1",
+   "keys_found": 1,
+   "working_key": null,
+   "models_count": 0,
+   "models_sample": [],
+   "chat_http": "",
+   "nonce_ok": false,
+   "snippet": "",
+   "repos": [
+    "AYOKA-MARKET"
+   ],
+   "evidence": "https://raw.githubusercontent.com/16…AD/.env"
+  }
+ ]
+}
