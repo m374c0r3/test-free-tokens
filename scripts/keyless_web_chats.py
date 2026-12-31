@@ -100,12 +100,41 @@ def deepai(prompt):
     return st, out.strip()[:200]
 
 
+# ---------------------------------------------------------------- Inflection Pi
+def inflect_pi(prompt):
+    """pi.ai: POST /api/chat/start -> sid + cookies (x-api-version: 3),
+    затем POST /api/chat {"text","conversation","mode":"BASE"} -> SSE `data: {"text":...}`.
+    Куки обязательны: без них второй запрос даёт 401 Unauthorized.
+    """
+    import http.cookiejar
+    import urllib.request as ur
+    cj = http.cookiejar.CookieJar()
+    op = ur.build_opener(ur.HTTPCookieProcessor(cj))
+    h = {"Content-Type": "application/json", "Accept": "application/json",
+         "x-api-version": "3", "User-Agent": UA_CHROME,
+         "Origin": "https://pi.ai", "Referer": "https://pi.ai/talk"}
+    r = ur.Request("https://pi.ai/api/chat/start", data=b"{}", headers=h, method="POST")
+    d = json.loads(op.open(r, timeout=30).read())
+    sid = d["conversations"][0]["sid"]
+    body = json.dumps({"text": prompt, "conversation": sid, "mode": "BASE"}).encode()
+    r2 = ur.Request("https://pi.ai/api/chat", data=body, headers=h, method="POST")
+    try:
+        with op.open(r2, timeout=90) as resp:
+            st, out = resp.status, resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", "replace")[:200]
+    txt = "".join(json.loads(m)["text"] for m in re.findall(r'data: (\{"text":.*?\})', out))
+    return st, txt[:200]
+
+
 PROVIDERS = [
     ("chatjimmy", chatjimmy, "https://chatjimmy.ai/api/chat"),
     ("phindai", phindai, "https://phindai.org/wp-json/phind/v1/chat"),
     ("yqcloud", yqcloud, "https://api.binjie.fun/api/generateStream"),
     ("deepai", deepai, "https://api.deepai.org/hacking_is_a_serious_crime"),
+    ("inflect-pi", inflect_pi, "https://pi.ai/api/chat"),
 ]
+
 
 if __name__ == "__main__":
     nonce = "OK-" + "".join(random.choice("abcdefghijkmnpqrstuvwxyz23456789") for _ in range(5))

@@ -3280,6 +3280,11 @@
     "models": "GET /api/models -> llama3.1-8B (owned_by Taalas Inc.)",
     "result": "200 'Paris' на вопрос о столице Франции; хвост <|stats|>; слабая промпт-верность",
     "proxy": "peanutsplash/chatjimmy2api (Vercel Edge, OpenAI-фасад)"
+   },
+   "pi_ai": {
+    "flow": "POST https://pi.ai/api/chat/start (x-api-version: 3) -> sid + cookies; POST https://pi.ai/api/chat {text, conversation: sid, mode: BASE}",
+    "result": "200 SSE -> data:{\"text\":\"OK\"} + {\"text\":\"-huefa\"} (nonce OK-huefa); cookies обязательны, без них 401",
+    "note": "mode BASE/CONTEXT; анонимный лимит Pi ~3 сообщения"
    }
   },
   "broken": {
@@ -3288,7 +3293,10 @@
    "chat-gpt-oss": "HTML-редирект на /api/message, битый SSL",
    "copilot_ws": "WS подключается (remainingTurns 1000), но отдаёт заглушку 'Copilot moved to a new app'",
    "opera_aria": "401 invalid_client на anonymous client_credentials",
-   "qwen": "нужен bx-ua+HAR; chat.qwen.ai/api -> 504 alibaba-ga"
+   "qwen": "нужен bx-ua+HAR; chat.qwen.ai/api -> 504 alibaba-ga",
+   "arena_ai": "POST /nextjs-api/stream/create-evaluation -> 401 {message: User not found}: нужен cf_clearance/гослоу из браузера (сайт под Cloudflare-капчей)",
+   "meta_ai": "www.meta.ai отдаёт 403 JS-challenge (executeChallenge) до GraphQL doc_id 7783822248314888; lsd/fb_dtsg не получить без браузера",
+   "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW"
   }
  }
 }
