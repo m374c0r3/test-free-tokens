@@ -159,8 +159,18 @@ tinfoil/gpt-oss-120b   400 ERR_BAD_REQUEST
 | `Olala-v1.0-translate` | 400 `source_language field is required` — специализированный переводчик со схемой |
 | `clef-flash`, `solaria-3` | 404 `model_not_found` (есть только в листинге, в каталоге 33 записи — 2 фантома) |
 
+### LLM7 — уточнено 2026-12-31
+
+`https://api.llm7.io/v1/models` отдаёт **78 id** (`gpt-6-luna`, `claude-opus-5.5`, `gemini-4-neon`, `glm-5.4`, `kimi-k3`, `deepseek-v4.1-flash`, `minimax-m3` …). Но **без ключа работают только `turbo`-модели** — фактически один `gpt-oss`-класс:
+
+```
+gpt-oss:20b     анонимно, пул общий: после запроса -> "retry in 46 seconds" / "81998 seconds"
+gpt-oss:120b    "This model requires a funded account or an active subscription" (pro_access_required)
+gpt-6-luna / claude-haiku-4-5 / gemini-4-neon и остальные 74  -> 401 "Missing API key"
+```
+
 ### Хрупкие / с оговорками
-- **LLM7.io** `https://api.llm7.io/v1` — без ключа отвечает только turbo-пул; один запрос `gpt-oss:20b` прошёл (200), затем `429 free token allowance reached`. `gen.pollinations.ai` теперь требует ключ (401).
+- **LLM7.io** `https://api.llm7.io/v1` — см. выше: анонимно только `gpt-oss`-пул (401 по 76 id). `gen.pollinations.ai` теперь требует ключ (401).
 - **BlockRun** free-модели часто отдают `429 Free model capacity exhausted` — это не поломка, а переполнение пула; повтор через пару секунд проходит.
 - **OVH** 2 RPM на модель: второй запрос в ту же минуту = 429. Держать per-model cooldown.
 - **AI Horde**: `koboldcpp/Qwen4-35B-A3B`, `koboldcpp/gemma-4-31B-it-heretic` → 503 `no_eligible_worker`; `MiMo-V2.6-Distill-Qwen-9B` → 404.
