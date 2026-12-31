@@ -3673,5 +3673,42 @@
    "vlm-run"
   ],
   "note": "из 8 «anonymous» в каталоге: pollinations переехал на gen.pollinations.ai (нужен ключ, 401), upstage закрыл аноним (401), jina keyless только r.jina.ai (Reader), vlm-run отсюда 403 (Cloudflare/гео)"
+ },
+ "freellmapi_link_sweep_2026_12_31": {
+  "catalog": "data/freellmapi-link-data.json (2026-12-30, 259 сайтов)",
+  "probed": 115,
+  "models_200": 32,
+  "chat_401_all": 29,
+  "codes": {
+   "401": 62,
+   "200": 32,
+   "404": 10,
+   "000": 6,
+   "403": 3,
+   "502": 1,
+   "400": 1
+  },
+  "biggest": {
+   "api.opper.ai/v1": 1215,
+   "api.trustedrouter.com/v1": 1114,
+   "api.infron.ai/v1": 638,
+   "aihubmix.com/v1": 622,
+   "api.rout.my/v1": 189,
+   "api.euron.one/v1": 182,
+   "api.openany.si/v1": 172,
+   "api.smartoken.io/v1": 105,
+   "api.stdcmpt.com/v1": 83,
+   "api.openference.com/v1": 77,
+   "api.sybil.com": 74,
+   "api.malibu.tech/v1": 62,
+   "router.bynara.id": 55,
+   "ollama.com/v1": 30
+  },
+  "non_401": {
+   "api.rout.my/v1": "403 Forbidden",
+   "gate.joingonka.ai/v1": "402 Demo unavailable",
+   "logfare.ai/v1": "405 (модель logfare/shut-down — сервис закрыт)"
+  },
+  "verdict": "keyless чатов в этом каталоге нет; 29 публичных каталогов моделей для сверки id"
  }
 }

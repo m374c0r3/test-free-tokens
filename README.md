@@ -697,6 +697,46 @@ gpt-6-luna / claude-haiku-4-5 / gemini-4-neon и остальные 74  -> 401 "
 `api.cerebras.ai/v1`, `api.mistral.ai/v1`, `api.deepseek.com/v1`, `api.sea-lion.ai/v1`,
 `api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
 `api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
+Новое 2026-12-31: **сплошная сверка каталога `freellmapi.link`** (`data.json` от 2026-12-30, 259 сайтов):
+из 115 шлюзов с `base_url`, которых ещё не было в README, **32 отдают публичный `/models` → 200**
+(остальные: 62 × 401, 10 × 404, 6 × DNS/таймаут, 3 × 403, 1 × 502, 1 × 400; `ai21`, `livekit`, `zylo-api` — 200, но пустой список).
+Все 29 с непустым каталогом **проверены чатом**: у всех `401` (`403` у `rout.my`, `402` у `gate.joingonka.ai`,
+`405` у `logfare.ai`). Крупнейшие каталоги:
+
+| Публичный `/models` (200) | Моделей | Пример id | Чат без ключа |
+|---|---|---|---|
+| `api.opper.ai/v1` | 1 215 | `alibaba:eu/qwen3.8-flash` | 401 |
+| `api.trustedrouter.com/v1` | 1 114 | `trustedrouter/auto` | 401 |
+| `api.infron.ai/v1` (= `llm.onerouter.pro`) | 638 | `openai/gpt-6-luna` | 401 |
+| `aihubmix.com/v1` | 622 | `auto` | 401 |
+| `api.rout.my/v1` | 189 | `google/gemini-3.1-pro-preview` | **403** |
+| `api.euron.one/v1` (EURI) | 182 | `euri-auto` | 401 |
+| `api.openany.si/v1` | 172 | `DeepSeek-V4-Flash` | 401 |
+| `api.malibu.tech/v1` | 62 | `glm-5.3-flash-uncensored` | 401 |
+| `router.bynara.id` | 55 | `claude-haiku-5.5` | 401 |
+| `ollama.com/v1` | 30 | `deepseek-v4.1-flash:1017` | 401 |
+| `api.inferway.ai/v1` | 29 | `anthropic/claude-fable-5.2` | 401 |
+| `api.nexroute.ai`/`nexroute.run` | 27 | `aura-2-en` | 401 |
+| `api.neuralwatt.com/v1` | 26 | `qwen-3.8-27b` | 401 |
+| `api.norefuse.org/v1` | 22 | `norefuse-smart-1m` | 401 |
+| `api.abliteratedllm.dev/v1` | 17 | `glm-5.3-flash-abliterated` | 401 |
+| `smartrouterai.com/v1` | 17 | `sra/deepseek-v4.1-flash` | 401 |
+| `api.router9.com/v1` | 13 | `z-ai/glm-5.3` | 401 |
+| `bee.heossi.com/v1` | 13 | `bee-cell` | 401 |
+| `api.kitani.ai/v1` | 10 | `google/gemma-4-e2b-it` | 401 |
+| `api.commentllm.com/v1` | 10 | `comment-glm-5.3` | 401 |
+| `api.smartoken.io/v1` | 105 | `deepseek-v4.1-flash` | 401 |
+| `api.openference.com/v1` | 77 | `DeepSeek-V4.1-Flash-1214` | 401 |
+| `api.sybil.com` (`api.hub.sybil.com`) | 74 | `Qwen/Qwen3-8B` | 401 |
+| `api.stdcmpt.com/v1` | 83 | `StandardCompute` | 401 |
+| `gate.joingonka.ai/v1` | 3 | `zai-org/GLM-5.3-Flash` | **402** (demo unavailable) |
+| `abliterator.ai`, `ablitllm.com` | 2 | `kimi-k3.1-pro-abliterated` | 401 |
+| `inference.freepi.ai/v1` | 1 | `deepseek-v4.1-flash` | 401 |
+| `logfare.ai/v1` | 1 | `logfare/shut-down` | **405** (сервис закрыт) |
+
+Итого по каталогу: **0 keyless-чатов, но 29 публичных каталогов моделей** — полезно для сверки id и для
+минтинга ключей (у большинства «trial/free credit», регистрация без карты).
+
 Новое 2026-12-31 из `pacocartones/free-llm-api-hub` (`data/providers.json`, 99 провайдеров, generated 2026-12-22,
 сверено с нашим README): **6 новых шлюзов с публичным `/models` → 200, чат → 401**:
 `api.berget.ai/v1` (15 моделей, `deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored`), `api.entrim.ai/v1` (8),
