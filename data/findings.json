@@ -3137,5 +3137,37 @@
   ],
   "empty_budget": "5 хостов с reasoning-моделями (qwen3.8-27b, gemma-4-26b-a4b-qat, gpt-oss-20b, muse-glimmer-1.5): content='' при max_tokens 20 — нужен больший бюджет",
   "cloud_gateway_ollama": "несколько Ollama-хостов тянут ':cloud'-теги (glm-5.3:cloud, deepseek-v4.1-flash:cloud, minimax-m3:cloud, muse-spark-open:cloud) — т.е. бесплатный доступ к облачным моделям чужого аккаунта"
+ },
+ "apillmfree_keyless_2026_12_31": {
+  "base": "https://api.apillmfree.com/v1",
+  "models": [
+   "free-ai"
+  ],
+  "key": "НЕ НУЖЕН",
+  "verified": "model=auto и free-ai -> 200; уникальный промпт 'OK-zz7' -> точный ответ",
+  "same_owner_network": "/v1/models отдаёт related_apis: freeserp.ai (web+site search, no key), freenewsapi.ai/v1/search, semalt, indexjump, rixot, apkapi, redditapp; также keysapiaifree.com и apiaifree.com — тот же free-ai, тот же PHP/8.3.37"
+ },
+ "freeserp_keyless_search_2026_12_31": {
+  "what": "https://freeserp.ai/api.php?index=web&q=...&size=20 — глобальный веб-поиск БЕЗ ключа (bm25_trust, top-100, ~1.3s)",
+  "also": "?index=sites&q=... (~20M хостов)",
+  "verified": "200: blockrun.ai/signal/free-llm-api-no-key-models-you-can-curl, tokenmix, apis.io, faq-домены"
+ },
+ "brave_ask_ai_keyless_protocol": {
+  "source": "github.com/beast-ofcourse/atom-proxy proxy.js",
+  "protocol": "GET search.brave.com/ask/__data.json?q=...&x-sveltekit-invalidated=11 -> tapData.nonce+sig -> /api/tap/v1/new?symmetric_key&nonce&sig -> id -> /api/tap/v1/stream?id&query&symmetric_key -> SSE",
+  "keyless": true,
+  "account_required": false,
+  "status_2026_12_31": "с нашего IP search.brave.com отдаёт 429 'Request refused' (и Node, и браузер); на /ask — капча 'Drag the slider', не пройдена",
+  "atom_proxy_keyless_backends": [
+   "brave",
+   "kilo (api.kilo.ai, 11 free)",
+   "grexlabs (30 free)",
+   "ovh (8)",
+   "pollinations openai-fast",
+   "llm7 gpt-oss:20b",
+   "aihorde koboldcpp/Apertus-v1.5-8B"
+  ],
+  "auto_ip_rotation": "freevpnapp.org/cli (freevpn alternate-ip) при 429 на всех бэкендах",
+  "script": "scripts/brave_ask_ai.mjs"
  }
 }
