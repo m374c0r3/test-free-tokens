@@ -17,6 +17,20 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### 4-й проход Shodan (2026-12-31): +28 IP, 7 новых открытых `/v1`
+
+Запросы через agent-browser: `"llama.cpp" gzip is not supported`, `ollama "Ollama is running"`, `"llama-server"`, `"vllm" "v1/models"`, `"llama.cpp" port:8080`. Собрано 28 IP, всего в репозитории **219 IP** (`data/shodan_ips.txt`). Портскан по `8080,8081,11434,11435,8000,8001,1234,4000,3000,5000,5001,8008,9000,5002,7000`.
+
+| Хост | Модели | Чат без ключа |
+|---|---|---|
+| `141.148.58.13:8080` и `:1234` | `unsloth/Qwen3.5-0.8B-GGUF:Q4_K_M`, `bartowski/SmolLM2-360M-Instruct-GGUF:Q8_0`, `LiquidAI/LFM2-700M-GGUF:Q6_K`, `Jayang/Qwopus3.5-0.8B-v3` | **200 OK** (оба порта) |
+| `72.210.35.241:8080` | `llama-3.1-8b-instruct`, `mistral-nemo-12b`, `qwen2.5-coder-7b-q4` | **200 OK** на `llama-3.1-8b-instruct` и `qwen2.5-coder-7b-q4` |
+| `187.87.177.153:8080` | `qwen-moe-engram` (работает), `qwen-dense`/`qwen-moe`/`inkling-general` → 400 `model is not loaded` | **200 OK** на `qwen-moe-engram` |
+| `13.140.32.49:8080` | `Qwen/Qwen2.5-0.5B-Instruct-GGUF:Q4_K_M`, `SmolLM2-135M`, `LFM2.5-VL-450M` | **200 OK** |
+| `133.4.188.22:8080` | `model-id-0/1/2` | 200, но всегда каноничное «Hello! How can I assist you today?» — похоже на заглушку |
+
+Прочие: `163.15.177.33:8081`, `208.122.193.148:8081`, `78.141.211.96:8081`, `95.216.194.100:8081` → 401; `208.122.193.148:9000`, `209.145.61.152:9000` → 400; `119.45.152.192:8080/8081`, `95.216.194.100:8080` → 404.
+
 ### Новые keyless-находки 2026-12-31 (второй проход)
 
 | Сервис | Base URL | Как получить доступ | Модели (живой 200) | Лимиты / особенности |
