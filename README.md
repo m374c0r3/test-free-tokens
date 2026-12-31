@@ -200,31 +200,28 @@ curl -s https://hopexfreeai.vercel.app/v1/chat/completions \
 ## 1b. Воспроизведение: `python3 scripts/verify_all.py`
 
 Проверяет 24 адреса (21 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
-`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 (после добавления 0vai/HopeXAI/GrexLabs/keysapiai):
+`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 01:2x UTC:
 
 ```
-kilo-gateway      200  1.3s OK    pollinations      200  0.5s OK
-kilo-router       200  1.0s OK    freellmapi-freeai 200  1.5s OK
-blockrun          429  (capacity) flm               200  1.8s OK
-ovh               429  (2 RPM)    apisfreellm       200  0.9s OK
-aihorde           200  33.3s OK   omni-hub          200  0.7s OK
-murakumo          200  1.7s OK    jarvisclaw        200  1.9s OK
-vllm-host-151     200  0.2s OK    llamacpp-141      200  45.2s OK
-llamacpp-72       200  0.6s OK    koboldcpp-108     200  0.7s OK
-litellm-192       200  0.9s OK    ollama-95         200  6.2s OK
-zerovai           200  1.2s (max_tokens 300 — иначе пустой content)
-grexlabs          200  (200/403 CF challenge — ретраить)
-keysapiai         200  OK
+kilo-gateway      200  33.0s       pollinations      200  0.5s  OK
+kilo-router       200   2.3s       freellmapi-freeai 200  1.3s  OK
+blockrun            0  90.2s  (timeout)  flm         200  1.4s  OK
+ovh               429   1.1s  (2 RPM)    apisfreellm  200  0.9s  OK
+aihorde           503  21.8s  (очередь)  omni-hub     200  0.7s  OK
+murakumo          200   1.7s  OK   jarvisclaw        200  2.0s  OK
+vllm-host-151     200   0.4s  OK   llamacpp-141      200 37.0s  OK
+llamacpp-72       200   4.5s  OK   koboldcpp-108     200  0.7s  OK
+litellm-192       200   1.4s  OK   ollama-95         200  1.2s  OK
+zerovai           200   2.7s  OK   grexlabs          200  2.5s  OK
+keysapiai         200   1.1s  OK   apiaifree         200  0.6s  OK
 flopmesh-mint     429  network_enrollment_limit (3 ключа/24 ч на сеть)
-hopexai-mint      200  OK
+hopexai-mint      503  (mint-троттлинг по IP — ключ уже выдан, см. выше)
 ```
 
-**18/21 → 200** на этом прогоне. Флейки: OVH (per-model bucket 2 RPM — пауза 30 s),
-BlockRun (`free model capacity exhausted`), FLOPMesh (3 ключа/24 ч на сеть, ключ выдаётся один раз),
-GrexLabs (Cloudflare challenge на части запросов).
-
-Первый прогон (до добавления новых маршрутов) дал 17/19 → 200. BlockRun иногда отвечает развёрнуто
-(`OK". The user says: "Reply with exactly` — т.е. модель не совсем послушна).
+**19/24 → 200**. Флейки (все с восстановлением при повторе):
+OVH 429 (2 RPM на модель), BlockRun (таймаут/`free model capacity exhausted`),
+AI Horde 503 `no_eligible_worker` (очередь, на втором прогоне 200 за 33 с),
+FLOPMesh 429 (3 ключа/24 ч на сеть), HopeXAI 503 (троттлинг генерации ключей по IP).
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
