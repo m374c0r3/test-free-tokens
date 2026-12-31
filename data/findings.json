@@ -2968,5 +2968,83 @@
   "https://github.com/magnumopuscloud-eng/MagnumOpusRouter (198 моделей / 69 провайдеров, zero-key router)",
   "https://github.com/kaiser-data/free-llm-proxy-router",
   "https://github.com/rockbenben/free-llm-intel"
+ ],
+ "grexlabs_keyless_2026_12_31": {
+  "base": "https://www.grexlabs.in/api/v1  (документация: /free-anonymous-api, обновлено 2026-12-04)",
+  "models_total": 304,
+  "free_models": 21,
+  "free_models_list": [
+   "auto:free",
+   "deepseek/deepseek-v4:free",
+   "nvidia/nemotron-3-ultra-550b:free",
+   "meta/llama-3.2-3b:free",
+   "google/gemma-3-4b:free",
+   "meta/llama-3-70b:free",
+   "mistralai/mistral-small-2409:free",
+   "meta/llama-4-maverick:free",
+   "moonshotai/kimi-k4:free",
+   "zhipu/glm-5.3:free",
+   "deepseek/deepseek-r2:free",
+   "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "baidu/ernie-5.5-flash-preview:free",
+   "nvidia/nemotron-3.5-super-vl:free",
+   "nvidia/nemotron-3.5-lightning:free",
+   "particle-ai/particle-1:free",
+   "inclusionai/ling-3.2-flash:free",
+   "recursive/flint-v1.0:free",
+   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "google/gemma-4-31b-it:free",
+   "google/gemma-4-26b-a4b-it:free"
+  ],
+  "verified_200_OK": "20 из 21 (все, кроме google/gemma-4-26b-a4b-it:free -> 503 'All LLM providers are unavailable' attempts cehpoint 401/keplerbig 429/blockrun 429/kepler 429)",
+  "sample": "auto:free, deepseek/deepseek-v4:free, nvidia/nemotron-3-ultra-550b:free, moonshotai/kimi-k4:free, zhipu/glm-5.3:free, deepseek/deepseek-r2:free, meta/llama-4-maverick:free, mistralai/mistral-small-2409:free, google/gemma-3-4b:free, meta/llama-3-70b:free, baidu/ernie-5.5-flash-preview:free, particle-ai/particle-1:free, inclusionai/ling-3.2-flash:free, recursive/flint-v1.0:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-31b-it:free",
+  "limits_per_docs": "20 req / 10 s, 60/min, 100 req/UTC-день на IP; SSE-стриминг и vision работают; /api/v1/search и /api/v1/images/generations тоже keyless (200, images provider a0)",
+  "gate": "`sk-gl-` ключ обязателен только для платных моделей; без ключа работают ТОЛЬКО id с суффиксом `:free` плюс `auto:free`. Иначе 401 'This model requires a valid GrexLabs API key (sk-gl-...)'",
+  "flakiness": "Cloudflare иногда отдаёт 403 'Just a moment...' (cf-mitigated: challenge); через браузерный fetch проходит всегда — нужен ретрай",
+  "sources": [
+   "https://www.grexlabs.in/free-anonymous-api",
+   "https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo"
+  ]
+ },
+ "keysapiai_keyless_2026_12_31": {
+  "base": "https://api.keysapiaifree.com/v1",
+  "models": [
+   "free-ai"
+  ],
+  "key": "не нужен (PHP/8.3.37, Cloudflare; x-related-apis: freeserp.ai, freenewsapi.ai, semalt, rixot, apkapi — сеть сервисов одного владельца)",
+  "limits_hdr": "x-ratelimit-limit-requests: 10000, x-ratelimit-limit-tokens: 10000000",
+  "verified": "4 запроса подряд -> 200, content='OK'"
+ },
+ "rexua_2026_12_31": {
+  "base": "https://rexua.vercel.app/v1",
+  "models": [
+   "hy3",
+   "mimo-v2.5",
+   "deepseek-v4-flash"
+  ],
+  "chat": "500 FUNCTION_INVOCATION_FAILED (hkg1:iad1) на всех 3",
+  "models_noauth": "200"
+ },
+ "pollinations_classic_2026_12_31": {
+  "keyless_endpoint": "POST https://text.pollinations.ai/openai/chat/completions (или /openai), model=openai-fast -> реально исполняет gpt-6-luna-classic",
+  "caching": "ответы кэшируются (cache-control: max-age=31536000, x-cache: HIT, x-cache-date 2026-12-10) — одинаковый промпт отдаётся из кэша мгновенно",
+  "limits_devto": "1 текстовый запрос / 45 с, 100 ответов/сутки на IP, промпт 16k символов, ответ до 1500 токенов",
+  "errors_seen": "свежий уникальный промпт: 503 'The Classic API is at its limit right now. Retry after 10s' и 403 'Classic text isn't available from your region right now'",
+  "gen_endpoint": "https://gen.pollinations.ai/v1/chat/completions НЕ бесплатный: 401 'A valid API key is required' (ключ на enter.pollinations.ai или x402/USDC); /models там — 553 модели"
+ },
+ "vireonix_2026_12_31": "vireonix.ai/v1 (model auto, заявлено 20M input/200k output токенов в час на IP) -> /models и /chat 502 'Vireonix is temporarily unavailable' (3 попытки)",
+ "llmfaucet_2026_12_31": "github.com/llmfaucet/llmfaucet (роутер по keyless-источникам, Authorization: Bearer free) — домены api.llmfaucet.dev и llmfaucet.dev НЕ резолвятся (не задеплоен)",
+ "keenable_public_search_2026_12_31": {
+  "what": "https://api.keenable.ai/v1/search/public — поиск БЕЗ ключа (нужен только заголовок X-Keenable-Title), 10 результатов, mode=pro",
+  "verified": "200: нашёл flm.stonech.at, grexlabs.in, freellmapi.co, dev.to-обзор, 0xzr/freellmpool, mrlupien-ai/free-llm-apis",
+  "note": "приватный /v1/search требует бесплатный ключ (100k req/мес)"
+ },
+ "new_catalogs_2026_12_31": [
+  "https://llms.free/apis (9 verified-free API, ключ после регистрации)",
+  "https://freellmapi.co/free-llm-api-no-signup",
+  "https://github.com/0xzr/freellmpool",
+  "https://github.com/mrlupien-ai/free-llm-apis",
+  "https://github.com/RobertoTornel/free-inference",
+  "https://github.com/peter123023/awesome-free-llm-api"
  ]
 }
