@@ -9,7 +9,7 @@
 | Провайдер | Base URL | Лимиты | Проверенные модели (200 OK) |
 |---|---|---|---|
 | **BlockRun free** | `https://blockrun.ai/v1` | 10 req/min, 100 req/hour на клиента; 9 free-моделей; 402 = оплата по x402 USDC | `nvidia/nemotron-3-super-120b` (131K), `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` (256K), `nvidia/nemotron-3.5-lightning` (1M), `nvidia/nemotron-3-ultra-550b` (1M), `poolside/laguna-xs-2.1` (131K), `nvidia/nemotron-3.5-bolt` (131K, tools), `nvidia/minimax-m3.1-flash` (1M), `stepfun/step-5-preview` (1M), `thinkingmachines/inkling-2-small` (1M) |
-| **Kilo Gateway** | `https://ai-gateway.kilo.ai/api/v1` | 200 req/hour на IP; 12 free-моделей | `recursive/flint-v1.1:free` (262K), `liquid/lfm-3-1.7b:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `kilo-auto/free` (256K, **tools ✅**), `openrouter/free` (200K), `upstage/solar-mini-4-5-free` (524K, **tools ✅**), `~recursive/flint-latest:free` |
+| **Kilo Gateway** | `https://ai-gateway.kilo.ai/api/v1` | 200 req/hour на IP; 12 free-моделей | `recursive/flint-v1.1:free` (262K), `liquid/lfm-3-1.7b:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `kilo-auto/free` (256K, **tools ✅**), `openrouter/free` (200K), `upstage/solar-mini-4-5-free` (524K, **tools ✅**), `~recursive/flint-latest:free`, `particle-ai/particle-1:free` (1M), `nvidia/nemotron-3.5-super-vl:free` (1M, vision), `scaledown/toolcall:free` (1M, требует непустой `tools`), `prime-intellect/intellect-4:free` (1M, 429 у провайдера) |
 | **Kilo Code gateway** | `https://api.kilo.ai/api/gateway` | тот же пул, что и выше | `kilo-auto/free` (200 OK), **`kilo-auto/small`** (200 `OK`, подтверждено 2026-12-31 через stillworks-пульс), `reflection/beam-contributor` (200, пустой content) |
 | **OVHcloud AI Endpoints (anonymous)** | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | **2 RPM на IP на модель**, 33 модели в каталоге, EU | `gpt-oss-20b`, `DeepSeek-V4.1-Flash-1017` (1M), `Mistral-Small-3.2-24B-Instruct-2506`, `Meta-Llama-3_3-70B-Instruct`, `Qwen3.8-27B`, `qwen3-vl-30b-a3b` (vision), `Qwen3.6-27B`, `qwen3.6-35b-a3b`, `gemma-4-26b-a4b`, `nemotron3-nano-30b`, `Qwen3.5-9B`, `Qwen3.5-397B-A17B`, `Qwen2.5-VL-72B-Instruct`, `laguna-xs-2.1`, `nemotron3-omni-30b` |
 | **AI Horde (OpenAI-compatible)** | `https://oai.aihorde.net/v1` | анонимный ключ `0000000000` (или без заголовка); очередь 30–160 s; 2 req/s | `Qwen/Qwen3.8-Flash-Next` (128K, **tools ✅**), `Qwen/Qwen4-35B-A3B`, `koboldcpp/Qwen3.5-4B`, `koboldcpp/Qwen3-8B` |
@@ -401,6 +401,25 @@ FLOPMesh `429 network_enrollment_limit` (3 ключа/24 ч на сеть).
 
 Остальные хосты в этих /24 — только уже известные эталонные (`.55`, `.210`, `.54`, `.101`, `.177`), т.е. пул локальный, не по подсети.
 Вывод `data/pscan_wave12.txt`.
+
+### Kilo Gateway: сверка free-списка с живым `/models` (новое 2026-12-31)
+
+`GET https://api.kilo.ai/api/gateway/models` → 482 строки, из них **12 с `free` в id** (в README их было 8).
+Взято из `0xzr/freellmpool` (`src/freellmpool/providers.toml`, там же порты и пометки `enabled/auto`) и проверено nonce:
+
+| Модель | Контекст | Проверка |
+|---|---|---|
+| `particle-ai/particle-1:free` | 1 048 576 | **200 `OK-j5oc`** |
+| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | **200 `OK-y4ee`** (vision) |
+| `liquid/lfm-3-1.7b:free` | 262 144 | **200 `OK-j5oc`** (со 2-й попытки; 1-я — `429 Provider returned error`) |
+| `~recursive/flint-latest:free` | 262 144 | **200 `OK-j5oc`** |
+| `scaledown/toolcall:free` | 1 000 000 | `400` — «The toolcall model requires a non-empty 'tools' array» |
+| `prime-intellect/intellect-4:free` | 1 048 576 | `429 Provider returned error` (2 попытки) |
+| `nvidia/nemotron-3-ultra-550b-a55b:free`, `z-ai/glm-5.3:free` | — | `404` — «заменена/недоступна» (в списке `providers.toml`, но ушла из каталога) |
+
+Из `providers.toml` также подтверждено: `kilo` и `opencode` ходят **без `Authorization`** (нельзя слать
+placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`); `huggingface` router, `vercel`, `morph`, `aionlabs`, `vaaya`
+без ключа дают 401/502 (проверено), т.е. реально keyless там — только Pollinations/OVH/Kilo/Zen.
 
 ### BlockRun free: 9 моделей, 200 подтверждено поштучно (новое 2026-12-31)
 

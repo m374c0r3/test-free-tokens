@@ -3514,5 +3514,22 @@
    "ovh": "429 2RPM",
    "flopmesh-mint": "429 network_enrollment_limit"
   }
+ },
+ "kilo_free_recheck_2026_12_31": {
+  "catalog": "GET api.kilo.ai/api/gateway/models -> 482 rows, 12 free ids",
+  "new_verified": {
+   "particle-ai/particle-1:free": "OK-j5oc (1M)",
+   "nvidia/nemotron-3.5-super-vl:free": "OK-y4ee (1M, vision)",
+   "liquid/lfm-3-1.7b:free": "OK-j5oc (со 2-й попытки, 1-я 429)",
+   "~recursive/flint-latest:free": "OK-j5oc"
+  },
+  "quirks": {
+   "scaledown/toolcall:free": "400 требует непустой tools",
+   "prime-intellect/intellect-4:free": "429 Provider returned error",
+   "nemotron-3-ultra-550b-a55b:free": "404 ушла",
+   "z-ai/glm-5.3:free": "404 ушла"
+  },
+  "source": "0xzr/freellmpool src/freellmpool/providers.toml (24 провайдера, пометки enabled/auto/auth=none)",
+  "keyless_confirmed_by_401_check": "huggingface router / vercel / morph / aionlabs / vaaya без ключа -> 401/502; реально keyless: pollinations, ovh, kilo, zen"
  }
 }
