@@ -2929,5 +2929,44 @@
   "chatplayground": "app.chatplayground.ai: нужны __client cookie + sid из Clerk __session JWT (или Clerk Bearer JWT). Clerk host clerk.chatplayground.ai, mint path /v1/client/sessions/{sid}/tokens. Проводники: azure (GPT/Claude/Gemini/DeepSeek/Mistral), lmsys (Kimi/Llama/Qwen/Grok/MiniMax/GLM), perplexity.",
   "muse_spark_web_metaai": "wss к www.meta.ai, нужен cookie ecto_1_sess + WS-токен ecto1:* (тот, что в Authorization query). Токен живёт ~5 мин и берётся из HTML страницы meta.ai (прямой fetch даёт 403 JS-challenge — нужен браузер/Playwright). OmniRoute держит token-cache с TTL 4 мин.",
   "note": "Все четыре требуют хоть какой-то cookie/token и не являются no-auth. В 'keyless' их записывать нельзя."
- }
+ },
+ "zero_vai_keyless_2026_12_31": {
+  "base": "https://0vai.vercel.app/api/v1",
+  "models": [
+   "void-v1-flash (120B hybrid MoE VLM reasoning, 1M ctx, 12B active)"
+  ],
+  "key": "не требуется: 12 подряд запросов к /chat/completions без Authorization — все 200",
+  "verified": "content='OK', reasoning_content присутствует; 3 раза подряд OK, при 'hi' возвращает content='' с reasoning (нормально — модель уходит в reasoning)",
+  "note": "На сайте заявлены опциональные free API keys (void_sk_...), но фактически анонимный доступ работает",
+  "src": "github.com/nconfigxz/0vai (README)"
+ },
+ "hopexai_keyless_mint_2026_12_31": {
+  "base": "https://hopexfreeai.vercel.app/v1",
+  "model": "hopexai",
+  "key_mint": "POST https://hopexfreeai.vercel.app/api/keys body {} -> {'id','api_key':'hx_v1.1798678081.…','prefix','created_at'} — БЕЗ аккаунта (бесплатно, троттлинг по IP)",
+  "verified_chat": "200 OK 'OK', usage 87 in / 32 out; 120 req/min на ключ",
+  "features": "Chat Completions + Responses, reasoning_content, reasoning_effort (minimal…maximum), tools, vision, 1M ctx, stateless signed keys",
+  "note": "Тоже ключесный, но ключ минтится анонимно (как FLOPMesh)"
+ },
+ "vlm_run_2026_12_31": "gateway.vlm.run/v1/openai и gateway.vlm.run/openai/chat/completions -> 403 Forbidden (Cloudflare/другой гейт) с нашего IP; раньше был 200",
+ "free_llm_index_ons96_scan_2026_12_31": {
+  "source": "https://raw.githubusercontent.com/ons96/free-llm-index/HEAD/free_llm_providers.json (86 провайдеров, signup-метод: github 12, email 26, invite 10, unknown 35, linuxdo 1, oauth 2)",
+  "endpoints_200": [
+   "aiapi-pro.com/v1 (112, чат 401)",
+   "opencsg.com/aigateway/v1 (25: auto, kimi-k3, qwen3.8-max, deepseek-v4-pro, glm-5.x; чат 401 'token invalid auth type')",
+   "api.impact-relay.com/v1 (48; чат 401)",
+   "api-inference.modelscope.cn/v1 (112)",
+   "api.chatanywhere.tech/v1 401"
+  ],
+  "others": "agentrouter.org — 401 'unauthorized client detected'; 20+ New API панелей на inflight-доменах с 401 Invalid token; aaawinn.xyz / aiyiwei.vip / api.futureppo.top / api.juziai.cc / api.yisama.asia / beizhi.dedyn.io / bmapi.020212.xyz / docode.cc / freeapi.dgbmc.top / kiosapi.com / n.tokeness.dev / new.xinjianya.top / ultrarouter.org / vsllm.com / vyceai.com / x666.me — все 401"
+ },
+ "new_2026_12_31_ecosystem_sources": [
+  "https://computeradar.tech/api/v1/free-llms (19 live $0/$0 моделей; JSON; обновление каждые 6 ч)",
+  "https://github.com/ons96/free-llm-index — машиночитаемый free_llm_providers.json (86 провайдеров)",
+  "https://github.com/mvalentsev/awesome-free-ai-coding (★362, probe-verified, keyless-пробы)",
+  "https://github.com/nconfigxz/0vai + hopexfreeai",
+  "https://github.com/magnumopuscloud-eng/MagnumOpusRouter (198 моделей / 69 провайдеров, zero-key router)",
+  "https://github.com/kaiser-data/free-llm-proxy-router",
+  "https://github.com/rockbenben/free-llm-intel"
+ ]
 }
