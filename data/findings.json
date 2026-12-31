@@ -2761,5 +2761,26 @@
   "repo": "https://github.com/trefeon/warp-relay-pool",
   "idea": "5-релейный Cloudflare WARP egress-пул в 512 МБ VPS (~1.8 MiB RAM на узел), автоповорот узла по 429, поддерживает CONNECT для Zen/Bun TLS",
   "benefit": "OpenCode Zen free-тир считается по IP; N egress IP = N квот"
+ },
+ "shodan_pass6_vllm_2026_12_31": {
+  "query": "\"vllm\" \"\"",
+  "new_ips": 6,
+  "open_v1_200": [
+   {
+    "host": "151.185.34.107:8080",
+    "models": [
+     "Qwen/Qwen4-35B-A3B-FP8",
+     "Qwen/Qwen3.8-27B-FP8"
+    ],
+    "chat": "200 OK на обеих (Qwen4-35B-A3B-FP8 и Qwen3.8-27B-FP8) — самый ценный открытый vLLM-хост за весь поиск"
+   },
+   {
+    "host": "151.185.34.107:8081 / :3000",
+    "models": "/v1/models 200 но 0 id",
+    "chat": "—"
+   }
+  ],
+  "other": "151.185.34.107:5000 -> 403; 176.56.118.119:8080 -> 404",
+  "totals": "232 IP, 121 открытый /v1 с проверенным чатом"
  }
 }
