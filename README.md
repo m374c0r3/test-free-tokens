@@ -686,6 +686,16 @@ gpt-6-luna / claude-haiku-4-5 / gemini-4-neon и остальные 74  -> 401 "
 `api.cerebras.ai/v1`, `api.mistral.ai/v1`, `api.deepseek.com/v1`, `api.sea-lion.ai/v1`,
 `api.llm7.io/v1`, `api.publicai.co/v1`, `api.regolo.ai/v1`, `api.wallabytoken.com/v1`,
 `api.zro.moonmath.ai/v1` (DNS fail), `api.aiapi-pro.com/v1` (DNS fail).
+Новое 2026-12-31 из `pacocartones/free-llm-api-hub` (`data/providers.json`, 99 провайдеров, generated 2026-12-22,
+сверено с нашим README): **6 новых шлюзов с публичным `/models` → 200, чат → 401**:
+`api.berget.ai/v1` (15 моделей, `deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored`), `api.entrim.ai/v1` (8),
+`us-south.ml.cloud.ibm.com/ml/v1` (18, `ibm/granite-3-1-8b-base`), `api.sambanova.ai/v1` (4, `GLM-5.3` 131K),
+`api.inceptionlabs.ai/v1` (4, `mercury-2`), `api.moondream.ai/v1` (1, `moondream3-preview`).
+Ещё 5 — `/models` тоже под ключом (401): `api.upstage.ai/v1`, `api.inference.wandb.ai/v1`, `api.lemonfox.ai/v1`,
+`api.platform.preferredai.jp/v1`, `api.experientiallabs.ai/v1`, `inference.api.nscale.com/v1`, `ark.ap-southeast.bytepluses.com/api/v3`.
+Мёртвые/переехавшие: `lightning.ai/api/v1` → **410 moved** (на платформу), `bedrock-runtime…/openai` и
+`inference.generativeai.us-chicago-1.oci.oraclecloud.com` → 404 (там не OpenAI-слой).
+
 Новое 2026-12-31 из `NostrDanish/freellm-watch`: **`llmtr.com/v1`** (439 моделей в `/models`, чат → `401 {'message':'Missing API key','type':'auth_error'}`), **`api.llmtech.eu/v1`** — `410 {'message':'The LLM Tech API was shut down on 31 October 2026…'}` (и `/models`, и чат).
 
 ### OpenCode Zen — анонимная бесплатная линия (найдена через плагины DSH)

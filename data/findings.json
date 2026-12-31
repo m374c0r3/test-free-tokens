@@ -3623,5 +3623,41 @@
    },
    "note": "самоподписанный сертификат, curl -k; тот же /v1/models и чат"
   }
+ },
+ "paco_free_llm_api_hub_2026_12_31": {
+  "source": "pacocartones/free-llm-api-hub data/providers.json (99 провайдеров, generated 2026-12-22)",
+  "new_public_models_401_chat": {
+   "api.berget.ai/v1": "15 моделей (deepseek-v4.1-flash-uncensored)",
+   "api.entrim.ai/v1": "8",
+   "us-south.ml.cloud.ibm.com/ml/v1": "18 (ibm/granite-3-1-8b-base)",
+   "api.sambanova.ai/v1": "4 (GLM-5.3, 131K)",
+   "api.inceptionlabs.ai/v1": "4 (mercury-2)",
+   "api.moondream.ai/v1": "1 (moondream3-preview)"
+  },
+  "models_401": [
+   "api.upstage.ai/v1",
+   "api.inference.wandb.ai/v1",
+   "api.lemonfox.ai/v1",
+   "api.platform.preferredai.jp/v1",
+   "api.experientiallabs.ai/v1",
+   "inference.api.nscale.com/v1",
+   "ark.ap-southeast.bytepluses.com/api/v3"
+  ],
+  "dead": {
+   "lightning.ai/api/v1": "410 moved",
+   "bedrock-runtime.us-east-1.amazonaws.com/openai": "404",
+   "oci inference.generativeai.us-chicago-1": "404"
+  },
+  "anonymous_in_catalog": [
+   "ovhcloud-ai-endpoints",
+   "jina-ai",
+   "ai-horde",
+   "pollinations",
+   "ocr-space",
+   "upstage",
+   "kilo-gateway",
+   "vlm-run"
+  ],
+  "note": "из 8 «anonymous» в каталоге: pollinations переехал на gen.pollinations.ai (нужен ключ, 401), upstage закрыл аноним (401), jina keyless только r.jina.ai (Reader), vlm-run отсюда 403 (Cloudflare/гео)"
  }
 }
