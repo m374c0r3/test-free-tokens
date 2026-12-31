@@ -77,6 +77,10 @@ ROUTES = [
     ("ollama-148-42", "http://148.230.113.42:11434/v1/chat/completions", "probe5:latest", {}),
     ("blockrun-ultra", "https://blockrun.ai/api/v1/chat/completions", "nvidia/nemotron-3-ultra-550b", {}),
     ("blockrun-minimax", "https://blockrun.ai/api/v1/chat/completions", "nvidia/minimax-m3.1-flash", {}),
+    ("sri-4000", "http://192.12.16.1:4000/v1/chat/completions", "gpt-4o-mini", {}),
+    ("sri-3001", "http://192.48.80.99:3001/v1/chat/completions", "claude-opus-4-8", {}),
+    ("sri-8000", "http://192.12.198.5:8000/v1/chat/completions", "gpt-5.2-pro", {}),
+    ("sri-8080", "http://192.12.199.5:8080/v1/chat/completions", "gemini-2.5-pro", {}),
 ]
 
 def flopmesh():

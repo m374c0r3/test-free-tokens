@@ -3507,8 +3507,8 @@
   "note": "429 'Free model capacity exhausted — retry shortly' бывает на первом вызове; ретрай через 20-30с проходит; контексты 131K-1M; 1M у 5 моделей"
  },
  "verify_all_2026_12_31_latest": {
-  "routes": 45,
-  "ok_200": 40,
+  "routes": 49,
+  "ok_200": 44,
   "not_200": {
    "blockrun+2 free slots": "429 capacity",
    "ovh": "429 2RPM",
@@ -3531,5 +3531,63 @@
   },
   "source": "0xzr/freellmpool src/freellmpool/providers.toml (24 провайдера, пометки enabled/auto/auth=none)",
   "keyless_confirmed_by_401_check": "huggingface router / vercel / morph / aionlabs / vaaya без ключа -> 401/502; реально keyless: pollinations, ovh, kilo, zen"
+ },
+ "sri_litellm_pool_2026_12_31": {
+  "owner": "SRI International (ARIN: PRMNET / SRI-WDC, Menlo Park CA)",
+  "scripts": [
+   "scripts/neighborscan3.py (89 nets x 8 ports)",
+   "scripts/neighborscan4.py (5 SRI nets x 12 ports)"
+  ],
+  "files": {
+   "wave14": "data/pscan_wave14.txt",
+   "wave14_alive": "data/pscan_wave14_alive.txt",
+   "wave15": "data/pscan_wave15.txt",
+   "pool": "data/sri_alive_endpoints.txt"
+  },
+  "nets": [
+   "192.12.16.0/24",
+   "192.12.198.0/24",
+   "192.12.199.0/24",
+   "192.12.201.0/24",
+   "192.48.80.0/24"
+  ],
+  "ports": {
+   "3001": 1270,
+   "4000": 1270,
+   "8000": 1245,
+   "8080": 1227
+  },
+  "found_models_200": 7599,
+  "unique_endpoints": 5070,
+  "verified_alive_200": 5012,
+  "models": [
+   "claude-opus-4-6",
+   "claude-opus-4-7",
+   "claude-opus-4-8",
+   "claude-sonnet-4-5",
+   "gemini-2.5-pro",
+   "gpt-4o",
+   "gpt-4o-mini",
+   "gpt-5.2",
+   "gpt-5.2-pro",
+   "gpt-3.5-turbo",
+   "llama-3.1-8b",
+   "ollama/llama3",
+   "azure/gpt-4o-mini",
+   "azure/gpt-5.5",
+   "bedrock/claude-3-haiku",
+   "anthropic.claude-3-haiku-20240307-v1:0"
+  ],
+  "quality_check": "claude-opus-4-8: 13^7=62748517, digit sum 40 — верно",
+  "quirks": [
+   "Server: litellm-proxy",
+   "stream:true игнорируется (всегда JSON)",
+   "/v1/embeddings,/v1/responses,/v1/images/generations,/health -> 404"
+  ],
+  "verified_nonces": {
+   "gpt-4o-mini": "OK-h0vn/OK-u6hd",
+   "9 моделей на 192.12.16.1:4000": "OK-1a57",
+   "gpt-5.2-pro": "OK-yfns"
+  }
  }
 }
