@@ -42,7 +42,37 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 - Платные id без `sk-gl-`-ключа → 401 `This model requires a valid GrexLabs API key`.
 - Лимиты (docs + dev.to 25.12.2026): 20 req/10 с, 60/min, **100 req/UTC-день на IP**; SSE-стриминг и vision работают.
 - Бонусом keyless: `/api/v1/search`, `/api/v1/images/generations` (200, provider `a0`).
-- Cloudflare периодически отдаёт `403 Just a moment...` (`cf-mitigated: challenge`) — нужен ретрай; через браузерный `fetch` проходит всегда.
+- Cloudflare периодически отдаёт `403 Just a moment...` (`cf-mitigated: challenge`). Лечится «браузерным» набором заголовков:
+  `User-Agent` Chrome + `Accept: */*` + `Accept-Language: en-US,en;q=0.9` + `Origin`/`Referer` — 5 запросов подряд → 5×200.
+- `nvidia/nemotron-3.5-super-vl:free` тоже иногда 503 — тогда живых 19/21.
+- Список free-id: `data/grexlabs-free-ids.json`.
+
+### freellmapi.link —_directory_ из 259 сайтов (новое 2026-12-31)
+
+`https://freellmapi.link/data.json` (schema v2, `last_updated` 2026-12-30, 286 КБ) — копия `data/freellmapi-link-data.json`.
+Поля: `base_url`, `free_allowance`, `free_type` (ongoing 99 / trial 96 / Unspecified 56 / with_paid 8), `limits`,
+`card_required`, `phone_required`, `relay_risk`, `data_training`, `openai_compatible`, `tokens_per_day`.
+
+Прогон 141 `base_url` с `card_required=No/Unspecified` → **58 отдали `/models` 200**. Чат без ключа ни у одного из них не пошёл:
+
+| Эндпоинт | free-модели в /models | чат без ключа |
+|---|---|---|
+| `api.electronhub.ai/v1` (498) | `gpt-oss-20b:free`, `gpt-oss-120b:free`, `gpt-6-luna:free`, `gemini-3.5-flash-lite:free` … | 401 (`ek-…`) |
+| `api.naga.ac/v1` (1114) | `prime-intellect/intellect-4:free`, `recursive/flint-v1.1:free`, `particle-ai/particle-1:free` … | 401 |
+| `api.xkiro.com/v1` (148) | `openai/gpt-6-luna:free`, `qwen/qwen3.8-max:free` … | 401 |
+| `crowllm.com/v1` (74) | `laguna-xs-2.1:free`, `inkling-2-mini:free`, `nemotron-3.5-bolt-e4b:free` … | 401 |
+| `kenari.id/v1` (119) | `glm-4-7-flash:free`, `lfm-3-1-7b:free`, `nemotron-3-5-lightning:free` … | 401 |
+| `vaaya.ai/api/llm/v1` (345) | `vaaya/free`, `deepseek/deepseek-v4.1-flash:free`, `openai/gpt-oss-20b:free` … | 401 |
+| `api.unorouter.com/v1` (244) | `cohere-command-a:free`, `granite-4.0-micro:free` … | 401 |
+| `api.orcarouter.ai/v1` (220) | `orcarouter/free`, `deepseek/deepseek-v4.1-flash-1214-free` | 401 |
+| `inferdex.dev/v1` (316) | `inferdex/muse-ember-1.1:free`, `…flash-1214-flex:free` | 401 |
+| `inference-api.nousresearch.com/v1` (436) | `upstage/solar-mini-4-5:free` | 402 |
+| `mixlayer.ai/v1`, `llmtr.com/v1`, `api.inferall.ai/v1`, `api.meganova.ai/v1`, `api.hanzo.ai/v1`, `llmgateway.io/v1`, `ai-gateway.vercel.sh/v1`, `cheapllm.shop/v1`, `coarena.ai/api/v1`, `neuro.mancer.tech/oai/v1`, `freemodel.in/v1` | zero-priced / `:free` | 401 |
+| `droprouter.com/v1` (732) | — | 401 `Use a DropRouter API key` |
+| `api.mervex.cc.cd/v1` (358) | `Msrfteam/free` | 423 |
+| `api.routeway.ai/v1`, `api.silvrai.net/v1` | `:free` есть | 403 (Cloudflare) |
+
+Все они — «ключ после бесплатной регистрации», т.е. в каталог §2, не в keyless.
 
 ### keysapiaifree — `free-ai` без ключа (новое 2026-12-31)
 

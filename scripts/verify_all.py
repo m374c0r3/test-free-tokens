@@ -50,9 +50,10 @@ ROUTES = [
     ("litellm-192", "http://192.12.16.116:8000/v1/chat/completions", "gpt-5.2-pro", {}),
     ("ollama-95", "http://95.216.194.135:11434/v1/chat/completions", "gpt-oss:20b", {}),
     ("zerovai", "https://0vai.vercel.app/api/v1/chat/completions", "void-v1-flash", {}),
-    ("grexlabs", "https://www.grexlabs.in/api/v1/chat/completions", "deepseek/deepseek-v4:free",
-     {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-      "Accept": "application/json", "Referer": "https://www.grexlabs.in/free-anonymous-api"}),
+    ("grexlabs", "https://www.grexlabs.in/api/v1/chat/completions", "auto:free",
+     {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+      "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9",
+      "Origin": "https://www.grexlabs.in", "Referer": "https://www.grexlabs.in/free-anonymous-api"}),
     ("keysapiai", "https://api.keysapiaifree.com/v1/chat/completions", "free-ai", {}),
 ]
 

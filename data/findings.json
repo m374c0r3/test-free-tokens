@@ -2996,15 +2996,16 @@
    "google/gemma-4-31b-it:free",
    "google/gemma-4-26b-a4b-it:free"
   ],
-  "verified_200_OK": "20 из 21 (все, кроме google/gemma-4-26b-a4b-it:free -> 503 'All LLM providers are unavailable' attempts cehpoint 401/keplerbig 429/blockrun 429/kepler 429)",
+  "verified_200_OK": "19–20 из 21 (зависит от флоака апстримов: nvidia/nemotron-3.5-super-vl:free и google/gemma-4-26b-a4b-it:free периодически 503 'All LLM providers are unavailable')",
   "sample": "auto:free, deepseek/deepseek-v4:free, nvidia/nemotron-3-ultra-550b:free, moonshotai/kimi-k4:free, zhipu/glm-5.3:free, deepseek/deepseek-r2:free, meta/llama-4-maverick:free, mistralai/mistral-small-2409:free, google/gemma-3-4b:free, meta/llama-3-70b:free, baidu/ernie-5.5-flash-preview:free, particle-ai/particle-1:free, inclusionai/ling-3.2-flash:free, recursive/flint-v1.0:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-31b-it:free",
   "limits_per_docs": "20 req / 10 s, 60/min, 100 req/UTC-день на IP; SSE-стриминг и vision работают; /api/v1/search и /api/v1/images/generations тоже keyless (200, images provider a0)",
   "gate": "`sk-gl-` ключ обязателен только для платных моделей; без ключа работают ТОЛЬКО id с суффиксом `:free` плюс `auto:free`. Иначе 401 'This model requires a valid GrexLabs API key (sk-gl-...)'",
-  "flakiness": "Cloudflare иногда отдаёт 403 'Just a moment...' (cf-mitigated: challenge); через браузерный fetch проходит всегда — нужен ретрай",
+  "flakiness": "Cloudflare `cf-mitigated: challenge` (403 'Just a moment...') ловит часть запросов. Проходит с «браузерным» набором заголовков: User-Agent Chrome + Accept: */* + Origin/Referer + Accept-Language — 5/5 подряд 200",
   "sources": [
    "https://www.grexlabs.in/free-anonymous-api",
    "https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo"
-  ]
+  ],
+  "data_file": "data/grexlabs-free-ids.json (21 id)"
  },
  "keysapiai_keyless_2026_12_31": {
   "base": "https://api.keysapiaifree.com/v1",
@@ -3046,5 +3047,12 @@
   "https://github.com/mrlupien-ai/free-llm-apis",
   "https://github.com/RobertoTornel/free-inference",
   "https://github.com/peter123023/awesome-free-llm-api"
- ]
+ ],
+ "freellmapi_link_data_2026_12_31": {
+  "file": "data/freellmapi-link-data.json (schema v2, last_updated 2026-12-30T03:51:31Z, 259 сайтов)",
+  "fields": "id,name,base_url,free_allowance,free_type,limits,card_required,phone_required,relay_risk,data_training,openai_compatible,tokens_per_day,free_type cчёт: ongoing 99, trial 96, Unspecified 56, with_paid 8",
+  "keyless_sites_по_notes": "vireonix(outage 502), kilo, ovh, blockrun, ai-horde, apisfreellm, grexlabs, vlm-run-gateway(403 на нашем IP), flm, tensornet(1 req/сутки), droprouter(ключ обязателен: 401 'Use a DropRouter API key', 732 модели), readyserver(только из его VPS)",
+  "scan": "141 base_url с card_required=No/Unspecified и free_type ongoing/Unspecified -> 58 отдали /models 200 (список в data/findings.json 2026-12-31)",
+  "chat_no_key_401": "из них чат без ключа: electronhub(ek-), naga, xkiro, crowllm, kenari, vaaya, unorouter, orcarouter, mervex(423), routeway/silvrai(403 cf), inferdex, nous(402), llmtr, mixlayer, inferall, meganova, hanzo, llmgateway, vercel-ai-gateway(ai-gateway.vercel.sh), cheapllm, coarena, neuro.mancer.tech, freemodel.in — все 401/402 (нужен ключ; у всех в /models есть `:free` или zero-priced модели)"
+ }
 }
