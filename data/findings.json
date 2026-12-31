@@ -2557,7 +2557,13 @@
    "qwen/qwen3-4b -> timeout 60s"
   ],
   "limits": "ctx 32768, pricing 0/0; промпты/ответы оставляют публичные следы на тестнете (fingerprints)",
-  "limits_key": "POST /v1/free/keys ограничен: 3 ключа в 24 часа на сеть (network_enrollment_limit, 429). Второй запрос с того же IP сразу после первого уже может дать 'This network has reached its limit of 3 keys in 24 hours'"
+  "limits_key": "POST /v1/free/keys ограничен: 3 ключа в 24 часа на сеть (network_enrollment_limit, 429). Второй запрос с того же IP сразу после первого уже может дать 'This network has reached its limit of 3 keys in 24 hours'",
+  "protocols": [
+   "/v1/chat/completions (OpenAI)",
+   "/v1/messages (Anthropic, anthropic-version header) — проверено 200 'OK'",
+   "/v1/responses (OpenAI Responses) — проверено 200 'OK'"
+  ],
+  "gateway_index": "GET https://api.flopmesh.com/v1 -> {name:'FLOPMesh Sponsored Inference Gateway', version:2.0.0, network:'flop-testnet', pool_gpus:76, free_keys:'/v1/free/keys'}"
  },
  "duckduckgo_ai_chat_keyless": {
   "base": "https://duckduckgo.com/duckchat/v1/chat",
@@ -2829,5 +2835,22 @@
   "working_queries": "сводные текстовые запросы без фильтров ('\"llama.cpp\" gzip is not supported', 'ollama \"Ollama is running\"', '\"llama-server\"', '\"koboldcpp\"', '\"vllm\" \"\"', '\"v1/chat/completions\"')",
   "limit": "после ~20 поисков анонимный Shodan начал отдавать 'Error: Please log in to use search filters.' даже на простые запросы и 0 результатов — квота анонимного веб-поиска исчерпана",
   "other_engines": "fofa.info -> 502 Cloudflare, search.censys.io -> 403 FORBIDDEN, netlas.io/search -> 404, ecosia -> Cloudflare 'Just a moment' капча"
+ },
+ "free_llm_catalog_rescan_2026_12_31": {
+  "note": "92 base_url из free-llm.com/catalog.json прогнаны заново; 200 на /models получили 20+ адресов; чат без ключа у всех 401",
+  "new_200_models": [
+   "api.aethercomputee.com/v1 (6: glm-5.3-flash, glm-5.4, deepseek-v4.1-flash, mimo-2.6-flash, claude-fable-5.2, gpt-6.3-astra)",
+   "api.aionlabs.ai/v1 (6 aion-*)",
+   "api.hackrouter.ai/v1 (7, uncensored)",
+   "api.kado.so/v1 (kado)",
+   "api.kiosapi.id/v1 (129, индонезийский прокси)",
+   "api.moark.com/v1 (176, free 100 calls/day но телефонная верификация)",
+   "api.munito.ai/inference/v1 (10, OCR+deepseek)",
+   "api.opentyphoon.ai/v1 (typhoon-v2.5-30b-a3b-instruct, тайский)",
+   "aihubmix.com/v1 (622, *-free: coding-kimi/gemini/glm, 100 RPD анонимной регистрации)",
+   "api.bazaarlink.ai/v1 (150, abliterated-модели)",
+   "ai-gateway.vercel.sh/v1 (572)"
+  ],
+  "signup_requirement_counts": "registration: aethercomputee, kado, kiosapi, moark(phone), opentyphoon, hackrouter, aihubmix, bazaarlink; no: bf16, clod, inferbase, orcarouter, plugsky, runcrate, trueopen, vaaya, jina (но ключ всё равно нужен)"
  }
 }
