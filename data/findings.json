@@ -2922,5 +2922,12 @@
   },
   "verified_count": 14,
   "reprod": "node scripts/cf_playground_chat.mjs '@cf/openai/gpt-120b'   # или любой из models_26"
+ },
+ "web_provider_reversals_2026_12_31": {
+  "huggingchat": "huggingface.co/chat/conversation -> 302 на /oauth/authorize (Clerk-free HF OAuth, client_id 8f1a1d63-...); нужен HF-логин. Анонимного Chat API больше нет (раньше был guest).",
+  "freebuff_codebuff": "POST https://www.codebuff.com/api/v1/freebuff/session с x-freebuff-model и Bearer token; без Authorization -> 401 unauthorized. Токен берётся через browser device-code логин на freebuff.com. Модели маппятся на 'base2-free-*' (deepseek-v4-flash/pro, gpt-5.6-luna, minimax-m3, mimo-v2.5, glm-5.2, kimi-k3-eco, claude-fable-5, muse-spark-1.2).",
+  "chatplayground": "app.chatplayground.ai: нужны __client cookie + sid из Clerk __session JWT (или Clerk Bearer JWT). Clerk host clerk.chatplayground.ai, mint path /v1/client/sessions/{sid}/tokens. Проводники: azure (GPT/Claude/Gemini/DeepSeek/Mistral), lmsys (Kimi/Llama/Qwen/Grok/MiniMax/GLM), perplexity.",
+  "muse_spark_web_metaai": "wss к www.meta.ai, нужен cookie ecto_1_sess + WS-токен ecto1:* (тот, что в Authorization query). Токен живёт ~5 мин и берётся из HTML страницы meta.ai (прямой fetch даёт 403 JS-challenge — нужен браузер/Playwright). OmniRoute держит token-cache с TTL 4 мин.",
+  "note": "Все четыре требуют хоть какой-то cookie/token и не являются no-auth. В 'keyless' их записывать нельзя."
  }
 }
