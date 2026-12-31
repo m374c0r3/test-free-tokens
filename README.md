@@ -578,6 +578,31 @@ Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/open
 
 Сводка по 21 станции: `https://kiwigeorgemini.github.io/checkin-garden/data/sites.json`.
 
+## 2b. Публичные демо-эндпоинты: Hugging Face Spaces (`scripts/hf_space_chat.py`, `hf_space_chat2.py`)
+
+Подсказка Duck.ai «публичные демо-эндпоинты» проверена: у тысяч chat-демо на `*.hf.space`
+открыт **Gradio API без авторизации** — `GET /gradio_api/info` (список эндпоинтов), затем
+`POST /gradio_api/call/<name>` `{"data":[…]}` → `event_id` → `GET /gradio_api/call/<name>/<event_id>` (SSE).
+Скрипты `scripts/hf_space_chat.py` (топ-100 по лайкам) и `hf_space_chat2.py` (223 спейса по 9 поисковым запросам).
+
+**Что реально работает без ключа:**
+
+| Спейс | Эндпоинт | Ответ |
+|---|---|---|
+| `huggingface-projects/llama-2-13b-chat` | `https://huggingface-projects-llama-2-13b-chat.hf.space/gradio_api/call/generate` | стрим `[" OK! "]` → **живой чат без ключа** |
+| `ResembleAI/Chatterbox` | `/gradio_api/call/generate_tts_audio` | 200 `event: complete` + `audio.wav` (TTS, keyless) |
+| `ResembleAI/chatterbox-turbo-demo` | `/gradio_api/call/generate` | 200 + `audio.wav` |
+| `toanthangle/pdf-rag-deepseek-ocr-chatbot` | `/gradio_api/call/chat_response` | 200, но RAG отвечает «нет документа» |
+| `jyz2012/qwenchat` | `/chat_handler` | проксирует **`chat.qwenlm.ai/api/chat/completions`** (у нас 504 — Alibaba-гео) |
+
+**Главный гейт — ZeroGPU-квота на IP (анонимно):**
+`You have exceeded your ZeroGPU quota (90s requested vs. 0s left)` / `exceeded your ZeroGPU runs limit`
+— её отдают ВСЕ ZeroGPU-спейсы (`llama-2-7b-chat`, `deepseek-v4-pro-qwen35-9b-heretic-chat`,
+`DeepSeek-V4-Pro-9B-Heretic-Chat`, `deepseek-v41-uncensored-chat`, `gemma-3-1b-human-like-chat`) после
+первого же прогона с нашего IP. Т.е. канал рабочий, но бесплатный лимит — несколько запусков в сутки на IP
+(дальше нужен HF-токен, который бесплатен).
+Спейсы с `event: error`/`null` без chat-эндпоинта (RAG-демо, image/creator-логика) — не инференс.
+
 ## 3. Открытые порты с инференсом (Shodan, без авторизации)
 
 ### Третий проход: глубокий скан портов на найденных хостах (+31 эндпоинт)

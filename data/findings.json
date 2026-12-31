@@ -3212,5 +3212,22 @@
    "void-ai-proxy.jacoboliverrevellangel.workers.dev/v1"
   ],
   "port4891": "только 47.237.106.163 (401)"
+ },
+ "hf_spaces_keyless_2026_12_31": {
+  "scripts": [
+   "scripts/hf_space_chat.py",
+   "scripts/hf_space_chat2.py"
+  ],
+  "protocol": "GET /gradio_api/info -> POST /gradio_api/call/<name> {data:[...]} -> event_id -> GET /gradio_api/call/<name>/<eid> (SSE)",
+  "spaces_scanned": 223,
+  "working": {
+   "huggingface-projects/llama-2-13b-chat": "/gradio_api/call/generate -> стрим ' OK!' (keyless)",
+   "ResembleAI/Chatterbox": "generate_tts_audio -> audio.wav",
+   "ResembleAI/chatterbox-turbo-demo": "/gradio_api/call/generate -> audio.wav",
+   "toanthangle/pdf-rag-deepseek-ocr-chatbot": "chat_response 200 (RAG, нужен документ)",
+   "jyz2012/qwenchat": "проксирует chat.qwenlm.ai/api/chat/completions (504 с нашего IP)"
+  },
+  "gate": "ZeroGPU quota per IP: 'exceeded your ZeroGPU quota (90s requested vs 0s left)' / 'exceeded your ZeroGPU runs limit' — нужен бесплатный HF-токен",
+  "note": "chat.qwen.ai и chat.qwenlm.ai /api/chat/completions -> 504 alibaba-ga с нашего IP"
  }
 }
