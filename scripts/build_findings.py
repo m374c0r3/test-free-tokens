@@ -186,6 +186,36 @@ def main():
     for did, ep, res in dead:
         out.append(rec(did, ep, "dead_or_auth", [], res, "dead", res, "data/findings.json"))
 
+    # ------------------------------------------------ 9. устройства с доступом из утечек
+    # (scangit.org/leaked-keys → raw GitHub → пары хост+ключ), см. scripts/build_access_devices.py
+    devices = load("access_devices.json") or {}
+    for dev in devices.get("devices", []):
+        host = dev.get("host") or ""
+        if not host:
+            continue
+        ep = (dev.get("endpoints") or [f"https://{host}/v1"])[0]
+        models = dev.get("models") or []
+        ver = dev.get("verified") or {}
+        if dev.get("chat_ok"):
+            out.append(rec(
+                f"leaked-{host.replace('.', '-').replace(':', '-')}", ep,
+                "keyless_or_leaked_key_chat", models,
+                f"живой чат с nonce: /models {ver.get('models_http')}, chat {ver.get('chat_http')}, "
+                f"nonce_ok={ver.get('nonce_ok')}",
+                "confirmed", f"200 nonce OK ({dev.get('working_key','')})",
+                "data/access_devices.json",
+                limit=f"ключ из утечки ({dev.get('secrets_count', 0)} шт. в репо-источниках)",
+                note="релеи из утечек: " + ", ".join(dev.get("repos", [])[:4])))
+        elif dev.get("secrets_count"):
+            out.append(rec(
+                f"leakedkey-{host.replace('.', '-').replace(':', '-')}", ep,
+                "leaked_key_host", models,
+                f"ключи из утечек проверены: {ver or 'нет ответа/401'}",
+                "requires_key", str(ver.get("chat_http") or ver or "401/000"),
+                "data/access_devices.json",
+                limit=f"{dev.get('secrets_count')} ключей в утечках",
+                note="kind=" + str(dev.get("kind")) + "; репо: " + ", ".join(dev.get("repos", [])[:3])))
+
     data = load("findings.json") or {}
     data["findings"] = out
     data["findings_schema"] = {

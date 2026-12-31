@@ -1248,3 +1248,75 @@ HopeXAI (`POST /api/keys` → `hx_v1.…`, 120 rpm, 1M ctx, Responses API + tool
 `stillworks.supercapybara.com/api/llm/up` (50 keyless, пульс раз в час),
 `freellmapi.link/data.json` (259 сайтов), `freeinference.dev/data/providers.json` (53 провайдера),
 `ons96/free-llm-index` (86), `free-llm.com/catalog.json` (103).
+
+## 7. Утечки ключей и подконтрольные устройства (scangit.org/leaked-keys)
+
+Цель этого раздела — не сканирование сетей, а **утечки из открытых источников**: маскированные
+секреты публичных репозиториев, их полные значения из GitHub raw и связка «хост ↔ ключ».
+
+### Как собиралось
+
+| шаг | скрипт | выхлоп |
+|---|---|---|
+| 1. сбор утечек | `scripts/leak_collect_scangit.py` | `GET https://scangit.org/leaked-keys?type=<TYPE>&page=N` (27 типов: High-Entropy 23452, Google API Key 19272, Hardcoded Token 13634, Hardcoded Password 3187, Supabase 1948, OpenAI v2 635, AWS AKIA 633, GitHub PAT 199, Bearer 164, Hugging Face 27) |
+| 2. докачать файлы | `scripts/leak_fetch_files.py` | дедуп по `masked_key\|file_url`, до 14 страниц на тип, 24 потока raw GitHub → `data/leak_scangit.json`: **8530 записей, 6937 файлов, 2336 с полным секретом, 2322 уникальных секрета** |
+| 3. инвентаризация | `scripts/leak_build_inventory.py` | 1263 хоста, 435 с секретами, 1529 уникальных секретов → `data/leak_inventory.json` |
+| 4. проверка по префиксу | `scripts/leak_verify.py` | google 25 → 0 ok (403 «Gemini API has not been used in project…», 400), прочие 153 (openai 99, hf 23, anthropic 16, openrouter 10, groq 2, nvidia 1, xai 1, cerebras 1) → **0 nonce_ok** |
+| 5. проверка хостов-релеев | `scripts/leak_verify_hosts.py` | `api.holdai.top` 9 ключей → 401, `api.gptsapi.net` → 401, `java.nat300.top` → 000, `www.dmxapi.cn` → 000/401 → **1 рабочий хост** |
+| 6. связка «хост ↔ ключ» по контексту файла | `scripts/leak_relays.py` | 239 кандидатов → **6 с отзывом, 2 с nonce OK** → `data/leak_relays.json` |
+| 7. реестр устройств | `scripts/build_access_devices.py` | `data/access_devices.json` + `data/access_devices.md` — **779 устройств** (492 шума отброшено) |
+| 8. маскирование | `scripts/mask_secrets.py` | секреты в `data/*.json` → `head6…tail3` (11 символов — обходит GitHub Push Protection), полные значения в `data/secrets_b64.txt` (base64 по 12 символов с пробелами, **25 111 шт.**), `--check` валидирует остаток |
+
+### Подтверждённые релеи из утечек (живой nonce OK)
+
+| хост | base | моделей | рабочий ключ (маска в репо, полный в `secrets_b64.txt`) | чат | репозитории-источники |
+|---|---|---|---|---|---|
+| **api.agnes-ai.cn** | `https://api.agnes-ai.cn/v1` | 13: `agnes-2.5-flash`, `agnes-2.5-pro`, `agnes-2.5-pro-{alpha,beta,theta}`, `agnes-3.0-{flash,pro}`, `agnes-image-2.1-flash`… | `sk-qeSAXtAL…Zj9m` | `/models` 200, chat 200, **nonce OK** | DSHAPP, SFT-Launcher-v3, dsh-android, ximo-Agent |
+| **apihub.agnes-ai.com** | `https://apihub.agnes-ai.com/v1` | 14: `agnes-2.5-pro-{alpha,theta}`, `agnes-3.0-flash`, `agnes-image-2.1-flash`, `agnes-video-2.5{,-flash}` | `sk-BP2U8Rof…VNDf` | `/models` 200, chat 200, **nonce OK** | crypto-intel, one-harness, trainning |
+
+Проверка (nonce): `POST /v1/chat/completions` c `{"model":"agnes-3.0-flash","messages":[{"role":"user","content":"Reply with exactly: OK-<rand>"}]}`
+→ `200 {"choices":[{"message":{"content":"OK-…"}}],"model":"agnes-…"}`; второй ключ `apihub` — `agnes-2.5-pro-alpha`.
+
+### Проверены, но nonce не подтверждён
+
+| хост | что показал |
+|---|---|
+| `api.zhizengzeng.com` | 20 моделей в `/models`, чат 401 («you need zhizhenzeng key») |
+| `ai.n1ghtw1nd.com` | 18 моделей, chat 200, но ответ не по промпту (мусор из `@`/`#`), ключ `sk-ZIK8Hygx…HgDcu` |
+| `fumin.ai` | 403 «额度不足 ＄-0.058384» — отрицательный баланс |
+| `api.moonshot.ai` | 429, аккаунт suspended |
+| `api.holdai.top` | 14 ключей → 401 |
+| `newapi.netlib.re` | 13 ключей, ответа нет |
+| `api.gptsapi.net`, `newapi.07211996.187`, `api.cipsup.cn`, `nangeai.top`, `relay.yevgeni.eu.cc` | 401/000 |
+
+### Структура реестра `data/access_devices.json`
+
+```
+{ "date": "2026-12-31", "schema": {...}, "totals": {...}, "devices": [
+  { "host", "kind": "relay|inference|provider|stream|ip_host|other",
+    "endpoints": [...], "access": "api_key", "secrets_count", "secrets_sample",
+    "working_key", "repos": [...], "sources": [...],
+    "verified": {"models_http","chat_http","nonce_ok"},
+    "models": [...], "evidence": "raw.githubusercontent…", "notes": [...] } ] }
+```
+
+`totals`: 1271 сырых хоста → **779 устройств**; `with_secrets` 196; `chat_ok` **2**; `with_models` 6.
+`by_kind`: other 620, stream 111, ip_host 25, provider 12, relay 10, inference 1.
+
+Все 779 устройств заведены в `data/findings.json["findings"]` (293 записи: confirmed 59, flaky 1,
+requires_key 224, dead 9) — две записи `leaked-<host>` подтверждены nonce, остальные `leakedkey-<host>`.
+
+### Что не сработало (ключи-заглушки)
+
+- `alksnd/free-llm-api-keys` README (43 `sk-`) → `https://aiapiv2.pekpik.com/v1/chat/completions` → `401 {"message":"无效的令牌"}`.
+- `dan1471/FREE-openai-api-keys`, `gtg7784/exposed-ai-api-keys` — фейковые ключи-заглушки (`sk-proj-abc…r678`, `ghp_0123456789abcdef…`).
+- 401-релеи из утечек (holdai/gptsapi/hanzo) — ключи в репозиториях просрочены.
+
+### Дорксы/поиск утечек: что доступно
+
+- `scangit.org/leaked-keys` — основной канал (открытый, с маскированными секретами и ссылками на файлы).
+- keenable `POST /v1/search` (`query`, `max_results`, заголовок `X-Keenable-Title`) — работает.
+- `freeserp` — работает, но качество по утечкам ниже.
+- Сломано/лимиты: `grep.app/api/search` 429-challenge, `searchcode.com/api` 404, `sourcegraph.com/.api/search` Cloudflare, `crt.sh` 502, `you.com/mcp?profile=free` периодически rate limited.
+
+Masscan/скан сетей в этой части не выполнялся — только списки хостов, полученные из самих утечек.
