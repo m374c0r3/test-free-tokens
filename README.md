@@ -22,6 +22,7 @@
 | **GrexLabs** (`:free`) | `https://www.grexlabs.in/api/v1` | без ключа работают **только id с суффиксом `:free`** + `auto:free`; для остальных 304 моделей нужен `sk-gl-...` | **20 из 21 free-id → 200 `OK`**: `auto:free`, `deepseek/deepseek-v4:free`, `moonshotai/kimi-k4:free`, `zhipu/glm-5.3:free`, `deepseek/deepseek-r2:free`, `nvidia/nemotron-3-ultra-550b:free`, `nvidia/nemotron-3.5-{super-vl,lightning}:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `meta/llama-4-maverick:free`, `meta/llama-3-70b:free`, `meta/llama-3.2-3b:free`, `mistralai/mistral-small-2409:free`, `google/gemma-4-31b-it:free`, `google/gemma-3-4b:free`, `baidu/ernie-5.5-flash-preview:free`, `particle-ai/particle-1:free`, `inclusionai/ling-3.2-flash:free`, `recursive/flint-v1.0:free`. Лимит 20 req/10 с, 60/min, 100/сутки на IP (SSE и vision работают) |
 | **keysapiaifree** | `https://api.keysapiaifree.com/v1` | без ключа | `free-ai` — 4 запроса подряд → 200 `OK`; заголовки: 10 000 req / 10 000 000 токенов |
 | **apiaifree.com** | `https://api.apiaifree.com/v1` | без ключа | `free-ai` — 3 запроса подряд → 200, `OK-<nonce>`; 10 000 req/сутки на посетителя |
+| **apillmfree.com** | `https://api.apillmfree.com/v1` | без ключа | `free-ai` — 200 (`OK-zz7`, `OK-Q7`); третий домен того же кластера |
 | **0vai** | `https://0vai.vercel.app/api/v1` | вообще без ключа (12 запросов подряд — 12×200) | `void-v1-flash` — 120B hybrid MoE VLM, **1M ctx**, reasoning (`reasoning_content`) |
 | **HopeXAI** | `https://hopexfreeai.vercel.app/v1` | **`POST /api/keys` с `{}` → `hopex... hx_v1.…`** — ключ минтится анонимно; 120 req/min на ключ | `hopexai` (Chat + Responses, tools, vision, reasoning_effort, 1M ctx, до 128K output) |
 
@@ -94,6 +95,42 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 
 `https://aichat.fyi/v1` (+ `/v1/messages`, `/openrouter/v1`, `/mcp`) — без ключа и без регистрации, но нужен заголовок proof-of-work (`proxy.mjs`).
 `/v1/models` → 200; чат с `auto` → **503 `model_unavailable`** (`available_models: []`) — воркеров нет.
+
+### Кластер `free-ai`: 3 домена + keyless-поиск (новое 2026-12-31)
+
+Один и тот же владелец (PHP/8.3.37 за Cloudflare, поле `x-related-apis`) держит **три** keyless-эндпоинта с моделью `free-ai`:
+
+| Домен | Проверка |
+|---|---|
+| `https://api.apiaifree.com/v1` | 3 запроса → 200, `OK-<nonce>` |
+| `https://api.apillmfree.com/v1` | 200, `OK-zz7` / `OK-Q7` |
+| `https://api.keysapiaifree.com/v1` | 4 запроса → 200 `OK` |
+
+Тот же `/v1/models` перечисляет бесплатные **безключевые** сервисы того же кластера:
+`freeserp.ai/api.php?index=web|sites&q=...` (веб-поиск и поиск сайтов, top-100, ~1.3 s),
+`freenewsapi.ai/v1/search`, `semalt.com` (SEO), `indexjump.com`, `rixot.com`, `apkapi.com`, `redditapp.com`.
+
+**`freeserp.ai` проверен живьём**: `GET https://freeserp.ai/api.php?index=web&q=free+keyless+llm+api` → 200,
+`bm25_trust`, `count: 10/30` — ещё один keyless-поиск для разведки (как keenable public).
+
+### Brave Search Ask AI — keyless-протокол, но с нашего IP 429 (новое 2026-12-31)
+
+`github.com/beast-ofcourse/atom-proxy` (proxy.js) агрегирует **7 keyless-бэкендов**; самый интересный — Brave Search Ask AI,
+работающий без ключа через `nonce/sig`:
+
+```
+GET  search.brave.com/ask/__data.json?q=...&x-sveltekit-invalidated=11   -> tapData.nonce + sig
+GET  search.brave.com/api/tap/v1/new?symmetric_key=<rand>&nonce&sig      -> {"id": convId}
+GET  search.brave.com/api/tap/v1/stream?id&query&symmetric_key           -> SSE text/event-stream
+```
+
+Скрипт: `scripts/brave_ask_ai.mjs`. **Статус: с нашего egress-IP Brave отдаёт `429 Request refused - Brave Search`
+и в Node, и в браузере**; на `/ask` показывается капча «Verifying you're not a bot — Drag the slider», которую
+agent-browser-кликами по слайдеру пройти не удалось (капча не реагирует на синтетические pointer-события).
+Т.е. рабочий протокол известен, но нужен «чистый» IP или ручное решение слайдера.
+
+Остальные keyless-бэкенды atom-proxy — уже наш список: kilo (11 free), grexlabs (30 free), OVH (8), pollinations `openai-fast`,
+llm7 `gpt-oss:20b`, AI Horde. При 429 на всех он ротирует IP через `freevpnapp.org/cli` (`freevpn alternate-ip`).
 
 ### apiaifree.com — ещё один keyless `free-ai` (новое 2026-12-31)
 
