@@ -3263,8 +3263,10 @@
   "verified": {
    "phindai": {
     "endpoint": "POST https://phindai.org/wp-json/phind/v1/chat",
-    "auth": "X-WP-Nonce из GET /",
-    "result": "200 'OK-4fkdu'; plan free, daily_limit 30, used_today 1, logged_in false"
+    "auth": "NONE — ни nonce, ни X-WP-Nonce, ни куки (подтверждено и по коду Kourva/AwesomeChatGPTBot src/providers/phind.py)",
+    "result": "200 'OK-4fkdu'; plan free, daily_limit 30, used_today 1, logged_in false",
+    "payload": "{\"message\":\"...\",\"history\":[]} — история до 10 сообщений",
+    "model": "deepseek-v3 (заявлено провайдером)"
    },
    "deepai": {
     "endpoint": "POST https://api.deepai.org/hacking_is_a_serious_crime",
