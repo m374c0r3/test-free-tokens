@@ -576,17 +576,32 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 
 ## 6. Итог
 
-Работают прямо сейчас без ключа: **BlockRun (7 моделей + 2 нестабильных), Kilo Gateway (8),
-Kilo api.kilo.ai (роутер), OVH anonymous (14+ моделей), AI Horde (4), deRouter (1),
-Bilibili Index-Translate (11, перевод), Pollinations classic (1)** — это ~30 моделей
-вплоть до 1M контекста и 550B параметров.
-Плюс **45 открытых портов** (41 с рабочего чата), включая 4 LiteLLM-прокси с Claude/GPT/Gemini
-без авторизации и один Ollama с 19 моделями.
+**Полностью без ключа сегодня (проверено живым `Reply with exactly: OK`):**
 
-Приоритет для продакшн-использования: Kilo `kilo-auto/free` (tools, 256K, 200 req/h) →
-BlockRun `nvidia/nemotron-3.5-lightning` (1M, 10 rpm) → OVH `gpt-oss-20b` / `Qwen3.8-27B`
-(2 RPM/модель, можно распараллелить по моделям) → AI Horde `Qwen3.8-Flash-Next` (tools,
-очередь) → deRouter `default` (10 сообщений/сут) → flm/APIsFreeLLM/Free.ai (большие объёмы,
-но промпты видны операторам) → открытые Ollama-хосты `95.216.194.135:11434`, `207.148.73.210:11434`,
-`157.245.193.55:11434` (локальные + `:cloud`-теги) и LiteLLM-пулы `192.12.*:8000` (Claude/GPT/Gemini
-без ключа) — но за их доступом никто не следит, для приватных данных не годится.
+| Канал | Моделей | Сильная сторона |
+|---|---|---|
+| Cloudflare AI Playground (WS) | 14 подтверждённых из 26 | `gpt-oss-120b`, `glm-4.7-flash`, `qwen3.8-27b`, Gemma 4 26B; без браузера |
+| GrexLabs `:free` | 19–20 из 21 | `deepseek-v4:free`, `kimi-k4:free`, `glm-5.3:free`, `nemotron-3-ultra-550b:free` |
+| BlockRun | 7 + 2 нестабильных | `nemotron-3.5-lightning` (1M), `nemotron-3-ultra-550b`, tools |
+| Kilo Gateway / api.kilo.ai | 8 + роутер | `kilo-auto/free` (256K, tools ✅), `kilo-auto/small` |
+| OVH anonymous | 14+ | `gpt-oss-20b`, `Qwen3.8-27B`, `DevDeepSeek-V4.1-Flash-1017` |
+| 0vai | 1 | `void-v1-flash` 120B MoE VLM, **1M ctx**, reasoning |
+| AI Horde | 4 | `Qwen3.8-Flash-Next` (tools), очередь |
+| flm / APIsFreeLLM / Free.ai / Omni Hub / murakumo / JarvisClaw | 1–7 каждый | объёмы 10M токенов/сутки, но промпты видит оператор |
+| keysapiaifree / apiaifree | 1 + 1 | `free-ai`, 10 000 req/сутки на IP |
+| deRouter / TensorNet / Pollinations Classic | 1 каждый | `default` → gemma-4-31B-heretic-TEE · 1 req/сутки · `openai-fast` |
+| Открытые порты (Shodan) | 45+ | 4 LiteLLM-прокси с Claude/GPT/Gemini без авторизации, Ollama-хосты с 19 моделями, vLLM `151.185.34.107:8080` (Qwen4-35B-A3B-FP8) |
+
+**С минтингом ключа без аккаунта:** FLOPMesh (`POST /v1/free/keys`, 3 ключа/24 ч на сеть),
+HopeXAI (`POST /api/keys` → `hx_v1.…`, 120 rpm, 1M ctx, Responses API + tools).
+
+Приоритет: **CF Playground** и **GrexLabs `:free`** — самые широкие и бесплатные наборы моделей;
+дальше Kilo `kilo-auto/free`, BlockRun, OVH (2 RPM/модель, распараллеливать по моделям),
+0vai (1M ctx / reasoning), AI Horde, затем flm/APIsFreeLLM/Free.ai (большие объёмы, relay-риск).
+Для приватных данных лучше keyless-первичные (OVH/Cloudflare/Kilo) — не гонять через релеи,
+где оператор видит промпт.
+
+Инфраструктура для перепроверки: `scripts/verify_all.py` (24 маршрута, 19/24 → 200),
+`stillworks.supercapybara.com/api/llm/up` (50 keyless, пульс раз в час),
+`freellmapi.link/data.json` (259 сайтов), `freeinference.dev/data/providers.json` (53 провайдера),
+`ons96/free-llm-index` (86), `free-llm.com/catalog.json` (103).
