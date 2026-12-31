@@ -2556,7 +2556,8 @@
    "qwen/qwen3-32b-fp8 -> 429 BrokerOverloadedError",
    "qwen/qwen3-4b -> timeout 60s"
   ],
-  "limits": "ctx 32768, pricing 0/0; промпты/ответы оставляют публичные следы на тестнете (fingerprints)"
+  "limits": "ctx 32768, pricing 0/0; промпты/ответы оставляют публичные следы на тестнете (fingerprints)",
+  "limits_key": "POST /v1/free/keys ограничен: 3 ключа в 24 часа на сеть (network_enrollment_limit, 429). Второй запрос с того же IP сразу после первого уже может дать 'This network has reached its limit of 3 keys in 24 hours'"
  },
  "duckduckgo_ai_chat_keyless": {
   "base": "https://duckduckgo.com/duckchat/v1/chat",
@@ -2782,5 +2783,28 @@
   ],
   "other": "151.185.34.107:5000 -> 403; 176.56.118.119:8080 -> 404",
   "totals": "232 IP, 121 открытый /v1 с проверенным чатом"
+ },
+ "verify_all_script": {
+  "file": "scripts/verify_all.py",
+  "what": "живая проверка 19 адресов (18 keyless + FLOPMesh с минтом ключа) запросом 'Reply with exactly: OK'",
+  "run_2026_12_31": "16/19 → 200 (после уточнения моделей blockrun/ollama — 15/19: ovh 429, aihorde 503, flopmesh 429 enrollment limit)",
+  "ok_routes": [
+   "kilo-gateway",
+   "kilo-router",
+   "blockrun",
+   "pollinations",
+   "free.ai",
+   "flm",
+   "apisfreellm",
+   "omni-hub",
+   "murakumo",
+   "jarvisclaw",
+   "vllm 151.185.34.107:8080",
+   "llamacpp 141.148.58.13:8080",
+   "llamacpp 72.210.35.241:8080",
+   "koboldcpp 108.181.152.142:5001",
+   "litellm 192.12.16.116:8000",
+   "ollama 95.216.194.135:11434"
+  ]
  }
 }

@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Живая проверка всех подтверждённых keyless-маршрутов.
+
+Запуск:  python3 scripts/verify_all.py [--hosts]
+Каждый маршрут проверяется запросом POST /v1/chat/completions
+с промптом "Reply with exactly: OK", max_tokens 20-40, БЕЗ ключей
+(кроме FLOPMesh, где ключ минтится на лету через POST /v1/free/keys).
+"""
+import json, sys, time, urllib.request, urllib.error
+
+UA = {"User-Agent": "curl/8", "Content-Type": "application/json"}
+
+def post(url, body, headers=None, timeout=60):
+    h = dict(UA); h.update(headers or {})
+    r = urllib.request.Request(url, data=json.dumps(body).encode(), headers=h, method="POST")
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            return resp.status, resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", "replace")
+    except Exception as e:
+        return 0, repr(e)
+
+def ok_text(body):
+    try:
+        j = json.loads(body)
+        c = (j.get("choices") or [{}])[0].get("message", {}).get("content")
+        return (c or "").strip()[:40]
+    except Exception:
+        return body.strip()[:40]
+
+ROUTES = [
+    # id, url, model, extra headers
+    ("kilo-gateway", "https://ai-gateway.kilo.ai/api/v1/chat/completions", "kilo-auto/free", {}),
+    ("kilo-router", "https://api.kilo.ai/api/gateway/chat/completions", "kilo-auto/free", {}),
+    ("blockrun", "https://blockrun.ai/api/v1/chat/completions", "nvidia/nemotron-3.5-bolt", {}),
+    ("ovh", "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions", "gpt-oss-20b", {}),
+    ("aihorde", "https://oai.aihorde.net/v1/chat/completions", "Qwen/Qwen3.8-Flash-Next", {"Authorization": "Bearer 0000000000"}),
+    ("pollinations", "https://text.pollinations.ai/openai", "openai-fast", {}),
+    ("freellmapi-freeai", "https://api.free.ai/v1/chat/completions", "mistral", {}),
+    ("flm", "https://flm.stonech.at/v1/chat/completions", "auto", {}),
+    ("apisfreellm", "https://api.apisfreellm.com/v1/chat/completions", "free-ai", {}),
+    ("omni-hub", "https://omni-hub-api.vercel.app/v1/chat/completions", "llama3.1-8B", {}),
+    ("murakumo", "https://api.murakumo.cloud/v1/chat/completions", "qwen4-35b-a3b", {}),
+    ("jarvisclaw", "https://api.jarvisclaw.ai/v1/chat/completions", "auto/free", {}),
+    ("vllm-host-151", "http://151.185.34.107:8080/v1/chat/completions", "Qwen/Qwen4-35B-A3B-FP8", {}),
+    ("llamacpp-141", "http://141.148.58.13:8080/v1/chat/completions", "unsloth/Qwen3.5-0.8B-GGUF:Q4_K_M", {}),
+    ("llamacpp-72", "http://72.210.35.241:8080/v1/chat/completions", "llama-3.1-8b-instruct", {}),
+    ("koboldcpp-108", "http://108.181.152.142:5001/v1/chat/completions", "koboldcpp/TheDrummer_Cydonia-24B-v4.3-Q4_K_M", {}),
+    ("litellm-192", "http://192.12.16.116:8000/v1/chat/completions", "gpt-5.2-pro", {}),
+    ("ollama-95", "http://95.216.194.135:11434/v1/chat/completions", "gpt-oss:20b", {}),
+]
+
+def flopmesh():
+    code, body = post("https://flopmesh.com/v1/free/keys", {})
+    if code not in (200, 201):
+        return code, body[:120]
+    key = json.loads(body)["api_key"]
+    c, b = post("https://flopmesh.com/v1/chat/completions",
+                {"model": "qwen/qwen3-14b",
+                 "messages": [{"role": "user", "content": "Reply with exactly: OK"}], "max_tokens": 20},
+                {"Authorization": "Bearer " + key})
+    return c, ok_text(b)
+
+def main():
+    rows = []
+    for rid, url, model, hdrs in ROUTES:
+        t0 = time.time()
+        code, body = post(url, {"model": model,
+                                "messages": [{"role": "user", "content": "Reply with exactly: OK"}],
+                                "max_tokens": 20}, hdrs, timeout=90)
+        rows.append((rid, code, round(time.time() - t0, 1), ok_text(body)))
+        print(f"{rid:<18} {code:<4} {rows[-1][2]:>5}s  {rows[-1][3]}", flush=True)
+        time.sleep(1)
+    c, t = flopmesh()
+    rows.append(("flopmesh-mint", c, 0, t))
+    print(f"{'flopmesh-mint':<18} {c:<4}        {t}")
+    good = sum(1 for r in rows if r[1] == 200)
+    print(f"\nИТОГО: {good}/{len(rows)} отвечают 200")
+
+if __name__ == "__main__":
+    main()
