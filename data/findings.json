@@ -3490,5 +3490,29 @@
   "health": "GET /api/health -> {status:healthy, agent:askme-agent, agentVersionPolicy:latest, agentVersion:58, model:gpt-5.6-luna}",
   "version_json": "/version.json -> {app_name:askme, version:4.2.3}",
   "blocker": "проверка версии на сервере (agentVersionPolicy=latest, agentVersion=58) — ни одна присланная версия не проходит"
+ },
+ "blockrun_free_2026_12_31": {
+  "catalog": "GET blockrun.ai/api/v1/models -> 126 rows, 9 with billing_mode=free",
+  "verified_all_9": {
+   "nvidia/nemotron-3-super-120b": "OK-08e8",
+   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": "OK-q4t4",
+   "nvidia/nemotron-3.5-lightning": "OK-08e8",
+   "nvidia/nemotron-3-ultra-550b": "OK-4aae",
+   "poolside/laguna-xs-2.1": "OK-vmid",
+   "nvidia/nemotron-3.5-bolt": "OK-3yuq",
+   "nvidia/minimax-m3.1-flash": "OK-bc4i",
+   "stepfun/step-5-preview": "OK-mjne",
+   "thinkingmachines/inkling-2-small": "OK-ww1h"
+  },
+  "note": "429 'Free model capacity exhausted — retry shortly' бывает на первом вызове; ретрай через 20-30с проходит; контексты 131K-1M; 1M у 5 моделей"
+ },
+ "verify_all_2026_12_31_latest": {
+  "routes": 45,
+  "ok_200": 40,
+  "not_200": {
+   "blockrun+2 free slots": "429 capacity",
+   "ovh": "429 2RPM",
+   "flopmesh-mint": "429 network_enrollment_limit"
+  }
  }
 }

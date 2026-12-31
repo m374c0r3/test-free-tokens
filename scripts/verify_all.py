@@ -70,6 +70,13 @@ ROUTES = [
     ("keysapiai", "https://api.keysapiaifree.com/v1/chat/completions", "free-ai", {}),
     ("apiaifree", "https://api.apiaifree.com/v1/chat/completions", "free-ai", {}),
     ("apillmfree", "https://api.apillmfree.com/v1/chat/completions", "free-ai", {}),
+    ("ollama-148-158", "http://148.230.113.158:11434/v1/chat/completions", "ministral-3:3b", {}),
+    ("ollama-148-126-77", "http://148.230.126.77:11434/v1/chat/completions", "mistral:latest", {}),
+    ("ollama-168-76-73", "http://168.231.76.73:11434/v1/chat/completions", "qwen2.5:3b", {}),
+    ("ollama-157-221", "http://157.245.193.221:11434/v1/chat/completions", "qwen2.5:7b-instruct", {}),
+    ("ollama-148-42", "http://148.230.113.42:11434/v1/chat/completions", "probe5:latest", {}),
+    ("blockrun-ultra", "https://blockrun.ai/api/v1/chat/completions", "nvidia/nemotron-3-ultra-550b", {}),
+    ("blockrun-minimax", "https://blockrun.ai/api/v1/chat/completions", "nvidia/minimax-m3.1-flash", {}),
 ]
 
 def flopmesh():

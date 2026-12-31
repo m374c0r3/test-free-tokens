@@ -8,7 +8,7 @@
 
 | Провайдер | Base URL | Лимиты | Проверенные модели (200 OK) |
 |---|---|---|---|
-| **BlockRun free** | `https://blockrun.ai/v1` | 10 req/min, 100 req/hour на клиента; 9 free-моделей; 402 = оплата по x402 USDC | `nvidia/nemotron-3-super-120b` (131K), `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` (256K), `nvidia/nemotron-3.5-lightning` (1M), `nvidia/nemotron-3-ultra-550b` (1M), `poolside/laguna-xs-2.1` (131K), `nvidia/nemotron-3.5-bolt` (131K, tools), `nvidia/minimax-m3.1-flash` (1M) |
+| **BlockRun free** | `https://blockrun.ai/v1` | 10 req/min, 100 req/hour на клиента; 9 free-моделей; 402 = оплата по x402 USDC | `nvidia/nemotron-3-super-120b` (131K), `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` (256K), `nvidia/nemotron-3.5-lightning` (1M), `nvidia/nemotron-3-ultra-550b` (1M), `poolside/laguna-xs-2.1` (131K), `nvidia/nemotron-3.5-bolt` (131K, tools), `nvidia/minimax-m3.1-flash` (1M), `stepfun/step-5-preview` (1M), `thinkingmachines/inkling-2-small` (1M) |
 | **Kilo Gateway** | `https://ai-gateway.kilo.ai/api/v1` | 200 req/hour на IP; 12 free-моделей | `recursive/flint-v1.1:free` (262K), `liquid/lfm-3-1.7b:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `kilo-auto/free` (256K, **tools ✅**), `openrouter/free` (200K), `upstage/solar-mini-4-5-free` (524K, **tools ✅**), `~recursive/flint-latest:free` |
 | **Kilo Code gateway** | `https://api.kilo.ai/api/gateway` | тот же пул, что и выше | `kilo-auto/free` (200 OK), **`kilo-auto/small`** (200 `OK`, подтверждено 2026-12-31 через stillworks-пульс), `reflection/beam-contributor` (200, пустой content) |
 | **OVHcloud AI Endpoints (anonymous)** | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | **2 RPM на IP на модель**, 33 модели в каталоге, EU | `gpt-oss-20b`, `DeepSeek-V4.1-Flash-1017` (1M), `Mistral-Small-3.2-24B-Instruct-2506`, `Meta-Llama-3_3-70B-Instruct`, `Qwen3.8-27B`, `qwen3-vl-30b-a3b` (vision), `Qwen3.6-27B`, `qwen3.6-35b-a3b`, `gemma-4-26b-a4b`, `nemotron3-nano-30b`, `Qwen3.5-9B`, `Qwen3.5-397B-A17B`, `Qwen2.5-VL-72B-Instruct`, `laguna-xs-2.1`, `nemotron3-omni-30b` |
@@ -255,35 +255,40 @@ curl -s https://hopexfreeai.vercel.app/v1/chat/completions \
 
 ## 1b. Воспроизведение: `python3 scripts/verify_all.py`
 
-Проверяет **38 адресов** (36 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
-`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 10:1x UTC:
+Проверяет **45 адресов** (43 keyless + FLOPMesh и HopeXAI с минтингом ключа) запросом
+`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31 12:0x UTC:
 
 ```
-kilo-gateway       200    1.6s        pollinations       200   0.5s  OK
-kilo-router        200    1.4s  OK    freellmapi-freeai  200   1.6s  OK
-blockrun           200    1.2s        flm                200   1.9s  OK
-ovh                429    1.9s  (2 RPM) apisfreellm      200   0.5s  OK
-aihorde            200   50.2s  OK    omni-hub           200   0.7s  OK
-murakumo           200    4.9s  OK    jarvisclaw         200   1.9s  OK
-vllm-host-151      200    0.2s  OK    llamacpp-141       200  42.4s  OK
-llamacpp-72        200    0.6s  OK    koboldcpp-108        0  90.1s  (timeout — флейк)
-litellm-192        200    0.9s  OK    ollama-95          200   1.1s  OK
-litellm-157        200    0.6s  OK    litellm-207        200   0.8s  OK
-litellm-45         200    5.1s  OK    vllm-121           200   0.9s  OK
-llamacpp-121-8500  200    9.5s  OK    lfm25-192-8095     200   0.6s  OK
-ollama-217         200    0.5s  OK    gpt4o-157-8080     200   0.4s  OK
-vllm-157-8000      200    0.3s  OK    ollama-157         200   5.2s  OK
-ollama-207         200   16.5s  OK    ollama-45          200  13.6s  OK
-litellm-157-3000   200    0.6s  OK    zerovai            200   2.8s  OK
-grexlabs           200    2.1s  OK    keysapiai          200   1.1s  OK
-apiaifree          200    0.9s  OK    apillmfree         200   1.0s  OK
-flopmesh-mint      429  {"error":{"code":"network_enrollment_limit","message":"This network has reached its limit of 3 keys in 24 hours."}}
+kilo-gateway       200    1.0s        pollinations       200   0.5s  OK
+kilo-router        200    1.0s  OK    freellmapi-freeai  200   1.6s  OK
+blockrun           429    0.9s        flm                200   3.6s  OK
+ovh                429    0.7s (2RPM) apisfreellm        200   0.9s  OK
+aihorde            200    7.0s  OK    omni-hub           200   0.7s  OK
+murakumo           200    1.3s  OK    jarvisclaw         200   2.1s  OK
+vllm-host-151      200    0.2s  OK    llamacpp-141       200  42.1s  OK
+llamacpp-72        200    0.6s  OK    koboldcpp-108      200   0.7s  OK
+litellm-192        200    0.7s  OK    ollama-95          200   1.2s  OK
+litellm-157        200    0.6s  OK    litellm-207        200   0.9s  OK
+litellm-45         200    4.4s  OK    vllm-121           200   0.9s  OK
+llamacpp-121-8500  200    2.3s  OK    lfm25-192-8095     200   0.6s  OK
+ollama-217         200    0.6s  OK    gpt4o-157-8080     200   0.4s  OK
+vllm-157-8000      200    0.4s  OK    ollama-157         200   5.8s  OK
+ollama-207         200   14.9s  OK    ollama-45          200  11.0s  OK
+litellm-157-3000   200    0.8s  OK    zerovai            200   2.5s  OK
+grexlabs           200    2.2s  OK    keysapiai          200   1.1s  OK
+apiaifree          200    0.9s  OK    apillmfree         200   0.9s  OK
+ollama-148-158     200   40.8s  OK    ollama-148-126-77  200  11.0s  OK
+ollama-168-76-73   200    4.1s  OK    ollama-157-221     200  24.3s  OK
+ollama-148-42      200    6.7s  OK    blockrun-ultra     429   0.9s  (capacity)
+blockrun-minimax   429    0.7s        flopmesh-mint      429  {"error":{"code":"network_enrollment_limit",...}}
 hopexai-mint       200  OK
 ```
 
-**35/38 → 200** (из 36 keyless-маршрутов 35 живых). Флейки (восстанавливаются при повторе):
-OVH 429 (2 RPM на модель), FLOPMesh 429 (3 ключа/24 ч на сеть), `koboldcpp-108` таймаут 90 с.
-`blockrun` в этом прогоне ответил 200 (в прошлом — `free model capacity exhausted`), `aihorde` — 200 за 50 с (в прошлом 503).
+**40/45 → 200**. Не 200 в этом прогоне: `blockrun` и два его free-слота (`-ultra`, `-minimax`) —
+`429 Free model capacity exhausted`, лечится повтором через 20–30 с (проверено: после ретраев
+все 9 free-моделей BlockRun ответили 200 с nonce); OVH `429` (2 RPM на модель);
+FLOPMesh `429 network_enrollment_limit` (3 ключа/24 ч на сеть).
+`koboldcpp-108` в прошлом прогоне таймаутил 90 с — сейчас 200 за 0.7 с.
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
@@ -396,6 +401,34 @@ OVH 429 (2 RPM на модель), FLOPMesh 429 (3 ключа/24 ч на сет�
 
 Остальные хосты в этих /24 — только уже известные эталонные (`.55`, `.210`, `.54`, `.101`, `.177`), т.е. пул локальный, не по подсети.
 Вывод `data/pscan_wave12.txt`.
+
+### BlockRun free: 9 моделей, 200 подтверждено поштучно (новое 2026-12-31)
+
+Из `https://blockrun.ai/llms-full.txt` (`billing_mode: "free"`, без `X-Payment`-заголовка):
+
+```
+curl -X POST https://blockrun.ai/api/v1/chat/completions -H 'Content-Type: application/json' \
+  -d '{"model":"nvidia/nemotron-3-ultra-550b","messages":[{"role":"user","content":"Reply with exactly: OK-4aae"}]}'
+```
+
+Все 9 free-моделей подтверждены nonce (часть — со 2-3 попытки, потому что первый ответ бывает
+`429 {"error":{"message":"Free model capacity exhausted — retry shortly…"}}`):
+
+| Модель | Контекст | Nonce |
+|---|---|---|
+| `nvidia/nemotron-3-super-120b` | 131 072 | `OK-08e8` |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | 256 000 | `OK-q4t4` |
+| `nvidia/nemotron-3.5-lightning` | 1 000 000 | `OK-08e8` |
+| `nvidia/nemotron-3-ultra-550b` (550B/55B MoE) | 1 000 000 | `OK-4aae` |
+| `poolside/laguna-xs-2.1` (кодинг, ~161 tok/s) | 131 072 | `OK-vmid` |
+| `nvidia/nemotron-3.5-bolt` | 131 072 | `OK-3yuq` |
+| `nvidia/minimax-m3.1-flash` | 1 048 576 | `OK-bc4i` |
+| `stepfun/step-5-preview` | 1 048 576 | `OK-mjne` |
+| `thinkingmachines/inkling-2-small` | 1 048 576 | `OK-ww1h` |
+
+Каталог: `GET https://blockrun.ai/api/v1/models` (126 строк, 9 с `billing_mode:"free"`; остальные — платные
+по x402 USDC от $0.002/запрос, `402` = «просят оплату»). Также бесплатны (без платежа) `/v1/models`,
+`/v1/crypto|fx|commodity/*`, `/v1/voice/call/{id}` и `/v1/balance`.
 
 ### 13-й проход: соседи по /24 для ВСЕХ остальных подсетей (`scripts/neighborscan2.py`)
 
