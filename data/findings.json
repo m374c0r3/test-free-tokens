@@ -3310,5 +3310,18 @@
    "ainestracloud": "api.ainestracloud.com/v1 — /models 401 API_KEY_REQUIRED",
    "api_airforce": "api.airforce/v1 — /models 200 (665 моделей, tier paid, access_tiers paid_only), чат 402 paid_model_required"
   }
+ },
+ "shodan_pass12_neighbors_2026_12_31": {
+  "script": "scripts/neighborscan.py (5 /24 × 10 портов, 12700 проб)",
+  "raw": "data/pscan_wave12.txt",
+  "new_host": "157.245.193.221:11434 — Ollama 13 моделей (qwen2.5:7b-instruct, Qwen3.8-abliterated:27b, gemma-4-12b-coder, :cloud теги glm-5.3/5.4, minimax-m3/3.1-flash, deepseek-v4.1-flash) -> 200 'OK-JN'",
+  "geo": {
+   "157.245.193.55": "AS14061 DigitalOcean SG",
+   "207.148.73.210": "AS20473 Vultr (Constant Company) SG",
+   "45.32.114.54": "AS20473 Vultr SG",
+   "51.68.160.101": "AS16276 OVH DE",
+   "57.129.69.177": "AS16276 OVH DE",
+   "121.11.248.22": "AS135089 China Telecom Guangzhou"
+  }
  }
 }

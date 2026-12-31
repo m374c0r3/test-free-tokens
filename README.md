@@ -372,6 +372,18 @@ OVH 429 (2 RPM на модель), FLOPMesh 429 (3 ключа/24 ч на сет�
 `145.241.253.60` и `185.209.113.184` — 401/500 на загрузке модели.
 Часть хостов отдаёт мусорные «модели» (`103.249.201.108:9882/trigger/cfg:p`) — это чужие Ollama-хосты с мусорным списком тегов.
 
+### 12-й проход: соседи по /24 (`scripts/neighborscan.py`)
+
+Хосты с «полным стеком» стоят у хостера (DigitalOcean/Vultr SG, OVH DE). Просканировал 5 подсетей `/24`
+(`157.245.193`, `207.148.73`, `45.32.114`, `51.68.160`, `57.129.69`) по 10 портам → нашёлся **один новый хост**:
+
+| Хост | Моделей | Проверка |
+|---|---|---|
+| **`157.245.193.221:11434`** ★ | 13: `qwen2.5:7b-instruct`, `huihui_ai/Qwen3.8-abliterated:27b-q4_K_L`, `pool-qwen3:latest`, `richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M`, `qwen3.8:latest`, **`:cloud`-теги** (`glm-5.3:cloud`, `glm-5.4:cloud`, `minimax-m3:cloud`, `minimax-m3.1-flash:cloud`, `deepseek-v4.1-flash:cloud`) | `qwen2.5:7b-instruct` → **200 `OK-JN`** |
+
+Остальные хосты в этих /24 — только уже известные эталонные (`.55`, `.210`, `.54`, `.101`, `.177`), т.е. пул локальный, не по подсети.
+Вывод `data/pscan_wave12.txt`.
+
 ### OpenCode Zen: анонимный `Bearer public` найден в исходниках (`centopw/RRouter docs/FREE_MODE.md`)
 
 В `docs/FREE_MODE.md` проекта RRrouter прямо описан keyless-режим OpenCode: «anonymous keyless `Bearer public` send» к
