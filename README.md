@@ -96,6 +96,19 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 `https://aichat.fyi/v1` (+ `/v1/messages`, `/openrouter/v1`, `/mcp`) — без ключа и без регистрации, но нужен заголовок proof-of-work (`proxy.mjs`).
 `/v1/models` → 200; чат с `auto` → **503 `model_unavailable`** (`available_models: []`) — воркеров нет.
 
+### GrexLabs: кроме `/chat/completions` keyless ещё 3 маршрута (проверено 2026-12-31)
+
+С «браузерными» заголовками (UA Chrome 151 + `Accept: */*` + `Origin/Referer grexlabs.in`) без ключа:
+
+| Маршрут | Что вернул | nonce |
+|---|---|---|
+| `POST https://www.grexlabs.in/api/v1/responses` | OpenAI **Responses API** (`object: response`, `output_text`) | `deepseek/deepseek-v4:free` → **200 `OK-JR`**; `auto:free` → 200 |
+| `POST https://www.grexlabs.in/api/v1/search` | веб-поиск: `engine: duckduckgo → duckduckgo-lite`, `region: IN`, `total/count: 10` | 200, keyless |
+| `POST https://www.grexlabs.in/api/v1/images/generations` | `{"created":…,"data":[{"url":"…supabase.co/…/replicate-cache/….webp"}]}` — картинка в кэше Replicate | 200, keyless |
+| `POST /api/v1/embeddings` `/audio/speech` `/rerank` `/moderations` | `404 Not found` | — (не поддерживаются) |
+
+Т.е. GrexLabs-аноним даёт 4 семейства: chat, responses, search, images — всё без ключа (лимит 100 req/сутки на IP).
+
 ### Кластер `free-ai`: 3 домена + keyless-поиск (новое 2026-12-31)
 
 Один и тот же владелец (PHP/8.3.37 за Cloudflare, поле `x-related-apis`) держит **три** keyless-эндпоинта с моделью `free-ai`:

@@ -3325,5 +3325,21 @@
    "57.129.69.177": "AS16276 OVH DE",
    "121.11.248.22": "AS135089 China Telecom Guangzhou"
   }
+ },
+ "grexlabs_endpoints_2026_12_31": {
+  "headers": "UA Chrome 151 + Accept: */* + Origin/Referer https://www.grexlabs.in (лечит Cloudflare challenge)",
+  "endpoints": {
+   "chat": "/api/v1/chat/completions (21 :free id) — 200",
+   "responses": "/api/v1/responses — 200, output_text 'OK-JR' (deepseek/deepseek-v4:free); auto:free тоже 200",
+   "search": "/api/v1/search — 200, engine duckduckgo -> duckduckgo-lite, region IN, count 10",
+   "images": "/api/v1/images/generations — 200, url на supabase replicate-cache *.webp",
+   "not_supported": [
+    "embeddings",
+    "audio/speech",
+    "rerank",
+    "moderations — 404"
+   ]
+  },
+  "limit": "100 req/сутки на IP"
  }
 }
