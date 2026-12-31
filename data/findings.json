@@ -2808,5 +2808,25 @@
    "litellm 192.12.16.116:8000",
    "ollama 95.216.194.135:11434"
   ]
+ },
+ "llm7_free_lane_2026_12_31": {
+  "base": "https://api.llm7.io/v1",
+  "models": 78,
+  "note": "Бесплатно без ключа работают ТОЛЬКО `turbo`-модели, т.е. gpt-oss:20b и gpt-oss:120b. Остальные 76 id (claude-*, gpt-6-*, gemini-*, glm-*, kimi-*, deepseek-*, mimo-* и т.д.) без ключа отвечают 401 'Missing API key'. gpt-oss:120b отвечает 'This model requires a funded account or an active subscription' -> реально только gpt-oss:20b",
+  "quota": "общий анонимный пул: после одного запроса 'Your free token allowance has been reached. Please retry in 46 seconds' (иногда 81998 s, т.е. пул на всех)",
+  "source": "mnfst/awesome-free-llm-apis footnote 10"
+ },
+ "ovh_2026_12_31": {
+  "note": "gpt-oss-120b и Mistral-Small-3.2-24B-Instruct-2506 в тот момент отвечали 429 'API rate limit exceeded' (проверка через verify_all.py: оба; per-model bucket 2 RPM на IP)",
+  "catalog_live": "33 id, Mistral-Small-3.2-24B-Instruct-2506 помечен EOL 2026-11-04 в каталоге"
+ },
+ "derouter_2026_12_31": {
+  "anonymous_info": "GET /v1/anonymous -> {'limit':10,'used':0,'remaining':10,'model':'coder3101/gemma-4-31B-it-heretic-TEE','max_tokens':1024,'resets_at':'2027-01-01T00:00:00.000Z'} — день считается в UTC",
+  "note": "в ответе именно 1 бесплатная модель; при её отказе backup-модели: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B — их имя приходит в поле model"
+ },
+ "shodan_anonymous_state_2026_12_31": {
+  "working_queries": "сводные текстовые запросы без фильтров ('\"llama.cpp\" gzip is not supported', 'ollama \"Ollama is running\"', '\"llama-server\"', '\"koboldcpp\"', '\"vllm\" \"\"', '\"v1/chat/completions\"')",
+  "limit": "после ~20 поисков анонимный Shodan начал отдавать 'Error: Please log in to use search filters.' даже на простые запросы и 0 результатов — квота анонимного веб-поиска исчерпана",
+  "other_engines": "fofa.info -> 502 Cloudflare, search.censys.io -> 403 FORBIDDEN, netlas.io/search -> 404, ecosia -> Cloudflare 'Just a moment' капча"
  }
 }
