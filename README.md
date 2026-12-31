@@ -647,6 +647,26 @@ Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/open
 - **Opera Aria** — 3-шаговый anonymous-signup (`client_credentials` → `/external/anonymous/signup` → `grant_type=auth_token`), но `client_secret` в текущей ревизии g4f не проходит (`401 invalid_client`); сам хост `composer.opera-api.com` жив.
 - **Qwen** (chat.qwen.ai) — по коду g4f нужны `bx-ua`/HAR-заголовки браузера + `POST /api/v2/chats/new`, `/api/v2/chat/completions?chat_id=…`, `chat_mode: guest`; у нас `chat.qwen.ai/api...` отдаёт 504 alibaba-ga.
 
+### Каталог `saya-ch/keyless-llm` (обновлён 2026-12-30): 50 base_url, все с ключом кроме известных
+
+`candidates-aggregators.json` (50 шлюзов из freellms / awesome-free-llm-apis / free-AI-free-token / free-llm-api).
+Новые для нас, `GET /v1/models` → 200, чат → 401 (нужен ключ):
+
+| Шлюз | base_url | /models | Чат |
+|---|---|---|---|
+| Gonka Broker | `https://proxy.gonkabroker.com/v1` | 200 (`zai-org/GLM-5.3-Flash`, `MiniMaxAI/MiniMax-M2.7`, `BAAI/bge-m3`, `DeepSeek-V4-Flash-0731`) | 401 `Missing API key` |
+| ModelScope | `https://api-inference.modelscope.cn/v1` | 200 (`DeepSeek-V4-Flash/Pro/Pro-0813`, `V4.1-Flash`, `V4.1-Flash-1017`) | 401 `valid ModelScope token` |
+| Aion Labs | `https://api.aionlabs.ai/v1` | 200 (`aion-2.0/3.0/3.0-mini/3.5/3.5-mini`) | 401 `Authentication credentials were not provided` |
+| Inpherio | `https://inpherio.co.uk/v1` | 200 (`kokoro-hd`, `apple-tts`, `gemma-4-E2B/E4B-it`, `LFM2-8B-A1B`) | 401 `Missing authorization` |
+
+Ещё новые с 401 на `/models`: `apihub.agnes-ai.com/v1`, `api.axforge.ai/v1`, `token.sensenova.cn/v1`,
+`maas-api.cn-huabei-1.xf-yun.com/v2`, `api.b.ai/v1`, `api.tokenrouter.com/v1`,
+`trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`, `tokenhub.tencentmaas.com/v1`,
+`wanqing.streamlakeapi.com/api/gateway/v1/endpoints`, `developer.amd.com.cn/radeon/api/v1`,
+`api.tokenfactory.nebius.com/v1`.
+Плюс сам репозиторий ведёт `docs/免鉴权大模型服务清单.md` (список без-ключевых сервисов) и `docs/opencode-free-lane.md`
+(разбор бесплатного лейна OpenCode) — полезные источники для будущих проходов.
+
 ### Ключ нужен, но каталог публичный — новые из `g4f/Provider/extra` (2026-12-31)
 
 Из свежих ревизий `xtekky/gpt4free` (`g4f/Provider/extra/*.py`), у всех `needs_auth = True`,

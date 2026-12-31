@@ -3341,5 +3341,31 @@
    ]
   },
   "limit": "100 req/сутки на IP"
+ },
+ "saya_ch_keyless_llm_catalog_2026_12_31": {
+  "repo": "saya-ch/keyless-llm (candidates-aggregators.json, 50 base_url, generatedAt 2026-12-30)",
+  "new_public_models_key_required": {
+   "gonkabroker": "proxy.gonkabroker.com/v1 — 4 модели (GLM-5.3-Flash, MiniMax-M2.7, bge-m3, DeepSeek-V4-Flash-0731), чат 401",
+   "modelscope": "api-inference.modelscope.cn/v1 — 5 (DeepSeek-V4-Flash/Pro/Pro-0813, V4.1-Flash/1017), чат 401",
+   "aionlabs": "api.aionlabs.ai/v1 — 5 (aion-2.0..3.5-mini), чат 401",
+   "inpherio": "inpherio.co.uk/v1 — 5 (kokoro-hd, apple-tts, gemma-4-E2B/E4B, LFM2-8B-A1B), чат 401"
+  },
+  "new_401_models": [
+   "apihub.agnes-ai.com/v1",
+   "api.axforge.ai/v1",
+   "token.sensenova.cn/v1",
+   "maas-api.cn-huabei-1.xf-yun.com/v2",
+   "api.b.ai/v1",
+   "api.tokenrouter.com/v1",
+   "trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+   "tokenhub.tencentmaas.com/v1",
+   "wanqing.streamlakeapi.com/api/gateway/v1/endpoints",
+   "developer.amd.com.cn/radeon/api/v1",
+   "api.tokenfactory.nebius.com/v1"
+  ],
+  "docs": [
+   "docs/免鉴权大模型服务清单.md",
+   "docs/opencode-free-lane.md"
+  ]
  }
 }
