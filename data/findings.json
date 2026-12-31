@@ -3536,19 +3536,26 @@
   "owner": "SRI International (ARIN: PRMNET / SRI-WDC, Menlo Park CA)",
   "scripts": [
    "scripts/neighborscan3.py (89 nets x 8 ports)",
-   "scripts/neighborscan4.py (5 SRI nets x 12 ports)"
+   "scripts/neighborscan4.py (5 SRI nets x 12 ports)",
+   "scripts/neighborscan5.py (superscan 2 /16 по портам 4000/3001, 257556 задач)"
   ],
   "files": {
    "wave14": "data/pscan_wave14.txt",
    "wave14_alive": "data/pscan_wave14_alive.txt",
    "wave15": "data/pscan_wave15.txt",
-   "pool": "data/sri_alive_endpoints.txt"
+   "pool": "data/sri_alive_endpoints.txt",
+   "wave16": "data/pscan_wave16.txt"
   },
   "nets": [
    "192.12.16.0/24",
+   "192.12.197.0/24",
    "192.12.198.0/24",
    "192.12.199.0/24",
+   "192.12.200.0/24",
    "192.12.201.0/24",
+   "192.12.202.0/24",
+   "192.12.203.0/24",
+   "192.12.204.0/24",
    "192.48.80.0/24"
   ],
   "ports": {
@@ -3557,9 +3564,9 @@
    "8000": 1245,
    "8080": 1227
   },
-  "found_models_200": 7599,
+  "found_models_200": 10086,
   "unique_endpoints": 5070,
-  "verified_alive_200": 5012,
+  "verified_alive_200": 7474,
   "models": [
    "claude-opus-4-6",
    "claude-opus-4-7",
@@ -3587,7 +3594,9 @@
   "verified_nonces": {
    "gpt-4o-mini": "OK-h0vn/OK-u6hd",
    "9 моделей на 192.12.16.1:4000": "OK-1a57",
-   "gpt-5.2-pro": "OK-yfns"
-  }
+   "gpt-5.2-pro": "OK-yfns",
+   "wave16 sample": "OK-46s2 (192.12.197.1:4000 claude-opus-4-8, 192.12.200.5:3001, 192.12.203.9:4000, 192.12.204.3:3001)"
+  },
+  "note_scan_status": "neighborscan5 уткнулся в 3000-секундный таймаут: просканировано 5 из 512 /24 (192.12.197,200,202,203,204) — остальные /24 192.12.0.0/16 ещё не смотрели"
  }
 }

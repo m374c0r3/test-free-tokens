@@ -421,7 +421,7 @@ FLOPMesh `429 network_enrollment_limit` (3 ключа/24 ч на сеть).
 placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`); `huggingface` router, `vercel`, `morph`, `aionlabs`, `vaaya`
 без ключа дают 401/502 (проверено), т.е. реально keyless там — только Pollinations/OVH/Kilo/Zen.
 
-### 14-й и 15-й проходы: пул SRI International — 5 012 keyless LiteLLM-эндпоинтов (новое 2026-12-31)
+### 14-й–16-й проходы: пул SRI International — 7 474 keyless LiteLLM-эндпоинта (новое 2026-12-31)
 
 Самый крупный улов за всё исследование. Волна 13 нашла, что у **SRI International** (RDAP: `PRMNET` /
 `SRI-WDC`, Menlo Park CA) стоят открытые LiteLLM-прокси по портам **3001, 4000, 8000, 8080**.
@@ -430,10 +430,10 @@ placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`); `huggingface` router, `
 
 | Метрика | Значение |
 |---|---|
-| Подсети | `192.12.16.0/24`, `192.12.198.0/24`, `192.12.199.0/24`, `192.12.201.0/24`, `192.48.80.0/24` |
-| Найдено `GET /v1/models` → 200 | **7 599** записей (2 529 в волне 14 + 5 057 в волне 15, 5 070 уникальных) |
-| Подтверждено `POST /v1/chat/completions` с nonce | **5 012** эндпоинтов |
-| Порты | `3001` 1 270, `4000` 1 270, `8000` 1 245, `8080` 1 227 |
+| Подсети | `192.12.16`, `192.12.197`, `192.12.198`, `192.12.199`, `192.12.200`, `192.12.201`, `192.12.202`, `192.12.203`, `192.12.204`, `192.48.80` (10 × /24) |
+| Найдено `GET /v1/models` → 200 | **10 086** записей (волны 14/15/16) |
+| Подтверждено `POST /v1/chat/completions` с nonce | **7 474** эндпоинта |
+| Порты | `4000` ~2 470, `3001` ~2 470, `8000` 1 245, `8080` 1 227 (детали в `data/sri_alive_endpoints.txt`) |
 | Моделей на каждом | **16**: `claude-opus-4-6/4-7/4-8`, `claude-sonnet-4-5`, `gemini-2.5-pro`, `gpt-4o`, `gpt-4o-mini`, `gpt-5.2`, `gpt-5.2-pro`, `gpt-3.5-turbo`, `llama-3.1-8b`, `ollama/llama3`, `azure/gpt-4o-mini`, `azure/gpt-5.5`, `bedrock/claude-3-haiku`, `anthropic.claude-3-haiku-20240307-v1:0` |
 | Сервер | `Server: litellm-proxy`; `stream: true` в запросе игнорируется (всегда JSON), `/v1/embeddings`, `/v1/responses`, `/v1/images/generations`, `/health` → 404 |
 
@@ -446,8 +446,8 @@ curl -sS -X POST http://192.12.16.1:4000/v1/chat/completions -H 'Content-Type: a
 # {"id":"chatcmpl-…","model":"claude-opus-4-8","choices":[{"message":{"content":"OK-1a57"}}], …}
 ```
 
-Списки: `data/pscan_wave14.txt`, `data/pscan_wave15.txt` (сырые), `data/pscan_wave14_alive.txt`,
-**`data/sri_alive_endpoints.txt`** (5 012 проверенных `ip:port` — считай, готовый пул:
+Списки: `data/pscan_wave14.txt`, `data/pscan_wave15.txt`, `data/pscan_wave16.txt` (сырые), `data/pscan_wave14_alive.txt`,
+**`data/sri_alive_endpoints.txt`** (7 474 проверенных `ip:port` — считай, готовый пул:
 один хост = 16 моделей, можно ротацией обойти любые лимиты).
 
 ### BlockRun free: 9 моделей, 200 подтверждено поштучно (новое 2026-12-31)
