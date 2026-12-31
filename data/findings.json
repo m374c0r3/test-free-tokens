@@ -3005,7 +3005,9 @@
    "https://www.grexlabs.in/free-anonymous-api",
    "https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo"
   ],
-  "data_file": "data/grexlabs-free-ids.json (21 id)"
+  "data_file": "data/grexlabs-free-ids.json (21 id)",
+  "tool_calling": "подтверждено: moonshotai/kimi-k4:free с tools -> finish_reason='tool_calls', tool_calls[0].function={'name':'calc','arguments':'{\"a\": 391, \"b\": 7}'} (vllm-0.32.0-2f1d8 upstream)",
+  "contexts": "auto:free 131072 | deepseek/deepseek-v4:free 200000 | nvidia/nemotron-3-ultra-550b:free 131072 | nvidia/nemotron-3-ultra-550b-a55b:free 262144 | meta/llama-4-maverick:free 1000000 | moonshotai/kimi-k4:free 262144 | zhipu/glm-5.3:free 200000 | deepseek/deepseek-r2:free 163840 | google/gemma-4-{31b-it,26b-a4b-it}:free 262144 | meta/llama-3-70b:free 8192 | mistralai/mistral-small-2409:free 32768"
  },
  "keysapiai_keyless_2026_12_31": {
   "base": "https://api.keysapiaifree.com/v1",

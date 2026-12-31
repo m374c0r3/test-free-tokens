@@ -38,7 +38,13 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 # -> 200 {"choices":[{"message":{"role":"assistant","content":"OK"…}}]}
 ```
 
-- 20/21 → 200 `OK`; `google/gemma-4-26b-a4b-it:free` → 503 `All LLM providers are unavailable`
+- **20/21 → 200 `OK`** (в повторном прогоне 19/21: `google/gemma-4-26b-a4b-it:free` и `nvidia/nemotron-3.5-super-vl:free` иногда 503 `All LLM providers are unavailable`).
+- **Tool calling работает**: `moonshotai/kimi-k4:free` + `tools` → `finish_reason:"tool_calls"`,
+  `tool_calls[0].function = {"name":"calc","arguments":"{\"a\": 391, \"b\": 7}"}` (upstream `vllm-0.32.0-2f1d8`).
+- Контексты: `meta/llama-4-maverick:free` **1 000 000**, `moonshotai/kimi-k4:free` 262 144,
+  `google/gemma-4-31b-it:free` 262 144, `nvidia/nemotron-3-ultra-550b-a55b:free` 262 144,
+  `deepseek/deepseek-v4:free` 200 000, `zhipu/glm-5.3:free` 200 000, `auto:free` 131 072,
+  `meta/llama-3-70b:free` 8 192, `mistralai/mistral-small-2409:free` 32 768.
   (`attempts: cehpoint 401 / keplerbig 429 / blockrun 429 / kepler 429`).
 - Платные id без `sk-gl-`-ключа → 401 `This model requires a valid GrexLabs API key`.
 - Лимиты (docs + dev.to 25.12.2026): 20 req/10 с, 60/min, **100 req/UTC-день на IP**; SSE-стриминг и vision работают.
