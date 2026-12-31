@@ -3256,5 +3256,39 @@
    "185.209.113.184:11434": "8 моделей, 500 unable to load model"
   },
   "noise": "часть Ollama-хостов имеет мусорные теги ('103.249.201.108:9882/trigger/cfg:p')"
+ },
+ "keyless_web_chats_2026_12_31": {
+  "script": "scripts/keyless_web_chats.py",
+  "source": "xtekky/gpt4free g4f/Provider/free/*.py + реверс сайта",
+  "verified": {
+   "phindai": {
+    "endpoint": "POST https://phindai.org/wp-json/phind/v1/chat",
+    "auth": "X-WP-Nonce из GET /",
+    "result": "200 'OK-4fkdu'; plan free, daily_limit 30, used_today 1, logged_in false"
+   },
+   "deepai": {
+    "endpoint": "POST https://api.deepai.org/hacking_is_a_serious_crime",
+    "auth": "api-key: tryit-<RAND>-<md5^3 из UA>, минтится клиентом",
+    "result": "200 'OK-4fkdu'"
+   },
+   "yqcloud": {
+    "endpoint": "POST https://api.binjie.fun/api/generateStream",
+    "result": "200 'OK-4fkdu'"
+   },
+   "chatjimmy": {
+    "endpoint": "POST https://chatjimmy.ai/api/chat",
+    "models": "GET /api/models -> llama3.1-8B (owned_by Taalas Inc.)",
+    "result": "200 'Paris' на вопрос о столице Франции; хвост <|stats|>; слабая промпт-верность",
+    "proxy": "peanutsplash/chatjimmy2api (Vercel Edge, OpenAI-фасад)"
+   }
+  },
+  "broken": {
+   "quillbot": "429 LOGIN_REQUIRED 'Sign in to continue'",
+   "teach-anything": "405 на /api/generate",
+   "chat-gpt-oss": "HTML-редирект на /api/message, битый SSL",
+   "copilot_ws": "WS подключается (remainingTurns 1000), но отдаёт заглушку 'Copilot moved to a new app'",
+   "opera_aria": "401 invalid_client на anonymous client_credentials",
+   "qwen": "нужен bx-ua+HAR; chat.qwen.ai/api -> 504 alibaba-ga"
+  }
  }
 }
