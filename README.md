@@ -717,7 +717,7 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 - https://freeinference.dev/data/providers.json — 53 провайдера (верифицировано 2026-12-30), копия в `data/`
 - https://grexlabs.in/free-anonymous-api — 20 keyless `:free` моделей (наш лучший по числу моделей анонимный каталог)
 - https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo — замеры 8 no-key API (лимиты на IP)
-- https://llms.free/apis — 9 verified-free API (ключ после регистрации); https://freellmapi.co/free-llm-api-no-signup
+- https://llms.free/apis — API-каталог (`api/v1/providers` 17 шт., `api/v1/models` 11, `api/v1/status` — 10/10 operational, проверка каждые ~5 мин; копии в `data/llms-free-providers.json` / `data/llms-free-status.json`): OVH (rpm 2), Groq (10 rpm / 8K tpm), Cohere (20 rpm), SambaNova (20 rpm), Cloudflare Workers AI, GitHub Models, Google AI Studio, OpenRouter (20 rpm на `:free`), NVIDIA NIM, HF router, LLM7, DeepSeek, Mistral, Z.AI, Cerebras, OpenAI, Anthropic — **все требуют ключ**, из них keyless-проверены нами только OVH и LLM7; https://freellmapi.co/free-llm-api-no-signup
 - https://github.com/0xzr/freellmpool, https://github.com/mrlupien-ai/free-llm-apis, https://github.com/RobertoTornel/free-inference, https://github.com/peter123023/awesome-free-llm-api
 - https://computeradar.tech/api/v1/free-llms — JSON, 19 живых $0/$0 моделей, обновление раз в 6 ч
 - https://github.com/nconfigxz/0vai, https://github.com/nconfigxz/hopexfreeai — свежие anonymous/key-mint шлюзы (см. §1)

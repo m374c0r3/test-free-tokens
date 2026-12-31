@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-12-31T02:35:14.340Z",
+  "statusPage": "https://llms.free/status",
+  "count": 10,
+  "operationalCount": 10,
+  "providers": [
+    {
+      "slug": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 375,
+      "medianLatency24hMs": 420,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:56",
+      "docsUrl": "https://llms.free/apis/cloudflare-workers-ai"
+    },
+    {
+      "slug": "cohere",
+      "name": "Cohere",
+      "status": "operational",
+      "lastStatusCode": 401,
+      "lastLatencyMs": 132,
+      "medianLatency24hMs": 139,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:57",
+      "docsUrl": "https://llms.free/apis/cohere"
+    },
+    {
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 6695,
+      "medianLatency24hMs": 1012,
+      "uptimeRecentPct": 86.7,
+      "lastProbedAt": "2026-12-31 02:30:56",
+      "docsUrl": "https://llms.free/apis/google-ai-studio"
+    },
+    {
+      "slug": "groq",
+      "name": "Groq",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 113,
+      "medianLatency24hMs": 191,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:48",
+      "docsUrl": "https://llms.free/apis/groq"
+    },
+    {
+      "slug": "llm7",
+      "name": "LLM7.io",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 283,
+      "medianLatency24hMs": 147,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:59",
+      "docsUrl": "https://llms.free/apis/llm7"
+    },
+    {
+      "slug": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 69,
+      "medianLatency24hMs": 90,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:56",
+      "docsUrl": "https://llms.free/apis/nvidia-nim"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 959,
+      "medianLatency24hMs": 894,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:49",
+      "docsUrl": "https://llms.free/apis/openrouter"
+    },
+    {
+      "slug": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 736,
+      "medianLatency24hMs": 385,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:58",
+      "docsUrl": "https://llms.free/apis/ovhcloud-ai-endpoints"
+    },
+    {
+      "slug": "sambanova",
+      "name": "SambaNova Cloud",
+      "status": "operational",
+      "lastStatusCode": 200,
+      "lastLatencyMs": 199,
+      "medianLatency24hMs": 152,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:57",
+      "docsUrl": "https://llms.free/apis/sambanova"
+    },
+    {
+      "slug": "z-ai",
+      "name": "Z.AI (Zhipu GLM)",
+      "status": "operational",
+      "lastStatusCode": 401,
+      "lastLatencyMs": 380,
+      "medianLatency24hMs": 346,
+      "uptimeRecentPct": 100,
+      "lastProbedAt": "2026-12-31 02:30:58",
+      "docsUrl": "https://llms.free/apis/z-ai"
+    }
+  ]
+}
