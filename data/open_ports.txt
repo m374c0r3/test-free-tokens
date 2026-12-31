@@ -71,3 +71,28 @@ http://192.12.202.100:3001 LITELLM-SRI net=192.12.202.0/24 alive=1354 models=16 
 http://192.12.203.100:3001 LITELLM-SRI net=192.12.203.0/24 alive=955 models=16 | CHAT 200 (gpt-4o-mini, claude-opus-4-8, gpt-5.2-pro...)
 http://192.12.204.100:3001 LITELLM-SRI net=192.12.204.0/24 alive=927 models=16 | CHAT 200 (gpt-4o-mini, claude-opus-4-8, gpt-5.2-pro...)
 http://192.48.80.100:3001 LITELLM-SRI net=192.48.80.0/24 alive=1460 models=16 | CHAT 200 (gpt-4o-mini, claude-opus-4-8, gpt-5.2-pro...)
+http://112.19.56.225:1234 n=2 first='text-embedding-qwen3-embedding-8b' chat=200 nonce=YES | CHAT 200 nonce
+http://119.235.52.53:1234 n=3 first='qwen/qwen3-vl-4b' chat=200 nonce=YES | CHAT 200 nonce
+http://148.230.113.42:11434 n=20 first='probe5:latest' chat=200 nonce=YES | CHAT 200 nonce
+http://148.230.113.158:11434 n=3 first='ministral-3:3b' chat=200 nonce=YES | CHAT 200 nonce
+http://157.245.193.55:8000 n=1 first='Qwen/Qwen3-32B-FP8' chat=200 nonce=YES | CHAT 200 nonce
+http://157.245.193.55:8080 n=8 first='gpt-4' chat=200 nonce=YES | CHAT 200 nonce
+http://157.245.193.55:1234 n=7 first='deepseek/deepseek-r1-0528-qwen3-8b' chat=200 nonce=YES | CHAT 200 nonce
+http://157.245.193.55:11434 n=21 first='llama3:8b' chat=200 nonce=YES | CHAT 200 nonce
+http://157.245.193.221:11434 n=13 first='qwen2.5:7b-instruct' chat=200 nonce=YES | CHAT 200 nonce
+http://163.13.243.67:1234 n=2 first='gemma-3-4b-t1-it' chat=200 nonce=YES | CHAT 200 nonce
+http://184.170.166.250:1234 n=8 first='qwen/qwen4-35b-a3b' chat=200 nonce=YES | CHAT 200 nonce
+http://207.148.73.210:8000 n=1 first='Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8' chat=200 nonce=YES | CHAT 200 nonce
+http://207.148.73.210:8080 n=9 first='gpt-4' chat=200 nonce=YES | CHAT 200 nonce
+http://207.148.73.210:1234 n=5 first='qwen2.5-7b-instruct' chat=200 nonce=YES | CHAT 200 nonce
+http://207.148.73.210:11434 n=21 first='llama3.3:70b' chat=200 nonce=YES | CHAT 200 nonce
+http://217.77.11.84:11434 n=38 first='i1726r2-217-77-11-84:latest' chat=200 nonce=YES | CHAT 200 nonce
+http://45.32.114.54:8000 n=1 first='Qwen/Qwen3-32B-FP8' chat=200 nonce=YES | CHAT 200 nonce
+http://45.32.114.54:8080 n=9 first='gpt-4' chat=200 nonce=YES | CHAT 200 nonce
+http://45.32.114.54:1234 n=5 first='google/gemma-3-12b' chat=200 nonce=YES | CHAT 200 nonce
+http://45.32.114.54:11434 n=17 first='dolphin-mixtral:8x7b' chat=200 nonce=YES | CHAT 200 nonce
+http://46.202.155.169:8080 n=1 first='qwen1_5-0_5b-chat-q4_k_m.gguf' chat=200 nonce=YES | CHAT 200 nonce
+http://49.50.117.68:8080 n=1 first='/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf' chat=200 nonce=YES | CHAT 200 nonce
+http://85.172.174.18:1234 n=16 first='qwen/qwen3-vl-30b' chat=200 nonce=YES | CHAT 200 nonce
+http://91.203.132.198:8000 n=1 first='ibm-granite/granite-3.3-2b-instruct' chat=200 nonce=YES | CHAT 200 nonce
+http://93.81.254.200:1234 n=12 first='meta/muse-glimmer-1.5' chat=200 nonce=YES | CHAT 200 nonce

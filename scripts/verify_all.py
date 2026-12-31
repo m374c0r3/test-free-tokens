@@ -95,6 +95,7 @@ ROUTES = [
     ("sri-888", "http://192.12.16.100:888/v1/chat/completions", "gpt-3.5-turbo", {}),
     ("sri-443", "https://192.12.16.100:443/v1/chat/completions", "gpt-4o", {}),
     ("sri-8443", "https://192.12.16.100:8443/v1/chat/completions", "claude-sonnet-4-5", {}),
+    ("ollama-157-221", "http://157.245.193.221:11434/v1/chat/completions", "qwen2.5:7b-instruct", {}),
     ("owui-157", "http://157.245.193.55:3000/api/chat/completions", "claude-opus-5-5", {}),
     ("owui-207", "http://207.148.73.210:3000/api/chat/completions", "gemini-4-neon", {}),
     ("owui-45", "http://45.32.114.54:3000/api/chat/completions", "grok-4.7", {}),

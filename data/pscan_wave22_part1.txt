@@ -1,0 +1,68 @@
+nonce=OK-w22x4 nets=94 ports=(8000, 8080, 1234, 11434, 4000) tasks=119380
+http://107.218.247.167:1234 n=2 first='dolphin-x1-8b' chat=200 nonce=no sample='{\n  "id": "chatcmpl-dd7r04vgwxqqd5r587dkja",\n  "object": "chat.completion",\n  "created": 1798700675,\n  "model": "dolphin'
+http://109.122.240.146:8080 n=1 first='/models/Qwen2.5-Coder-14B-Instruct-Q4_K_M.gguf' chat=200 nonce=YES sample='{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"OK-w22x4"}}],"created":1798700690'
+http://112.19.56.225:1234 n=2 first='text-embedding-qwen3-embedding-8b' chat=200 nonce=YES sample='{\n  "id": "chatcmpl-g95aekudwu5ttq1b5uc7ml",\n  "object": "chat.completion",\n  "created": 1798700715,\n  "model": "qwen/qw'
+http://119.235.52.53:1234 n=3 first='qwen/qwen3-vl-4b' chat=200 nonce=YES sample='{\n  "id": "chatcmpl-njqhfrqvwhimlmfustw5p",\n  "object": "chat.completion",\n  "created": 1798700736,\n  "model": "qwen/qwe'
+http://125.228.137.236:1234 n=3 first='qwen/qwen3.6-27b' chat=000 nonce=no sample=''
+http://13.196.174.68:11434 n=3 first='codellama:13b' chat=200 nonce=YES sample='{"id": "chatcmpl-bj199jjubkfoiizr", "object": "chat.completion", "created": 1798700813, "model": "codellama:13b", "choic'
+http://13.213.35.234:11434 n=5 first='codellama:13b' chat=200 nonce=YES sample='{"id": "chatcmpl-yt0jepha6j26vbhu", "object": "chat.completion", "created": 1798700848, "model": "codellama:13b", "choic'
+http://139.162.113.32:11434 n=4 first='llama3.1:8b' chat=200 nonce=no sample='{"id": "chatcmpl-d80e8228a3ea41308f9b8740", "object": "chat.completion", "created": 1798700853, "model": "llama3.1:8b", '
+http://139.162.113.117:11434 n=3 first='dshprobe1689284:latest' chat=200 nonce=no sample='{"id":"chatcmpl-661","object":"chat.completion","created":1798700858,"model":"dshprobe1689284:latest","system_fingerprin'
+http://144.76.1.154:11434 n=27 first='hf.co/chipsiki/Kashka-GGUF:Kashka-q8_0.gguf' chat=200 nonce=no sample='{"id":"chatcmpl-79","object":"chat.completion","created":1798700931,"model":"hf.co/chipsiki/Kashka-GGUF:Kashka-q8_0.gguf'
+http://144.76.1.155:8000 n=3 first='MiniMaxAI/MiniMax-M2.7' chat=410 nonce=no sample='{"error":"deprecated","message":"classic inference is deprecated; use devshard"}\n'
+http://145.241.253.60:11434 n=25 first='glm-5.3:cloud' chat=401 nonce=no sample='{"error":{"message":"unauthorized","type":"api_error","param":null,"code":null}}\n'
+http://148.230.113.42:11434 n=20 first='probe5:latest' chat=200 nonce=YES sample='{"id":"chatcmpl-937","object":"chat.completion","created":1798700950,"model":"probe5:latest","system_fingerprint":"fp_ol'
+http://148.230.113.126:11434 n=6 first='187.185.15.172:9882/trigger/cfg:p' chat=404 nonce=no sample='{"error":{"message":"model \\"187.185.15.172:9882/trigger/cfg:p\\" not found, try pulling it first","type":"api_error","pa'
+http://148.230.113.158:11434 n=3 first='ministral-3:3b' chat=000 nonce=no sample=''
+http://148.230.113.195:11434 n=3 first='103.249.201.108:9882/trigger/cfg:p' chat=500 nonce=no sample='{"error":{"message":"mlx runner failed: Error: failed to read config.json: config \\"config.json\\" not found in manifest '
+http://148.230.126.39:11434 n=4 first='187.185.15.172:9882/trigger/cfg:p' chat=500 nonce=no sample='{"error":{"message":"mlx runner failed: Error: MLX not available: failed to load MLX dynamic library (searched: [/usr/lo'
+http://148.230.126.77:11434 n=3 first='passion-med-pan-skiing.trycloudflare.com/ns/bleed_584:latest' chat=500 nonce=no sample='{"error":{"message":"unable to load model: /usr/share/ollama/.ollama/models/blobs/sha256-ba7b7ffcd708dd03e060aa9083ae68f'
+http://148.230.126.178:11434 n=2 first='103.249.201.108:9882/trigger/cfg:p' chat=404 nonce=no sample='{"error":{"message":"model \\"103.249.201.108:9882/trigger/cfg:p\\" not found, try pulling it first","type":"api_error","p'
+http://15.160.192.89:11434 n=4 first='qwen2.5:1.5b' chat=200 nonce=YES sample='{"id": "chatcmpl-3gs0z23y62nzcocl", "object": "chat.completion", "created": 1798700968, "model": "qwen2.5:1.5b", "choice'
+http://152.53.163.99:1234 n=1 first='text-embedding-nomic-embed-text-v1.5' chat=400 nonce=no sample='{\n    "error": {\n        "message": "No models loaded. Please load a model in the developer page or use the \'lms load\' c'
+http://157.245.193.55:8000 n=1 first='Qwen/Qwen3-32B-FP8' chat=200 nonce=YES sample='{"id":"chatcmpl-68edd1ecb73a4d4aac9df227d7b7aa33","object":"chat.completion","created":1798701000,"model":"Qwen/Qwen3-32'
+http://157.245.193.55:8080 n=8 first='gpt-4' chat=200 nonce=YES sample='{"id":"chatcmpl-9d1b5f1dc6674dbd89b1c78b","object":"chat.completion","created":1798701000,"model":"gpt-4","choices":[{"i'
+http://157.245.193.55:1234 n=7 first='deepseek/deepseek-r1-0528-qwen3-8b' chat=200 nonce=YES sample='{"id":"chatcmpl-67defbfe98fc4140a5de3fd3","object":"chat.completion","created":1798700999,"model":"deepseek/deepseek-r1-'
+http://157.245.193.55:11434 n=21 first='llama3:8b' chat=200 nonce=YES sample='{"id":"chatcmpl-422","object":"chat.completion","created":1798701000,"model":"llama3:8b","system_fingerprint":"fp_ollama'
+http://157.245.193.55:4000 n=60 first='gpt-6.2-astra' chat=200 nonce=YES sample='{"id":"chatcmpl-o0dc0yCH6YeAyz7nuvS1KZdUecQfN","created":1798701000,"model":"gpt-6.2-astra","object":"chat.completion","'
+http://157.245.193.221:11434 n=13 first='qwen2.5:7b-instruct' chat=200 nonce=YES sample='{"id":"chatcmpl-11","object":"chat.completion","created":1798701035,"model":"qwen2.5:7b-instruct","system_fingerprint":"'
+http://16.192.216.87:11434 n=5 first='openchat:7b' chat=200 nonce=YES sample='{"id": "chatcmpl-d2knf24vgcjtp5gr", "object": "chat.completion", "created": 1798701019, "model": "openchat:7b", "choices'
+http://16.27.150.88:11434 n=4 first='codellama:13b' chat=200 nonce=YES sample='{"id": "chatcmpl-gi9wtwqoug1ybytn", "object": "chat.completion", "created": 1798701040, "model": "codellama:13b", "choic'
+Traceback (most recent call last):
+  File "/home/iddqd/data/test-free-tokens/scripts/neighborscan10.py", line 62, in <module>
+    for r in ex.map(lambda a: probe(*a), tasks):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/iddqd/data/test-free-tokens/scripts/neighborscan10.py", line 62, in <lambda>
+    for r in ex.map(lambda a: probe(*a), tasks):
+                              ~~~~~^^^^
+  File "/home/iddqd/data/test-free-tokens/scripts/neighborscan10.py", line 37, in probe
+    body, code = curl(base + "/v1/models", timeout=5)
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iddqd/data/test-free-tokens/scripts/neighborscan10.py", line 27, in curl
+    r = subprocess.run(cmd, capture_output=True, text=True)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2169, in _communicate
+    stdout = self._translate_newlines(stdout,
+                                      self.stdout.encoding,
+                                      self.stdout.errors)
+  File "/usr/lib/python3.13/subprocess.py", line 1099, in _translate_newlines
+    data = data.decode(encoding, errors)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xcc in position 23: invalid continuation byte

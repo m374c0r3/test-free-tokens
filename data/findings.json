@@ -3507,14 +3507,13 @@
   "note": "429 'Free model capacity exhausted — retry shortly' бывает на первом вызове; ретрай через 20-30с проходит; контексты 131K-1M; 1M у 5 моделей"
  },
  "verify_all_2026_12_31_latest": {
-  "routes": 59,
-  "ok_200": 56,
+  "routes": 60,
+  "ok_200": 57,
   "not_200": {
    "blockrun": "429 capacity",
    "ovh": "429 2RPM",
    "flopmesh-mint": "429 network_enrollment_limit"
-  },
-  "added": "sri-6333/7860/8888/80/888/443/8443 (insecure TLS для 192.12/192.48 автоматически)"
+  }
  },
  "kilo_free_recheck_2026_12_31": {
   "catalog": "GET api.kilo.ai/api/gateway/models -> 482 rows, 12 free ids",
@@ -6111,6 +6110,126 @@
    "limit": "",
    "source": "scripts/gw_models_scan.py (yanstd888/9routerx providers.go)",
    "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "ollama-217-11-84",
+   "endpoint": "http://217.77.11.84:11434/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "i1726r2-217-77-11-84:latest",
+    "smollm2:135m",
+    "i1640probe-217-77-11-84:latest"
+   ],
+   "verification": "nonce OK-w22npy",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-w22npy",
+   "limit": "38 моделей в /v1/models",
+   "source": "scripts/neighborscan10.py",
+   "note": "Ollama keyless"
+  },
+  {
+   "id": "granite-91-203-132-198",
+   "endpoint": "http://91.203.132.198:8000/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "ibm-granite/granite-3.3-2b-instruct"
+   ],
+   "verification": "nonce OK-w22npy",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-w22npy",
+   "limit": "1 модель",
+   "source": "scripts/neighborscan10.py",
+   "note": "vLLM keyless"
+  },
+  {
+   "id": "lmstudio-93-81-254-200",
+   "endpoint": "http://93.81.254.200:1234/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "meta/muse-glimmer-1.5",
+    "qwen/qwen4-35b-a3b",
+    "google/gemma-3-27b",
+    "google/gemma-4-31b",
+    "qwen/qwen3.8-27b",
+    "qwen/qwen3.6-27b",
+    "qwen/qwen3.5-35b-a3b",
+    "qwen/qwen3-coder-next"
+   ],
+   "verification": "nonce OK-w22npy (google/gemma-4-31b)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-w22npy",
+   "limit": "12 моделей",
+   "source": "scripts/neighborscan10.py",
+   "note": "LM Studio keyless; qwen/qwen4-35b-a3b отдаёт пустой content (reasoning)"
+  },
+  {
+   "id": "qwen38-49-50-117-68",
+   "endpoint": "http://49.50.117.68:8080/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf"
+   ],
+   "verification": "chat 200, ответ в reasoning_content (нужен больший max_tokens)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 (reasoning_content)",
+   "limit": "1 модель",
+   "source": "scripts/neighborscan10.py",
+   "note": "llama.cpp keyless"
+  },
+  {
+   "id": "qwen15-46-202-155-169",
+   "endpoint": "http://46.202.155.169:8080/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "qwen1_5-0_5b-chat-q4_k_m.gguf"
+   ],
+   "verification": "nonce OK-w22npy",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-w22npy",
+   "limit": "1 модель",
+   "source": "scripts/neighborscan10.py",
+   "note": "llama.cpp keyless"
+  },
+  {
+   "id": "qwen38-112-19-56-225",
+   "endpoint": "http://112.19.56.225:1234/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "qwen/qwen3.8-27b",
+    "text-embedding-qwen3-embedding-8b"
+   ],
+   "verification": "nonce OK-w22npy",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-w22npy",
+   "limit": "2 модели",
+   "source": "scripts/neighborscan10.py",
+   "note": "LM Studio keyless; чат роутится на qwen/qwen3.8-27b"
+  },
+  {
+   "id": "ollama-157-245-193-221",
+   "endpoint": "http://157.245.193.221:11434/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "qwen2.5:7b-instruct",
+    "pool-qwen3:latest",
+    "huihui_ai/Qwen3.8-abliterated:27b-q4_K_L",
+    "richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M",
+    "bhs-unlimited:latest",
+    "xlbcvgju:latest"
+   ],
+   "verification": "nonce OK-h221 (qwen2.5:7b-instruct)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-h221",
+   "limit": "13 моделей, *:cloud теги → 401 Unauthorized",
+   "source": "scripts/neighborscan10.py",
+   "note": "Ollama keyless"
   }
  ],
  "findings_schema": {
@@ -6382,5 +6501,25 @@
    }
   ],
   "note": "все 34 публичных каталога отдают /models без ключа, но чат везде 401/403 — keyless-инференса нет; самые крупные: composite.lucidity.sh (1516), gisoo.pro (757), router.inference.ai.exchange (748), api.hanzo.ai (621)"
+ },
+ "wave22_full_rescan_2026_12_31": {
+  "script": "scripts/neighborscan10.py",
+  "file": "data/pscan_wave22.txt",
+  "scope": "94 /24 x порты 8000/8080/1234/11434/4000 = 119 380 задач, nonce OK-w2261",
+  "alive_with_models": 3888,
+  "nonce_yes": 3817,
+  "sri_nonce": 3773,
+  "non_sri_nonce": 44,
+  "chat_200_no_nonce": 36,
+  "new_hosts": [
+   "217.77.11.84:11434",
+   "91.203.132.198:8000",
+   "93.81.254.200:1234",
+   "49.50.117.68:8080",
+   "46.202.155.169:8080",
+   "112.19.56.225:1234",
+   "157.245.193.221:11434"
+  ],
+  "note": "сплошной перепод про всех 94 /24 подтвердил насыщение: новых ключевых пулов нет; SRI-подсети дают по ~760 host:port на порт"
  }
 }

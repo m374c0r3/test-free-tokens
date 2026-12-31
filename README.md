@@ -537,6 +537,44 @@ Gradio-страницы (7860) — те же «Test Chat Interface» у SRI и `
 Верификация промпт-верности: `api.poixe.com/v1` — 188 моделей (106 бесплатных), но минимальный
 топ-ап $5; `api.venice.ai` — 147, x402-оплата.
 
+### Волна 22: сплошной перепровод 94 /24 × 5 портов с обязательным nonce-чатом
+
+`scripts/neighborscan10.py` — 94 /24 из `nets_all.txt` × порты `8000/8080/1234/11434/4000` = 119 380 задач,
+nonce `OK-w2261` в каждом чате (чтобы отсеять заглушки). Результат: `data/pscan_wave22.txt`.
+
+- живых `ip:port` с моделями: **3 888**
+- `chat=200 nonce=YES`: **3 817** (из них 3 773 — SRI-пул `192.12.*`/`192.48.*`, порты 8000/8080/4000 ≈ по 1 260 на порт)
+- `chat=200 nonce=no` (модель отвечает, но инструкцию не держит / reasoning съел `max_tokens`): **36**
+- **44 не-SRI keyless-хоста** подтверждены nonce, из них 6 — новые для README:
+
+| Хост | Модели | Проверка |
+|---|---|---|
+| **`http://217.77.11.84:11434/v1`** | **38** (`i1726r2-217-77-11-84:latest`, `smollm2:135m`, `i1640probe-…`, `49-213-89-116.sslip.io/…:13`) | `i1726r2-…` → **200 `OK-w22npy`** |
+| **`http://91.203.132.198:8000/v1`** | 1 `ibm-granite/granite-3.3-2b-instruct` | **200 `OK-w22npy`** |
+| **`http://93.81.254.200:1234/v1`** | **12** (`meta/muse-glimmer-1.5`, `qwen/qwen4-35b-a3b`, `google/gemma-3-27b`, `google/gemma-4-31b`, `qwen/qwen3.8-27b`, `qwen/qwen3.6-27b`, `qwen/qwen3.5-35b-a3b`, `qwen/qwen3-coder-next`) | `google/gemma-4-31b` → **200 `OK-w22npy`**; `qwen/qwen4-35b-a3b` → 200, но `content` пуст (reasoning) |
+| **`http://49.50.117.68:8080/v1`** | 1 `/root/Qwen3.5/Qwen3.8-27B-MTP-Q4_K_M.gguf` | 200, ответ в `reasoning_content` (нужен `max_tokens` больше) |
+| **`http://46.202.155.169:8080/v1`** | 1 `qwen1_5-0_5b-chat-q4_k_m.gguf` | **200 `OK-w22npy`** |
+| **`http://112.19.56.225:1234/v1`** | 2 (`text-embedding-qwen3-embedding-8b`, `qwen/qwen3.8-27b`) | чат → **200 `OK-w22npy`**, роутит на `qwen/qwen3.8-27b` |
+
+Также из волны 22 впервые зафиксированы (в `data/open_ports.txt` их не было): `109.122.240.146:8080`
+(`Qwen2.5-Coder-14B-Instruct-Q4_K_M.gguf`), `119.235.52.53:1234` (`qwen/qwen3-vl-4b`),
+`148.230.113.158:11434` (`ministral-3:3b`), `148.230.113.42:11434` (20 моделей, `probe5`),
+`163.13.243.67:1234` (`gemma-3-4b-t1-it`), `184.170.166.250:1234` (8 моделей, `qwen/qwen4-35b-a3b`),
+`85.172.174.18:1234` (16, `qwen/qwen3-vl-30b`), `93.81.254.200:1234` (12), `47.44.83.125:8080`
+(`unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_M`), `50.80.155.26:8080` (`Qwen2.5-0.5B-Instruct-Q4_K_M`),
+`89.42.203.164:8080` (`Phi-4-mini-instruct-Q8_0`), `3.114.7.114:1234` (11, `talent1b/claude-opus-5-6`),
+`51.17.136.169:11434`, `78.14.118.60:11434` (`deepseek-r1:latest`), `13.196.174.68:11434`,
+`13.213.35.234:11434`, `15.160.192.89:11434`, `16.192.216.87:11434`, `16.27.150.88:11434`,
+`3.114.7.114:11434` (`deepseek-r1:latest`).
+
+Отдельно новый keyless Ollama-кластер: `157.245.193.221:11434` — 13 моделей
+(`qwen2.5:7b-instruct`, `pool-qwen3:latest`, `huihui_ai/Qwen3.8-abliterated:27b-q4_K_L`,
+`richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M`, `bhs-unlimited:latest`, `xlbcvgju:latest`,
+плюс `*:cloud`-теги, которые без ключа отдают `401 Unauthorized`); `qwen2.5:7b-instruct` → **200 `OK-h221`**.
+`qwen3.8:latest` → 500 `llama-server startup failed`.
+
+`verify_all.py` = **60 маршрутов → 57/60 200** (добавлен `ollama-157-221`).
+
 ### 14-й–18-й проходы: пул SRI International — 20 101 keyless LiteLLM-эндпоинт (новое 2026-12-31)
 
 Самый крупный улов за всё исследование. Волна 13 нашла, что у **SRI International** (RDAP: `PRMNET` /

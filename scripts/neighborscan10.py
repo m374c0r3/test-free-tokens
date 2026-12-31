@@ -24,7 +24,7 @@ def curl(url, timeout=6, method="GET", payload=None):
     if method == "POST":
         cmd += ["-X", "POST", "-H", "Content-Type: application/json", "-d", payload]
     cmd.append(url)
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
     try:
         body, code = r.stdout.rsplit("\n", 1)
     except Exception:
