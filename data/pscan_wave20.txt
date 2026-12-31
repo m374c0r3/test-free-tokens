@@ -1,0 +1,5 @@
+nets=49 ports=(3000, 7860, 5001) tasks=37338
+http://167.88.39.140:3000 open-webui auth=None ver=0.6.10
+http://203.64.104.19:3000 open-webui auth=None ver=0.5.10
+http://31.97.142.73:3000 open-webui auth=None ver=0.11.3
+http://91.203.132.244:3000 open-webui auth=None ver=0.13.4

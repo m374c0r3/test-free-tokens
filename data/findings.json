@@ -5477,6 +5477,150 @@
    "limit": "",
    "source": "data/findings.json",
    "note": ""
+  },
+  {
+   "id": "models-only-api.clod.io",
+   "endpoint": "https://api.clod.io/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "81 моделей в /models"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-api.aionlabs.ai",
+   "endpoint": "https://api.aionlabs.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "6 моделей в /models"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-api.runcrate.ai",
+   "endpoint": "https://api.runcrate.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "113 моделей в /models"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-llm.chutes.ai",
+   "endpoint": "https://llm.chutes.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "42 моделей в /models"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-api.axforge.ai",
+   "endpoint": "https://api.axforge.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "каталог не раскрыт без ключа"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-api.dl.new",
+   "endpoint": "https://api.dl.new/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "каталог не раскрыт без ключа"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "models-only-apihub.agnes-ai.com",
+   "endpoint": "https://apihub.agnes-ai.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "каталог не раскрыт без ключа"
+   ],
+   "verification": "GET /models -> 200/401, чат без ключа -> 401",
+   "status": "requires_key",
+   "chat_result": "401 (missing API key)",
+   "source": "каталоги awesome-free-llm-apis / awesome-freellm-apis",
+   "limit": "",
+   "note": "бесплатный ключ без карты",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "mlvoca",
+   "endpoint": "POST https://mlvoca.com/api/generate",
+   "kind": "keyless_web_chat",
+   "models": [
+    "TinyLlama",
+    "DeepSeek-R1"
+   ],
+   "verification": "проверка не удалась: TCP timeout 45s x2 (217.154.86.40:443)",
+   "status": "dead",
+   "chat_result": "000 Connection timed out",
+   "source": "mlvoca.github.io (no key, no signup)",
+   "note": "не отвечает с наших хостов 2026-12-31",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "glhf-chat",
+   "endpoint": "https://glhf.chat/v1/models",
+   "kind": "openai_compatible_catalog_only",
+   "models": [],
+   "verification": "526 error code 526 (Cloudflare origin SSL)",
+   "status": "dead",
+   "chat_result": "526",
+   "source": "awesome-freellm-apis",
+   "note": "",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "openlapwing",
+   "endpoint": "https://openlapwing.org/v1/models",
+   "kind": "openai_compatible_catalog_only",
+   "models": [],
+   "verification": "200 HTML (не API)",
+   "status": "dead",
+   "chat_result": "200 text/html",
+   "source": "awesome-freellm-apis",
+   "note": "",
+   "date": "2026-12-31"
   }
  ],
  "findings_schema": {
@@ -5492,5 +5636,46 @@
   "source": "скрипт/источник",
   "note": "примечание"
  },
- "findings_generated_at": "2026-12-31"
+ "findings_generated_at": "2026-12-31",
+ "wave20_owui_neighborscan9": {
+  "script": "scripts/neighborscan9.py",
+  "file": "data/pscan_wave20.txt",
+  "scope": "49 /24 из secrets-wtf хостов x порты 3000/7860/5001 = 37 338 задач",
+  "found": [
+   {
+    "url": "http://167.88.39.140:3000",
+    "ver": "0.6.10",
+    "auth_required": true
+   },
+   {
+    "url": "http://203.64.104.19:3000",
+    "ver": "0.5.10",
+    "auth_required": true
+   },
+   {
+    "url": "http://31.97.142.73:3000",
+    "ver": "0.11.3",
+    "auth_required": true
+   },
+   {
+    "url": "http://91.203.132.244:3000",
+    "ver": "0.13.4",
+    "auth_required": true
+   }
+  ],
+  "note": "все 4 — уже известные OWUI с закрытой регистрацией (enable_signup=false); новых keyless-инстансов нет"
+ },
+ "new_catalogs_2026_12_31_b": {
+  "trefeon/freelane": "keyless-роутер с лейнами kilo/ovh/flm/apiaifree/pollinations (README, self-host)",
+  "mlvoca.com": "keyless TinyLlama/DeepSeek-R1 (TCP timeout)",
+  "awesome-free-llm-apis/data.json (mnfst)": "53 хоста-источника, новых keyless нет",
+  "open-free-llm-api/awesome-freellm-apis": "48 хостов; api.aionlabs.ai (6 моделей, 401), api.clod.io (81, 401)",
+  "runcrate.ai": "113 моделей /v1/models, чат 401 rc_live_",
+  "llm.chutes.ai": "42 TEE-модели, чат 401",
+  "keenable search": "нашёл dev.to/poixeai/freellmapi.co/BlockRun/GrexLabs — уже в README"
+ },
+ "keenable_public_search_dorks": [
+  "keyless free llm api endpoint no signup",
+  "github list of free llm api without api key"
+ ]
 }
