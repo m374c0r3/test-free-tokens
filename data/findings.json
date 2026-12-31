@@ -2912,6 +2912,15 @@
    "scripts/cf_playground_chat.mjs <model>",
    "scripts/cf_playground_models.mjs"
   ],
-  "note": "Работает из обычного Node/curl (TLS не режет!), но именно за WebSocket-протокол. Без ключа, без аккаунта; Playwright/Chromium не обязателен (OmniRoute думал иначе)."
+  "note": "Работает из обычного Node/curl (TLS не режет!), но именно за WebSocket-протокол. Без ключа, без аккаунта; Playwright/Chromium не обязателен (OmniRoute думал иначе).",
+  "blank_models_and_reasons": {
+   "@cf/cloudflare/clef / clef-2 / clef-flash / clef-omni / clairic / clairic-flash": "5006: 'required properties at / are model,state,questions' — это Generative-Mode модели, нужны поля state+questions, а не messages",
+   "@cf/meta/llama-3.2-11b-vision-instruct": "5016: требует сначала отправить промпт 'agree' (принятие Llama 3.2 Community License); попытка 'agree' в messages не сняла ошибку (возможно, нужен тот же чат/контекст) — не проверено дальше",
+   "@cf/utter-project/eurollm-9b-it / @cf/swiss-ai/apertus-v1.5-8b": "отвечают пустым текстом — вероятно пустой reasoning/text-delta или ошибка того же вида",
+   "@cf/meta/llama-guard-3-8b": "guard-модель, выдаёт классы безопасности, а не 'OK'",
+   "@cf/deepseek-ai/deepseek-v4.1-flash-1214 / @cf/zai-org/glm-5.3": "rate occasional '3021: rate limiting: inference request per min rate reached' — нужно > 1 rps на egress IP; повтор через 2-3 с проходит (glm-5.3 и deepseek-1214 проверить позднее)"
+  },
+  "verified_count": 14,
+  "reprod": "node scripts/cf_playground_chat.mjs '@cf/openai/gpt-120b'   # или любой из models_26"
  }
 }
