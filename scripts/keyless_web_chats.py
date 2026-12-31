@@ -127,12 +127,85 @@ def inflect_pi(prompt):
     return st, txt[:200]
 
 
+# ---------------------------------------------------------------- ToolBaz
+def toolbaz(prompt, model="gpt-5"):
+    """data.toolbaz.com: POST token.php (минтинг capcha-токена из base64-JSON)
+    -> POST writing.php (form: text, capcha, model, session_id). 22 модели,
+    в т.ч. gpt-5, claude-sonnet-4, gemini-2.5-pro, deepseek-r1, grok-4-fast, o3-mini.
+    """
+    import base64, random, string, time, uuid
+    rnd = lambda n: "".join(random.choices(string.ascii_letters + string.digits, k=n))
+    payload = {
+        "bR6wF": {"nV5kP": UA_CHROME, "lQ9jX": "en-US", "sD2zR": "431x958", "tY4hL": "UTC",
+                  "pL8mC": "Linux armv81", "cQ3vD": 2026, "hK7jN": time.gmtime().tm_hour},
+        "uT4bX": {"mM9wZ": [], "kP8jY": []},
+        "tuTcS": int(time.time()), "tDfxy": None, "RtyJt": str(uuid.uuid4()),
+    }
+    tok = "d8TW0v" + base64.b64encode(json.dumps(payload).encode()).decode()
+    sid = rnd(36)
+    body = urllib.parse.urlencode({"session_id": sid, "token": tok}).encode()
+    st, out = _post("https://data.toolbaz.com/token.php", body, {
+        "Content-Type": "application/x-www-form-urlencoded", "User-Agent": UA_CHROME,
+        "Referer": "https://toolbaz.com/"})
+    try:
+        cap = json.loads(out)["token"]
+    except Exception:
+        return st, out[:200]
+    body2 = urllib.parse.urlencode({"text": prompt, "capcha": cap, "model": model,
+                                    "session_id": sid}).encode()
+    st2, out2 = _post("https://data.toolbaz.com/writing.php", body2, {
+        "Content-Type": "application/x-www-form-urlencoded", "User-Agent": UA_CHROME,
+        "Referer": "https://toolbaz.com/"})
+    return st2, re.sub(r"\[model:.*?\]", "", out2).strip()[:200]
+
+
+# ---------------------------------------------------------------- IFM K2 Horizon (MBZUAI)
+def ifm_k2(prompt, model="IFM/K2-Horizon-375B-A23B"):
+    """chat.ifm.ai/api/guest/chat/completions — гостевая арена K2 Horizon 375B-A23B.
+    Ответ reasoning-модели: текст в choices[0].message.content (может быть null),
+    размышления — в .reasoning; нужен запас max_tokens (иначе finish_reason=length).
+    """
+    import uuid
+    body = json.dumps({"stream": False, "model": model, "chat_id": str(uuid.uuid4()),
+                       "messages": [{"role": "user", "content": prompt}], "params": {},
+                       "features": {"web_search": False}, "max_tokens": 400}).encode()
+    st, out = _post("https://chat.ifm.ai/api/guest/chat/completions", body, {
+        "Content-Type": "application/json", "Accept": "application/json",
+        "User-Agent": UA_CHROME, "Origin": "https://chat.ifm.ai",
+        "Referer": "https://chat.ifm.ai/guest"})
+    try:
+        d = json.loads(out)
+        msg = d["choices"][0]["message"]
+        txt = (msg.get("content") or "") + " | reasoning=" + str(msg.get("reasoning") or "")[:60]
+        return st, txt.strip()[:200]
+    except Exception:
+        return st, out[:200]
+
+
+# ---------------------------------------------------------------- Miklium (Vercel)
+def miklium(prompt):
+    """miklium.vercel.app/api/chatbot — {message, response_stacking, personality}."""
+    body = json.dumps({"message": prompt, "response_stacking": 4,
+                       "personality": "default"}).encode()
+    st, out = _post("https://miklium.vercel.app/api/chatbot", body, {
+        "Content-Type": "application/json", "User-Agent": UA_CHROME,
+        "Origin": "https://miklium.vercel.app", "Referer": "https://miklium.vercel.app/"})
+    try:
+        d = json.loads(out)
+        return st, str(d.get("response") or out)[:200]
+    except Exception:
+        return st, out[:200]
+
+
 PROVIDERS = [
     ("chatjimmy", chatjimmy, "https://chatjimmy.ai/api/chat"),
     ("phindai", phindai, "https://phindai.org/wp-json/phind/v1/chat"),
     ("yqcloud", yqcloud, "https://api.binjie.fun/api/generateStream"),
     ("deepai", deepai, "https://api.deepai.org/hacking_is_a_serious_crime"),
     ("inflect-pi", inflect_pi, "https://pi.ai/api/chat"),
+    ("toolbaz", toolbaz, "https://data.toolbaz.com/writing.php"),
+    ("ifm-k2", ifm_k2, "https://chat.ifm.ai/api/guest/chat/completions"),
+    ("miklium", miklium, "https://miklium.vercel.app/api/chatbot"),
 ]
 
 

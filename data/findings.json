@@ -3287,6 +3287,27 @@
     "flow": "POST https://pi.ai/api/chat/start (x-api-version: 3) -> sid + cookies; POST https://pi.ai/api/chat {text, conversation: sid, mode: BASE}",
     "result": "200 SSE -> data:{\"text\":\"OK\"} + {\"text\":\"-huefa\"} (nonce OK-huefa); cookies обязательны, без них 401",
     "note": "mode BASE/CONTEXT; анонимный лимит Pi ~3 сообщения"
+   },
+   "toolbaz": {
+    "flow": "POST data.toolbaz.com/token.php (form session_id + token=d8TW0v<base64-JSON>) -> capcha; POST data.toolbaz.com/writing.php (text, capcha, model, session_id)",
+    "result": "200 'OK-nzd3k' на gpt-5, claude-sonnet-4, gemini-2.5-pro, deepseek-r1, grok-4-fast, Llama-4-Maverick, o3-mini",
+    "models": "22 slug из llm4free (toolbaz-v5, toolbaz_v4, gemini-2.0/2.5/2.5-pro/3-flash/3.6-flash, deepseek-v3/v3.1/r1, gpt-5/5.2/4o-latest/gpt-oss-120b/o3-mini, claude-sonnet-4, grok-4-fast, Llama-4-Maverick, L3-70B-Euryale-v2.1, midnight-rose)",
+    "note": "токен минтится локально base64-JSON (UA, язык, разрешение, tz, год, час, uuid); в ответе хвост [model: ...]"
+   },
+   "ifm_k2": {
+    "flow": "POST chat.ifm.ai/api/guest/chat/completions, model IFM/K2-Horizon-375B-A23B, chat_id uuid, features.web_search=false, max_tokens 400",
+    "result": "200 'OK-nzd3k' (content) + reasoning",
+    "note": "алиасы k2think/MBZUAI-IFM/K2-Think-v2 -> IFM/K2-Horizon-375B-A23B; другие id 400 Model not found; reasoning-модель — content бывает null при finish_reason length"
+   },
+   "miklium": {
+    "flow": "POST miklium.vercel.app/api/chatbot {message, response_stacking, personality}",
+    "result": "200, ответ 'I'm not sure I follow' — промпт не держит, узкая персона"
+   },
+   "typli": {
+    "flow": "GET typli.ai/ai-chat -> cookie csrf-token (urlencoded) -> POST typli.ai/api/chat2 {modelId, id, messages:[{id,role,parts:[{type:text,text}]}], trigger:submit-message}",
+    "result": "200 SSE text-delta 'OK-KE' на google/gemini-3.1-flash-lite; затем 402 {'code':'OUT_OF_CREDITS','humanCheck':true} 'Quick check: confirm you are human to keep using Typli free'",
+    "models": "AVAILABLE_MODELS из llm4free: openai/gpt-4o-mini, gpt-5.4-pro, gemini-3.1-flash-lite, claude-*, grok-*, deepseek-v4-1-flash-pro, kimi-k3-pro, qwen-3.8-max-pro",
+    "note": "gemini-2.5-flash -> 'does not exist'"
    }
   },
   "broken": {
@@ -3298,7 +3319,10 @@
    "qwen": "нужен bx-ua+HAR; chat.qwen.ai/api -> 504 alibaba-ga",
    "arena_ai": "POST /nextjs-api/stream/create-evaluation -> 401 {message: User not found}: нужен cf_clearance/гослоу из браузера (сайт под Cloudflare-капчей)",
    "meta_ai": "www.meta.ai отдаёт 403 JS-challenge (executeChallenge) до GraphQL doc_id 7783822248314888; lsd/fb_dtsg не получить без браузера",
-   "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW"
+   "deepseek_chat": "POST chat.deepseek.com/api/v0/chat/create_pow_challenge -> {code:40002 Missing Token}: нужен bearer из аккаунта до PoW",
+   "akashgpt": "chat.akash.network/api/chat -> 403 {success:false,message:'Unauthorized: Invalid session'} (нужен браузерный session; llm4free ходит через CDP)",
+   "wisecat": "wise-cat-groq.vercel.app/api/chat -> 200 '3:\"An error occurred.\"'",
+   "gptme_ai4chat_chatbotchatapp": "не проверялись (нужен браузерный/неясный протокол)"
   }
  },
  "g4f_extra_gateways_2026_12_31": {
