@@ -3763,5 +3763,1734 @@
   },
   "port_check_nonce": "OK-owp (claude-opus-5-5) на 18 адресах",
   "extra": "на тех же хостах также открыты LiteLLM /v1 (4000/3000 в verify_all) и Ollama 11434 (в verify_all)"
- }
+ },
+ "findings": [
+  {
+   "id": "kilo-gateway",
+   "endpoint": "https://ai-gateway.kilo.ai/api/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "kilo-auto/free",
+    "particle-ai/particle-1:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "liquid/lfm-3-1.7b:free",
+    "~recursive/flint-latest:free",
+    "scaledown/toolcall:free",
+    "upstage/solar-mini-4-5-free",
+    "openrouter/free"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели kilo-auto/free",
+   "limit": "200 req/hour/IP",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "kilo-router",
+   "endpoint": "https://api.kilo.ai/api/gateway/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "kilo-auto/free",
+    "kilo-auto/small"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели kilo-auto/free",
+   "limit": "200 req/hour/IP",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "blockrun",
+   "endpoint": "https://blockrun.ai/api/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "nvidia/nemotron-3-super-120b",
+    "nvidia/nemotron-3-nano-30b-a3b-reasoning",
+    "nvidia/nemotron-3.5-lightning",
+    "nvidia/nemotron-3-ultra-550b",
+    "nvidia/nemotron-3.5-bolt",
+    "nvidia/nemotron-3.5-super-vl",
+    "nvidia/minimax-m3.1-flash",
+    "poolside/laguna-xs-2.1",
+    "stepfun/step-5-preview",
+    "thinkingmachines/inkling-2-small"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели nvidia/nemotron-3.5-bolt",
+   "limit": "10/min, 100/hr; 429 capacity → ретрай 20-30с",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "ovh",
+   "endpoint": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "gpt-oss-20b",
+    "Qwen3.8-27B",
+    "Olala-v1.0-mini-7A1B",
+    "Olala-v1.0-summarise"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели gpt-oss-20b",
+   "limit": "2 RPM/IP/модель",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "aihorde",
+   "endpoint": "https://oai.aihorde.net/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "Qwen/Qwen3.8-Flash-Next",
+    "koboldcpp/L3-8B-Stheno-v3.2",
+    "koboldcpp/Llama-3.2-3B"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели Qwen/Qwen3.8-Flash-Next",
+   "limit": "2 rps / 90 rpm; нужен любой Bearer",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "pollinations",
+   "endpoint": "https://text.pollinations.ai/openai",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "openai-fast",
+    "openai"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели openai-fast",
+   "limit": "1 req / 15 с (Classic)",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "freellmapi-freeai",
+   "endpoint": "https://api.free.ai/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "mistral",
+    "qwen3-coder",
+    "auto",
+    "deepseek-r1"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели mistral",
+   "limit": "~6 000 токенов/сутки на IP",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "flm",
+   "endpoint": "https://flm.stonech.at/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "auto"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели auto",
+   "limit": "60 rpm, 20 000 rpd, 10M токенов/сутки",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "apisfreellm",
+   "endpoint": "https://api.apisfreellm.com/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "free-ai"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели free-ai",
+   "limit": "10 000 rpd / 10M токенов/сутки",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "omni-hub",
+   "endpoint": "https://omni-hub-api.vercel.app/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "llama3.1-8B"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели llama3.1-8B",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "murakumo",
+   "endpoint": "https://api.murakumo.cloud/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "qwen4-35b-a3b"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели qwen4-35b-a3b",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "jarvisclaw",
+   "endpoint": "https://api.jarvisclaw.ai/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "auto/free"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели auto/free",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "zerovai",
+   "endpoint": "https://0vai.vercel.app/api/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "void-v1-flash"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели void-v1-flash",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "grexlabs",
+   "endpoint": "https://www.grexlabs.in/api/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "auto:free (30 free id)"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели auto:free",
+   "limit": "20 req/10 с, 60/min, 100 в UTC-сутки",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "keysapiai",
+   "endpoint": "https://api.keysapiaifree.com/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "free-ai"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели free-ai",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "apiaifree",
+   "endpoint": "https://api.apiaifree.com/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "free-ai"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели free-ai",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "apillmfree",
+   "endpoint": "https://api.apillmfree.com/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "free-ai"
+   ],
+   "verification": "nonce OK (Reply with exactly: OK)",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK на модели free-ai",
+   "limit": "—",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "phindai",
+   "endpoint": "POST https://phindai.org/wp-json/phind/v1/chat",
+   "kind": "keyless_web_chat",
+   "models": [
+    "deepseek-v3"
+   ],
+   "verification": "nonce OK-JP",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-JP",
+   "limit": "plan:free, 30/сутки, ни кук, ни nonce",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "deepai",
+   "endpoint": "POST https://api.deepai.org/hacking_is_a_serious_crime",
+   "kind": "keyless_web_chat",
+   "models": [
+    "deepai-chat"
+   ],
+   "verification": "nonce OK-JD",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-JD",
+   "limit": "минтинг api-key: tryit-<RAND>-<md5^3>",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "yqcloud",
+   "endpoint": "POST https://api.binjie.fun/api/generateStream",
+   "kind": "keyless_web_chat",
+   "models": [
+    "gpt-4o-mini"
+   ],
+   "verification": "nonce OK",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "—",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "inflect_pi",
+   "endpoint": "POST https://pi.ai/api/chat (после /api/chat/start)",
+   "kind": "keyless_web_chat",
+   "models": [
+    "inflection-pi"
+   ],
+   "verification": "nonce OK-huefa",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-huefa",
+   "limit": "нужны куки из /api/chat/start, x-api-version: 3",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "chatjimmy",
+   "endpoint": "POST https://chatjimmy.ai/api/chat",
+   "kind": "keyless_web_chat",
+   "models": [
+    "llama3.1-8B (Taalas)"
+   ],
+   "verification": "nonce OK",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "слабая промпт-верность",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "toolbaz",
+   "endpoint": "POST https://data.toolbaz.com/writing.php (capcha из token.php)",
+   "kind": "keyless_web_chat",
+   "models": [
+    "gpt-5",
+    "gpt-5.2",
+    "claude-sonnet-4",
+    "gemini-2.5-pro",
+    "deepseek-r1",
+    "grok-4-fast",
+    "o3-mini",
+    "Llama-4-Maverick"
+   ],
+   "verification": "nonce OK-nzd3k",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-nzd3k",
+   "limit": "22 модели, токен минтится локально (base64-JSON)",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "ifm_k2",
+   "endpoint": "POST https://chat.ifm.ai/api/guest/chat/completions",
+   "kind": "keyless_web_chat",
+   "models": [
+    "IFM/K2-Horizon-375B-A23B"
+   ],
+   "verification": "nonce OK-nzd3k",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-nzd3k",
+   "limit": "гостевой доступ, нужен max_tokens ≥ 300",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "notegpt",
+   "endpoint": "POST https://notegpt.io/api/v2/llm/completions?<prod-config>",
+   "kind": "keyless_web_chat",
+   "models": [
+    "gpt-4.1-mini",
+    "gpt-4o-mini"
+   ],
+   "verification": "nonce OK-4nanp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-4nanp",
+   "limit": "анонимный prod-config на каждый запрос",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "netwrck",
+   "endpoint": "POST https://netwrck.com/api/chatpred_or",
+   "kind": "keyless_web_chat",
+   "models": [
+    "inclusionai/ling-3.0-flash",
+    "thedrummer/skyfall-36b-v2",
+    "gryphe/mythomax-l2-13b"
+   ],
+   "verification": "nonce OK-4nanp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-4nanp",
+   "limit": "20 сообщений на IP, затем 429 free_limit_reached",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "gptme",
+   "endpoint": "POST https://gpt.me/api/chat",
+   "kind": "keyless_web_chat",
+   "models": [
+    "gpt-6-luna (→ deepseek-flash)"
+   ],
+   "verification": "nonce OK-kdaup",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK-kdaup",
+   "limit": "5 сообщений/сутки на IP (+5 unlock)",
+   "source": "scripts/keyless_web_chats.py",
+   "note": ""
+  },
+  {
+   "id": "hf-space-llama2",
+   "endpoint": "https://huggingface-projects-llama-2-13b-chat.hf.space/gradio_api/call/generate",
+   "kind": "keyless_gradio_api",
+   "models": [
+    "llama-2-13b-chat"
+   ],
+   "verification": "nonce OK",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 [\" OK! \"]",
+   "limit": "",
+   "source": "scripts/hf_space_chat.py",
+   "note": "ZeroGPU-квота на IP; протокол GET /gradio_api/info -> POST call -> SSE"
+  },
+  {
+   "id": "owui-157.245.193.55-80",
+   "endpoint": "http://157.245.193.55:80/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-157.245.193.55-3000",
+   "endpoint": "http://157.245.193.55:3000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-157.245.193.55-3001",
+   "endpoint": "http://157.245.193.55:3001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-157.245.193.55-4000",
+   "endpoint": "http://157.245.193.55:4000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-157.245.193.55-5001",
+   "endpoint": "http://157.245.193.55:5001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-157.245.193.55-7860",
+   "endpoint": "http://157.245.193.55:7860/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 61 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-80",
+   "endpoint": "http://207.148.73.210:80/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-3000",
+   "endpoint": "http://207.148.73.210:3000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-3001",
+   "endpoint": "http://207.148.73.210:3001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-4000",
+   "endpoint": "http://207.148.73.210:4000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-5001",
+   "endpoint": "http://207.148.73.210:5001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-207.148.73.210-7860",
+   "endpoint": "http://207.148.73.210:7860/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 58 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-80",
+   "endpoint": "http://45.32.114.54:80/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-3000",
+   "endpoint": "http://45.32.114.54:3000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-3001",
+   "endpoint": "http://45.32.114.54:3001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-4000",
+   "endpoint": "http://45.32.114.54:4000/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-5001",
+   "endpoint": "http://45.32.114.54:5001/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "owui-45.32.114.54-7860",
+   "endpoint": "http://45.32.114.54:7860/api/chat/completions",
+   "kind": "keyless_openwebui_native",
+   "models": [
+    "claude-opus-5-5",
+    "gemini-4-neon",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "deepseek-v4.1-flash",
+    "qwen4-max"
+   ],
+   "verification": "nonce OK-owui1 / OK-f15q / OK-owp",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "",
+   "source": "scripts/neighborscan8.py",
+   "note": "Open WebUI 0.8.11, auth:false, /api/models -> 63 моделей; OpenAI-роут /api/v1/* не работает (404)"
+  },
+  {
+   "id": "sri-pool-192.12.16",
+   "endpoint": "192.12.16.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2710 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.197",
+   "endpoint": "192.12.197.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2178 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.198",
+   "endpoint": "192.12.198.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2754 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.199",
+   "endpoint": "192.12.199.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2758 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.200",
+   "endpoint": "192.12.200.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2265 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.201",
+   "endpoint": "192.12.201.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "2740 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.202",
+   "endpoint": "192.12.202.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "1354 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.203",
+   "endpoint": "192.12.203.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "955 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.12.204",
+   "endpoint": "192.12.204.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "927 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "sri-pool-192.48.80",
+   "endpoint": "192.48.80.0/24 (порты 3001/4000/8000/8080 + 80/888/6333/7860/8888 HTTP, 443/8443 HTTPS)",
+   "kind": "keyless_litellm_pool",
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5",
+    "gemini-2.5-pro",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.2",
+    "gpt-5.2-pro",
+    "gpt-3.5-turbo",
+    "llama-3.1-8b",
+    "ollama/llama3",
+    "azure/gpt-4o-mini",
+    "azure/gpt-5.5",
+    "bedrock/claude-3-haiku",
+    "anthropic.claude-3-haiku-20240307-v1:0"
+   ],
+   "verification": "nonce OK-h0vn / OK-1a57 / OK-40p4 / OK-pool1 / OK-pool2",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK (16 моделей)",
+   "limit": "",
+   "source": "scripts/sri_pool.py",
+   "note": "1460 проверенных ip:port в этой /24; клиент scripts/sri_pool.py, SRI International (ARIN PRMNET); gpt-5.2(-pro) отвечают >50 с"
+  },
+  {
+   "id": "hopexai",
+   "endpoint": "https://hopexfreeai.vercel.app/v1/chat/completions",
+   "kind": "keyless_mint",
+   "models": [
+    "hopexai"
+   ],
+   "verification": "POST /api/keys -> api_key -> nonce OK",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "chat_result": "200 OK",
+   "limit": "ключ минтится без аккаунта",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "flopmesh",
+   "endpoint": "https://flopmesh.com/v1/chat/completions",
+   "kind": "keyless_mint",
+   "models": [
+    "qwen/qwen3-14b"
+   ],
+   "verification": "POST /v1/free/keys -> api_key",
+   "status": "flaky",
+   "date": "2026-12-31",
+   "chat_result": "429 network_enrollment_limit (3 ключа/24ч на сеть)",
+   "limit": "",
+   "source": "scripts/verify_all.py",
+   "note": ""
+  },
+  {
+   "id": "models-only-api.opper.ai/v1",
+   "endpoint": "https://api.opper.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1215 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.trustedrouter.com/v1",
+   "endpoint": "https://api.trustedrouter.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1114 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.infron.ai/v1",
+   "endpoint": "https://api.infron.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "638 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-aihubmix.com/v1",
+   "endpoint": "https://aihubmix.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "622 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.rout.my/v1",
+   "endpoint": "https://api.rout.my/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "189 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.euron.one/v1",
+   "endpoint": "https://api.euron.one/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "182 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.openany.si/v1",
+   "endpoint": "https://api.openany.si/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "172 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.smartoken.io/v1",
+   "endpoint": "https://api.smartoken.io/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "105 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.stdcmpt.com/v1",
+   "endpoint": "https://api.stdcmpt.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "83 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.openference.com/v1",
+   "endpoint": "https://api.openference.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "77 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.sybil.com",
+   "endpoint": "https://api.sybil.com/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "74 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.malibu.tech/v1",
+   "endpoint": "https://api.malibu.tech/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "62 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-router.bynara.id",
+   "endpoint": "https://router.bynara.id/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "55 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-ollama.com/v1",
+   "endpoint": "https://ollama.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "30 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.berget.ai/v1",
+   "endpoint": "https://api.berget.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "15 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.entrim.ai/v1",
+   "endpoint": "https://api.entrim.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "8 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.inceptionlabs.ai/v1",
+   "endpoint": "https://api.inceptionlabs.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "4 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.sambanova.ai/v1",
+   "endpoint": "https://api.sambanova.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "4 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.moondream.ai/v1",
+   "endpoint": "https://api.moondream.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.kitani.ai/v1",
+   "endpoint": "https://api.kitani.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "10 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.commentllm.com/v1",
+   "endpoint": "https://api.commentllm.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "10 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.abliteratedllm.dev/v1",
+   "endpoint": "https://api.abliteratedllm.dev/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "17 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.norefuse.org/v1",
+   "endpoint": "https://api.norefuse.org/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "22 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.neuralwatt.com/v1",
+   "endpoint": "https://api.neuralwatt.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "26 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-nexroute.run",
+   "endpoint": "https://nexroute.run/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "27 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.inferway.ai/v1",
+   "endpoint": "https://api.inferway.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "29 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.router9.com/v1",
+   "endpoint": "https://api.router9.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "13 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-api.bee.heossi.com/v1",
+   "endpoint": "https://api.bee.heossi.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "13 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-inference.freepi.ai/v1",
+   "endpoint": "https://inference.freepi.ai/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "1 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "models-only-llmtr.com/v1",
+   "endpoint": "https://llmtr.com/v1/chat/completions",
+   "kind": "openai_compatible_catalog_only",
+   "models": [
+    "439 моделей в /models"
+   ],
+   "verification": "GET /models -> 200, чат без ключа -> 401",
+   "status": "requires_key",
+   "date": "2026-12-31",
+   "chat_result": "401 (missing/invalid API key)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": "ключ бесплатный, регистрация без карты — минтинг"
+  },
+  {
+   "id": "lightning-ai",
+   "endpoint": "https://lightning.ai/api/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "410 moved",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "410 moved",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "api.llmtech.eu/v1",
+   "endpoint": "https://api.llmtech.eu/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "410 shut down 31 Oct 2026",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "410 shut down 31 Oct 2026",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "logfare",
+   "endpoint": "https://logfare.ai/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "405, модель logfare/shut-down",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "405, модель logfare/shut-down",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "vireonix",
+   "endpoint": "https://vireonix.ai/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "502 temporarily unavailable",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "502 temporarily unavailable",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "ch.at",
+   "endpoint": "https://ch.at/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "500 request_failed (Helicone 429)",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "500 request_failed (Helicone 429)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "144.76.1.155:8000",
+   "endpoint": "http://144.76.1.155:8000/v1/chat/completions",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "410 classic inference deprecated",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "410 classic inference deprecated",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "vlm-run",
+   "endpoint": "https://gateway.vlm.run/openai",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "403 Forbidden (наши IP)",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "403 Forbidden (наши IP)",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "upstage",
+   "endpoint": "https://api.upstage.ai/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "401 — анонимный доступ закрыт",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "401 — анонимный доступ закрыт",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  },
+  {
+   "id": "gen-pollinations",
+   "endpoint": "https://gen.pollinations.ai/v1",
+   "kind": "dead_or_auth",
+   "models": [],
+   "verification": "401 — нужен ключ enter.pollinations.ai",
+   "status": "dead",
+   "date": "2026-12-31",
+   "chat_result": "401 — нужен ключ enter.pollinations.ai",
+   "limit": "",
+   "source": "data/findings.json",
+   "note": ""
+  }
+ ],
+ "findings_schema": {
+  "id": "уникальный слаг",
+  "endpoint": "URL/роут",
+  "kind": "тип (keyless_openai_compatible, keyless_web_chat, keyless_openrouter_native, keyless_litellm_pool, keyless_mint, openai_compatible_catalog_only, dead_or_auth, keyless_gradio_api)",
+  "models": "список моделей",
+  "verification": "чем проверено (nonce)",
+  "status": "confirmed|flaky|requires_key|dead",
+  "date": "дата проверки",
+  "chat_result": "что вернул чат",
+  "limit": "лимит",
+  "source": "скрипт/источник",
+  "note": "примечание"
+ },
+ "findings_generated_at": "2026-12-31"
 }
