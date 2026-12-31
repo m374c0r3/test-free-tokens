@@ -397,6 +397,25 @@ OVH 429 (2 RPM на модель), FLOPMesh 429 (3 ключа/24 ч на сет�
 Остальные хосты в этих /24 — только уже известные эталонные (`.55`, `.210`, `.54`, `.101`, `.177`), т.е. пул локальный, не по подсети.
 Вывод `data/pscan_wave12.txt`.
 
+### 13-й проход: соседи по /24 для ВСЕХ остальных подсетей (`scripts/neighborscan2.py`)
+
+89 подсетей `/24` × 4 порта (`11434`, `1234`, `8080`, `8000`) = 90 072 задачи, 3-секундный таймаут.
+Найдено 8 хостов, 7 из них — живые чат-инстансы (проверено `POST /api/generate` с nonce):
+
+| Хост | Модели | Проверка |
+|---|---|---|
+| **`148.230.113.158:11434`** ★ | `ministral-3:3b`, `phi3:3.8b`, `nomic-embed-text:latest` | `ministral-3:3b` → **200 `OK-ule5`** |
+| **`148.230.126.77:11434`** ★ | `mistral:latest`, `llama3.1:8b`, `…trycloudflare.com/ns/bleed_584:latest` | `mistral:latest` → **200 `OK-cqvx`** |
+| **`168.231.76.73:11434`** ★ | `qwen2.5:3b`, `mistral:latest`, `mixtral:latest`, `…:9882/trigger/cfg:p` | `qwen2.5:3b` → **200 `OK-zivr`**; `mixtral` — `model requires more system memory (25.1 GiB) than is available (13.3 GiB)` |
+| **`148.230.113.42:11434`** | `probe5:latest` + 3 мусорных тега | `probe5:latest` → **200 `OK-jhtt`** |
+| **`148.230.113.195:11434`** | `llama3.1:8b`, `nomic-embed-text` | **200** (нестабильная промпт-верность: `OK-GT-0O` на `OK-gt0o`) |
+| `148.230.126.178:11434` | `deepseek-r1:7b` + мусорный тег | reasoning в поле `.thinking` (нужен `num_predict` ≥ 300), в `.response` — болтовня; `done_reason: length` при 24 |
+| `139.162.113.32:11434` | `llama3.1:8b`, `qwen2.5-coder:7b`, `deepseek-r1:14b` | отвечает шаблоном «I can help with that. Could you share a bit more detail…» на любой промпт — прокси-заглушка |
+| `144.76.1.155:8000` | `MiniMaxAI/MiniMax-M2.7`, `deepseek-ai/DeepSeek-V4-Flash-0731`, `zai-org/GLM-5.3-Flash` | чат → **410 `classic inference is deprecated; use devshard`** |
+
+Вывод `data/pscan_wave13.txt`. Полезный вывод: у большинства открытых Ollama-инстансов теги засорены
+мусорными записями вида `103.249.201.108:9882/trigger/cfg:p` (чужие pull-запросы), так что фильтровать надо по фактическому ответу, а не по `/api/tags`.
+
 ### OpenCode Zen: анонимный `Bearer public` найден в исходниках (`centopw/RRouter docs/FREE_MODE.md`)
 
 В `docs/FREE_MODE.md` проекта RRrouter прямо описан keyless-режим OpenCode: «anonymous keyless `Bearer public` send» к

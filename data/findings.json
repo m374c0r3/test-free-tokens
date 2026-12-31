@@ -3420,5 +3420,75 @@
   "llm7": "анонимно 10 req/min, только tier=turbo: gpt-oss:20b, minimax-m2.7, mistral-Nemo, codestral, nemotron-3-nano:30b",
   "kilo": "их список совпал: kilo-auto/free, kilo-auto/small, reflection/beam-free, openrouter/free + :free id",
   "their_md": "docs/免鉴权大模型服务清单.md (2026-10-25): Kilo 11/15, Pollinations только openai-fast, BlockRun 503, OVH 2 RPM, OpenCode anon 429; 已阵亡: Qwen Code free OAuth (2026-04-15), Gemini CLI free (2026-06-18), GitHub Models 关停, Cerebras→30天试用, Roo Code/Continue"
+ },
+ "shodan_wave13_2026_12_31": {
+  "script": "scripts/neighborscan2.py (89 подсетей /24 x порты 11434,1234,8080,8000 = 90072 задач)",
+  "file": "data/pscan_wave13.txt",
+  "verified_chat": {
+   "148.230.113.158:11434": {
+    "models": [
+     "ministral-3:3b",
+     "phi3:3.8b"
+    ],
+    "nonce": "OK-ule5"
+   },
+   "148.230.126.77:11434": {
+    "models": [
+     "mistral:latest",
+     "llama3.1:8b"
+    ],
+    "nonce": "OK-cqvx"
+   },
+   "168.231.76.73:11434": {
+    "models": [
+     "qwen2.5:3b",
+     "mistral:latest"
+    ],
+    "nonce": "OK-zivr",
+    "note": "mixtral:latest -> model requires more system memory (25.1 GiB) than available (13.3 GiB)"
+   },
+   "148.230.113.42:11434": {
+    "models": [
+     "probe5:latest"
+    ],
+    "nonce": "OK-jhtt"
+   },
+   "148.230.113.195:11434": {
+    "models": [
+     "llama3.1:8b"
+    ],
+    "note": "нестабильная промпт-верность"
+   },
+   "148.230.126.178:11434": {
+    "models": [
+     "deepseek-r1:7b"
+    ],
+    "note": "reasoning в .thinking, нужен num_predict>=300"
+   },
+   "139.162.113.32:11434": {
+    "models": [
+     "llama3.1:8b",
+     "qwen2.5-coder:7b",
+     "deepseek-r1:14b"
+    ],
+    "note": "шаблонная заглушка 'I can help with that...'"
+   },
+   "144.76.1.155:8000": {
+    "models": [
+     "MiniMaxAI/MiniMax-M2.7",
+     "deepseek-ai/DeepSeek-V4-Flash-0731",
+     "zai-org/GLM-5.3-Flash"
+    ],
+    "note": "410 classic inference is deprecated; use devshard"
+   }
+  }
+ },
+ "askme_ai_2026_12_31": {
+  "endpoint": "POST https://www.ask-me-ai.app/api/chat/stream (SSE JSON events)",
+  "token": "X-App-Token = HMAC-схема из llm4free (sign_token: bucket 300s, 8 суффиксов, scramble) — реализация воспроизведена и принимается",
+  "result": "200, но контент = 'You are running an outdated version of AskMe (X)' для любой версии и без заголовка; перебрано 2.0.0-9.9.9 и 14 форматов",
+  "health": "GET /api/health -> {status:healthy, agent:askme-agent, agentVersionPolicy:latest, agentVersion:58, model:gpt-5.6-luna}",
+  "version_json": "/version.json -> {app_name:askme, version:4.2.3}",
+  "blocker": "проверка версии на сервере (agentVersionPolicy=latest, agentVersion=58) — ни одна присланная версия не проходит"
  }
 }
