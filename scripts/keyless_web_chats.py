@@ -197,6 +197,52 @@ def miklium(prompt):
         return st, out[:200]
 
 
+# ---------------------------------------------------------------- NoteGPT
+def notegpt(prompt, model="gpt-4.1-mini"):
+    """notegpt.io: GET /api/v1/ai-tab/get-prod-config -> {t,nonce,sign,secret_key,app_id,uid},
+    затем POST /api/v2/llm/completions?<config> c тем же JSON. Живые модели:
+    только gpt-4.1-mini и gpt-4o-mini (остальные -> code 164001 wrong/missing params).
+    """
+    _, raw = _get("https://notegpt.io/api/v1/ai-tab/get-prod-config",
+                  {"Accept": "*/*", "User-Agent": UA_CHROME,
+                   "Origin": "https://notegpt.io",
+                   "Referer": "https://notegpt.io/ai-chat"})
+    try:
+        cfg = json.loads(raw)["data"]
+    except Exception:
+        return 0, raw[:200]
+    url = "https://notegpt.io/api/v2/llm/completions?" + urllib.parse.urlencode(cfg)
+    body = json.dumps({"text": f"[user]{prompt}[/user]", "end_flag": True,
+                       "streaming": True, "model": model}).encode()
+    st, out = _post(url, body, {"Content-Type": "application/json",
+                                "Accept": "*/*", "User-Agent": UA_CHROME,
+                                "Origin": "https://notegpt.io",
+                                "Referer": "https://notegpt.io/ai-chat"})
+    txt = "".join(json.loads(m)["message"]
+                  for m in re.findall(r'data: (\{"message".*?\})', out))
+    return st, (txt or out[:200])
+
+
+# ---------------------------------------------------------------- Netwrck
+def netwrck(prompt, model="inclusionai/ling-3.0-flash"):
+    """netwrck.com/api/chatpred_or (плоский текст в кавычках) и /api/chatpred
+    ({"success":true,"data":...}). 3 бесплатные модели, лимит 20 сообщений на IP
+    (далее 429 free_limit_reached).
+    """
+    body = json.dumps({"query": prompt, "context": "You are a helpful assistant.",
+                       "examples": [], "greeting": "Hello! I'm a helpful assistant. How can I help you today?",
+                       "model_name": model, "username": "User", "character": "",
+                       "web_tools": False}).encode()
+    st, out = _post("https://netwrck.com/api/chatpred_or", body, {
+        "Content-Type": "application/json", "Accept": "application/json",
+        "User-Agent": UA_CHROME, "Origin": "https://netwrck.com",
+        "Referer": "https://netwrck.com/"})
+    try:
+        return st, str(json.loads(out))[:200]
+    except Exception:
+        return st, out[:200]
+
+
 PROVIDERS = [
     ("chatjimmy", chatjimmy, "https://chatjimmy.ai/api/chat"),
     ("phindai", phindai, "https://phindai.org/wp-json/phind/v1/chat"),
@@ -206,6 +252,8 @@ PROVIDERS = [
     ("toolbaz", toolbaz, "https://data.toolbaz.com/writing.php"),
     ("ifm-k2", ifm_k2, "https://chat.ifm.ai/api/guest/chat/completions"),
     ("miklium", miklium, "https://miklium.vercel.app/api/chatbot"),
+    ("notegpt", notegpt, "https://notegpt.io/api/v2/llm/completions"),
+    ("netwrck", netwrck, "https://netwrck.com/api/chatpred_or"),
 ]
 
 

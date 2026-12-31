@@ -3308,6 +3308,18 @@
     "result": "200 SSE text-delta 'OK-KE' на google/gemini-3.1-flash-lite; затем 402 {'code':'OUT_OF_CREDITS','humanCheck':true} 'Quick check: confirm you are human to keep using Typli free'",
     "models": "AVAILABLE_MODELS из llm4free: openai/gpt-4o-mini, gpt-5.4-pro, gemini-3.1-flash-lite, claude-*, grok-*, deepseek-v4-1-flash-pro, kimi-k3-pro, qwen-3.8-max-pro",
     "note": "gemini-2.5-flash -> 'does not exist'"
+   },
+   "notegpt": {
+    "flow": "GET notegpt.io/api/v1/ai-tab/get-prod-config -> {t,nonce,sign,secret_key,app_id,uid}; POST notegpt.io/api/v2/llm/completions?<urlencoded cfg> {text:'[user]..[/user]', end_flag:true, streaming:true, model}",
+    "result": "200 SSE 'OK-4nanp'",
+    "models": "живые только gpt-4.1-mini, gpt-4o-mini; gemini-3.1-flash-lite / deepseek-v4-flash / TA/deepseek-ai/DeepSeek-V3|R1 -> code 164001 wrong|missing params",
+    "note": "анонимный config-токен на каждый запрос"
+   },
+   "netwrck": {
+    "flow": "POST netwrck.com/api/chatpred_or (и /api/chatpred) {query, context, examples:[], greeting, model_name, username:'User', character:'', web_tools:false}",
+    "result": "200 'OK-4nanp'; chatpred -> {'success':true,'data':'OK-4nanp'}",
+    "models": "FREE_MODELS: inclusionai/ling-3.0-flash, thedrummer/skyfall-36b-v2, gryphe/mythomax-l2-13b",
+    "limit": "20 сообщений на IP, затем 429 {'code':'free_limit_reached','free_message_limit':20,'need_signup':true}"
    }
   },
   "broken": {
