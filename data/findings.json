@@ -6245,6 +6245,26 @@
    "limit": "",
    "source": "you.com MCP search (bazaarlink.ai/free)",
    "note": "бесплатный ключ без карты"
+  },
+  {
+   "id": "olem-217-77-11-55",
+   "endpoint": "http://217.77.11.55:11434/v1/chat/completions",
+   "kind": "keyless_openai_compatible",
+   "models": [
+    "llama3.1:8b",
+    "llama3.2:3b",
+    "qwen2.5:7b",
+    "mistral:7b",
+    "deepseek-r1:8b",
+    "nomic-embed-text:latest"
+   ],
+   "verification": "chat 200, но nonce не соблюдён ('I am here.', prompt_tokens=8)",
+   "status": "flaky",
+   "date": "2026-12-31",
+   "chat_result": "200 'I am here.' (промпт перезаписан)",
+   "limit": "6 моделей, 4 порта (1234/7860/8000/11434)",
+   "source": "scripts/neighborscan11.py",
+   "note": "слабая промпт-верность — вероятно заглушка/прокси"
   }
  ],
  "findings_schema": {
@@ -6536,5 +6556,37 @@
    "157.245.193.221:11434"
   ],
   "note": "сплошной перепод про всех 94 /24 подтвердил насыщение: новых ключевых пулов нет; SRI-подсети дают по ~760 host:port на порт"
+ },
+ "wave23_rich_nets_2026_12_31": {
+  "script": "scripts/neighborscan11.py",
+  "file": "data/pscan_wave23.txt",
+  "scope": "5 /24 с 2+ keyless-хостами (157.245.193, 207.148.73, 45.32.114, 93.81.254, 217.77.11) x 20 портов",
+  "owui_hosts": [
+   "157.245.193.55",
+   "207.148.73.210",
+   "45.32.114.54"
+  ],
+  "owui_ports_per_host": [
+   "80",
+   "443",
+   "1234",
+   "3000",
+   "3001",
+   "4000",
+   "5001",
+   "6333",
+   "7860",
+   "8000",
+   "8080",
+   "11434"
+  ],
+  "owui_https_ok": "https://<host>:443/api/chat/completions -> 200 (самоподписанный серт)",
+  "keyless_models_hosts": {
+   "157.245.193.221:11434": "13 моделей, nonce OK",
+   "93.81.254.200:1234": "12, nonce OK",
+   "217.77.11.84:11434": "38, nonce OK",
+   "217.77.11.55:1234/7860/8000/11434": "6, nonce не держит (flaky)"
+  },
+  "note": "новых подсетей с пулами нет: только уже известные 4 хоста; 157.245.193.55/207.148.73.210/45.32.114.54 крутят Open WebUI на 12 портах, включая HTTPS 443"
  }
 }

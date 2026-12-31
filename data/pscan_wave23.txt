@@ -1,0 +1,44 @@
+nonce=OK-w234bv nets=['157.245.193', '207.148.73', '45.32.114', '93.81.254', '217.77.11'] ports=(80, 443, 1234, 3000, 3001, 4000, 5000, 5001, 6333, 7860, 8000, 8001, 8080, 8081, 8090, 8500, 8888, 11434, 20128, 50051) tasks=25400
+157.245.193.55:80 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:443 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:1234 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:3000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:3001 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:4000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:5001 OWUI {"status": true, "name": "Open WebUI", "version": "0.8.11", "auth": false} auth_free=True
+157.245.193.55:6333 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:7860 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:8000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:8080 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.55:11434 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+157.245.193.221:11434 models n=13 first='qwen2.5:7b-instruct' chat=200 nonce=YES
+207.148.73.210:80 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:443 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:1234 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:3000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:3001 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:4000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:5001 OWUI {"status": true, "name": "Open WebUI", "version": "0.8.11", "auth": false} auth_free=True
+207.148.73.210:6333 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:7860 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:8000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:8080 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+207.148.73.210:11434 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:80 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:443 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:1234 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:3000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:3001 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:4000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:5001 OWUI {"status": true, "name": "Open WebUI", "version": "0.8.11", "auth": false} auth_free=True
+45.32.114.54:6333 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:7860 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:8000 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:8080 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+45.32.114.54:11434 OWUI {"status":true,"name":"Open WebUI","version":"0.8.11","auth":false} auth_free=True
+93.81.254.200:1234 models n=12 first='meta/muse-glimmer-1.5' chat=200 nonce=YES
+217.77.11.55:1234 models n=6 first='llama3.1:8b' chat=200 nonce=no
+217.77.11.55:7860 models n=6 first='llama3.1:8b' chat=200 nonce=no
+217.77.11.55:8000 models n=6 first='llama3.1:8b' chat=200 nonce=no
+217.77.11.55:11434 models n=6 first='llama3.1:8b' chat=200 nonce=no
+217.77.11.84:11434 models n=38 first='i1726r2-217-77-11-84:latest' chat=200 nonce=YES
