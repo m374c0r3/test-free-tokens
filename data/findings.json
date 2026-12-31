@@ -3054,5 +3054,23 @@
   "keyless_sites_по_notes": "vireonix(outage 502), kilo, ovh, blockrun, ai-horde, apisfreellm, grexlabs, vlm-run-gateway(403 на нашем IP), flm, tensornet(1 req/сутки), droprouter(ключ обязателен: 401 'Use a DropRouter API key', 732 модели), readyserver(только из его VPS)",
   "scan": "141 base_url с card_required=No/Unspecified и free_type ongoing/Unspecified -> 58 отдали /models 200 (список в data/findings.json 2026-12-31)",
   "chat_no_key_401": "из них чат без ключа: electronhub(ek-), naga, xkiro, crowllm, kenari, vaaya, unorouter, orcarouter, mervex(423), routeway/silvrai(403 cf), inferdex, nous(402), llmtr, mixlayer, inferall, meganova, hanzo, llmgateway, vercel-ai-gateway(ai-gateway.vercel.sh), cheapllm, coarena, neuro.mancer.tech, freemodel.in — все 401/402 (нужен ключ; у всех в /models есть `:free` или zero-priced модели)"
+ },
+ "apiaifree_keyless_2026_12_31": {
+  "base": "https://api.apiaifree.com/v1",
+  "models": [
+   "free-ai"
+  ],
+  "key": "НЕ НУЖЕН (PHP/8.3.37, тот же владелец что keysapiaifree: x-related-apis freeserp/freenewsapi/semalt/rixot/apkapi)",
+  "verified": "3 запроса подряд 200 + уникальный промпт 'OK-1HVbEmo' -> точный ответ; usage 741 prompt / 8 completion / 749 total",
+  "limits_hdr": "x-ratelimit-limit-requests: 10000; сайт обещает 10 000 запросов/сутки на посетителя, без регистрации и карты",
+  "site": "https://apiaifree.com (заголовок 'Free AI API With No API Key | OpenAI-Compatible LLM')"
+ },
+ "freeinference_dev_catalog_2026_12_31": {
+  "what": "https://freeinference.dev — НЕ прокси, а верифицированный каталог $0-провайдеров",
+  "endpoints": "/v1/models (291 модель), /data/providers.json (53 провайдера, verified 2026-12-30), /llms.txt, /llms-full.txt",
+  "local_copy": "data/freeinference-dev-providers.json",
+  "chat": "POST /v1/chat/completions -> 405 'catalog_only_directory' (не исполняет)",
+  "scan_of_their_bases": "новые /models 200: synap402.com/v1 (synap-v1, чат 402 нужен sk-pool-), speka.me/v1 (nemotron-3-ultra-550b-a55b, чат 401 нужен sk-speka-live-), model.inferx.net/endpoints/v1 (401 no tenant context), api.scnet.cn/v1 404, cloud.amd.com/api/v1 NXDOMAIN, api.dots.ai/v1 NXDOMAIN, api.kimi.ai/coding/v1 401, api.kilo.ai/v1 404 html",
+  "keyless_in_their_list": "только Omni Hub AI (omni-hub-api.vercel.app/v1) — уже в наших keyless"
  }
 }

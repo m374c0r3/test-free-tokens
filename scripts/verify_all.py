@@ -55,6 +55,7 @@ ROUTES = [
       "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9",
       "Origin": "https://www.grexlabs.in", "Referer": "https://www.grexlabs.in/free-anonymous-api"}),
     ("keysapiai", "https://api.keysapiaifree.com/v1/chat/completions", "free-ai", {}),
+    ("apiaifree", "https://api.apiaifree.com/v1/chat/completions", "free-ai", {}),
 ]
 
 def flopmesh():

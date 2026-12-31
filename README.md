@@ -21,6 +21,7 @@
 | **Cloudflare AI Playground (WS)** | `wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>` | без ключа/аккаунта, без браузера; `cf_agent` RPC: `cf_agent_stream_resume_request` → `rpc getModels` → `rpc setConfig` → `cf_agent_use_chat_request` | 26 моделей; **14 подтверждены**: `@cf/openai/gpt-oss-120b`, `@cf/openai/gpt-oss-20b`, `@cf/thinkingmachines/inkling-2-small`, `@cf/zai-org/glm-4.7-flash`, `@cf/qwen/qwen3.8-27b`, `@cf/google/gemma-4-26b-a4b-it`, `@cf/meta/llama-3.3-70b-instruct-fp8-fast`, `@cf/qwen/qwen2.5-coder-32b-instruct`, `@cf/meta/llama-4-scout-17b-16e-instruct`, `@cf/ibm-granite/granite-4.0-h-micro`, `@cf/mistralai/mistral-small-3.1-24b-instruct`, `@cf/mistral/mistral-7b-instruct-v0.2-lora`, `@cf/aisingapore/gemma-sea-lion-v4-27b-it`, `@cf/daily-co/phonellm-mini-alpha-2` |
 | **GrexLabs** (`:free`) | `https://www.grexlabs.in/api/v1` | без ключа работают **только id с суффиксом `:free`** + `auto:free`; для остальных 304 моделей нужен `sk-gl-...` | **20 из 21 free-id → 200 `OK`**: `auto:free`, `deepseek/deepseek-v4:free`, `moonshotai/kimi-k4:free`, `zhipu/glm-5.3:free`, `deepseek/deepseek-r2:free`, `nvidia/nemotron-3-ultra-550b:free`, `nvidia/nemotron-3.5-{super-vl,lightning}:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `meta/llama-4-maverick:free`, `meta/llama-3-70b:free`, `meta/llama-3.2-3b:free`, `mistralai/mistral-small-2409:free`, `google/gemma-4-31b-it:free`, `google/gemma-3-4b:free`, `baidu/ernie-5.5-flash-preview:free`, `particle-ai/particle-1:free`, `inclusionai/ling-3.2-flash:free`, `recursive/flint-v1.0:free`. Лимит 20 req/10 с, 60/min, 100/сутки на IP (SSE и vision работают) |
 | **keysapiaifree** | `https://api.keysapiaifree.com/v1` | без ключа | `free-ai` — 4 запроса подряд → 200 `OK`; заголовки: 10 000 req / 10 000 000 токенов |
+| **apiaifree.com** | `https://api.apiaifree.com/v1` | без ключа | `free-ai` — 3 запроса подряд → 200, `OK-<nonce>`; 10 000 req/сутки на посетителя |
 | **0vai** | `https://0vai.vercel.app/api/v1` | вообще без ключа (12 запросов подряд — 12×200) | `void-v1-flash` — 120B hybrid MoE VLM, **1M ctx**, reasoning (`reasoning_content`) |
 | **HopeXAI** | `https://hopexfreeai.vercel.app/v1` | **`POST /api/keys` с `{}` → `hopex... hx_v1.…`** — ключ минтится анонимно; 120 req/min на ключ | `hopexai` (Chat + Responses, tools, vision, reasoning_effort, 1M ctx, до 128K output) |
 
@@ -73,6 +74,22 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 | `api.routeway.ai/v1`, `api.silvrai.net/v1` | `:free` есть | 403 (Cloudflare) |
 
 Все они — «ключ после бесплатной регистрации», т.е. в каталог §2, не в keyless.
+
+### apiaifree.com — ещё один keyless `free-ai` (новое 2026-12-31)
+
+`https://api.apiaifree.com/v1/chat/completions`, модель `free-ai`, **без ключа**. 3 запроса подряд → 200;
+уникальный промпт `Reply with exactly: OK-<nonce>` → точный ответ, `usage`: 741 prompt / 8 completion.
+Заголовки: `x-ratelimit-limit-requests: 10000`, сайт обещает 10 000 запросов/сутки на посетителя.
+Тот же владелец, что у `keysapiaifree.com` (одинаковый PHP/8.3.37 и `x-related-apis`: freeserp.ai, freenewsapi.ai, semalt, rixot, apkapi).
+
+### freeinference.dev — верифицированный каталог (не прокси) (новое 2026-12-31)
+
+- `/v1/models` → 291 «free» модель; `/data/providers.json` → **53 провайдера** (`verified: 2026-12-30`), копия `data/freeinference-dev-providers.json`.
+- `POST /v1/chat/completions` → 405 `catalog_only_directory` («не прокси, роутьте на base_url провайдера»).
+- Из их `base_url` новых keyless нет: `synap402.com/v1` (synap-v1) → 402 нужен `sk-pool-…`;
+  `speka.me/v1` (nemotron-3-ultra-550b-a55b) → 401 нужен `sk-speka-live-…`;
+  `model.inferx.net/endpoints/v1` → 401 no tenant context; `api.scnet.cn/v1` → 404; `cloud.amd.com` и `api.dots.ai` → NXDOMAIN; `api.kimi.ai/coding/v1` → 401.
+- Единственный keyless в их списке — Omni Hub AI (`omni-hub-api.vercel.app/v1`), уже у нас.
 
 ### keysapiaifree — `free-ai` без ключа (новое 2026-12-31)
 
