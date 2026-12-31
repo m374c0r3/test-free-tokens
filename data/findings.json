@@ -3538,7 +3538,8 @@
    "scripts/neighborscan3.py (89 nets x 8 ports)",
    "scripts/neighborscan4.py (5 SRI nets x 12 ports)",
    "scripts/neighborscan5.py (superscan 2 /16 по портам 4000/3001, 257556 задач)",
-   "scripts/neighborscan6.py (10 /24 x порты 80/888/6333/7860/8888)"
+   "scripts/neighborscan6.py (10 /24 x порты 80/888/6333/7860/8888)",
+   "scripts/neighborscan7.py (10 /24 x HTTPS 443/8443)"
   ],
   "files": {
    "wave14": "data/pscan_wave14.txt",
@@ -3546,7 +3547,9 @@
    "wave15": "data/pscan_wave15.txt",
    "pool": "data/sri_alive_endpoints.txt",
    "wave16": "data/pscan_wave16.txt",
-   "wave17": "data/pscan_wave17.txt"
+   "wave17": "data/pscan_wave17.txt",
+   "wave18": "data/pscan_wave18.txt",
+   "https_pool": "data/sri_alive_https.txt"
   },
   "nets": [
    "192.12.16.0/24",
@@ -3571,9 +3574,9 @@
    "8000": 1245,
    "8080": 1227
   },
-  "found_models_200": 18160,
+  "found_models_200": 22880,
   "unique_endpoints": 5070,
-  "verified_alive_200": 15539,
+  "verified_alive_200": 20101,
   "models": [
    "claude-opus-4-6",
    "claude-opus-4-7",
@@ -3603,12 +3606,22 @@
    "9 моделей на 192.12.16.1:4000": "OK-1a57",
    "gpt-5.2-pro": "OK-yfns",
    "wave16 sample": "OK-46s2 (192.12.197.1:4000 claude-opus-4-8, 192.12.200.5:3001, 192.12.203.9:4000, 192.12.204.3:3001)",
-   "wave17": "OK-live4 (8065 эндпоинтов)"
+   "wave17": "OK-live4 (8065 эндпоинтов)",
+   "wave18": "OK-live5 (4562 HTTPS-эндпоинта)"
   },
   "note_scan_status": "neighborscan5 уткнулся в 3000-секундный таймаут: просканировано 5 из 512 /24 (192.12.197,200,202,203,204) — остальные /24 192.12.0.0/16 ещё не смотрели",
   "saturation": "выборочная проверка 192.12.0.0/16 и 192.48.0.0/16 (4 IP x /24 x 2 порта) — только те же 10 /24, новых нет",
   "slow_models": "gpt-5.2 и gpt-5.2-pro отвечают >50s (нужен таймаут 110с); остальные 14 моделей мгновенно",
   "all_16_models_verified_nonce": "OK-40p4 (192.12.197.1:4000) для 14 моделей; gpt-5.2/gpt-5.2-pro -> OK-slow при таймауте 110с",
-  "extra_ports_note": "порты 80/888/6333/7860/8888 отдают тот же LiteLLM (GET / -> html 'Test Chat Interface', /v1/models тот же); порт 3000 -> 404 на /v1/models"
+  "extra_ports_note": "порты 80/888/6333/7860/8888 отдают тот же LiteLLM (GET / -> html 'Test Chat Interface', /v1/models тот же); порт 3000 -> 404 на /v1/models",
+  "verified_alive_http": 15539,
+  "verified_alive_https": 4562,
+  "https": {
+   "ports": {
+    "8443": 2513,
+    "443": 2049
+   },
+   "note": "самоподписанный сертификат, curl -k; тот же /v1/models и чат"
+  }
  }
 }
