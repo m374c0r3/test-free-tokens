@@ -16,6 +16,28 @@
 | **deRouter (anonymous)** | `https://api.derouter.app/v1` | 10 сообщений/сутки + 6 RPM на IP (общий пул на всех анонимов); макс. 1024 токена; `GET /v1/anonymous` показывает остаток | `default` → `coder3101/gemma-4-31B-it-heretic-TEE` (131K, **tools ✅**), fallback → `cognitivecomputations/dolphin-mistral-24b-venice-edition` |
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
+| **FLOPMesh broker** | `https://flopmesh.com/v1` | ключ минтится **без аккаунта**: `POST /v1/free/keys` с `{}` → `{"api_key":"flop_..."}`; **3 ключа / 24 ч на сеть** | `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct` (32K); `qwen3-32b-fp8` → 429 `BrokerOverloadedError`, `qwen3-4b` — таймаут |
+| **DuckDuckGo AI Chat** | `https://duckduckgo.com/duckchat/v1/chat` | без ключа; гейт — исполнить `X-Vqd-Hash-1` из `GET /v1/status` (base64 async-функция) и вернуть `btoa(JSON.stringify(payload))`; иначе `418 ERR_CHALLENGE` | `gpt-6-luna`, `gpt-5.4-mini`, `claude-haiku-5-5`, `mistral-small-2603`, `tinfoil/gemma4-31b` (остальные 5 id → `404 ERR_MODEL_RESTRICTED`) |
+
+## 1b. Воспроизведение: `python3 scripts/verify_all.py`
+
+Проверяет 19 адресов (18 keyless + FLOPMesh с минтингом ключа) запросом
+`Reply with exactly: OK` и печатает `код / время / ответ`. Прогон 2026-12-31:
+
+```
+kilo-gateway       200    1.3s  OK      pollinations       200    0.8s  OK
+kilo-router        200    1.0s  OK      freellmapi-freeai  200    1.6s  OK
+blockrun           200    1.2s  OK      flm                200    0.7s  OK
+ovh                429    1.4s  (2 RPM) apisfreellm        200    0.9s  OK
+aihorde            503   21.8s  (очередь) omni-hub         200    0.7s  OK
+murakumo           200    1.5s  OK      jarvisclaw         200    2.1s  OK
+vllm-host-151      200    0.2s  OK      llamacpp-141       200   15.4s  OK
+llamacpp-72        200    5.8s  OK      koboldcpp-108      200    0.7s  OK
+litellm-192        200    1.0s  OK      ollama-95          200    1.2s  OK
+flopmesh-mint      429  network_enrollment_limit (3 ключа / 24 ч на сеть)
+```
+
+**15–16 из 19 → 200.** Флейки: OVH (per-model bucket 2 RPM — пауза 30 s) и AI Horde (503 `no_eligible_worker` при пустой очереди).
 
 ### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
 
