@@ -75,6 +75,20 @@ curl -s https://www.grexlabs.in/api/v1/chat/completions \
 
 Все они — «ключ после бесплатной регистрации», т.е. в каталог §2, не в keyless.
 
+### stillworks `/api/llm/up` — пульс keyless-эндпоинтов (новое 2026-12-31)
+
+`https://stillworks.supercapybara.com/api/llm/up` — JSON: **50 keyless-эндпоинтов**, каждый проверяется живым вызовом **без `Authorization`** раз в час; сортировка по success rate.
+Поля: `base_url`, `chat_path`, `auth_mode`, `model`, `chat_capable`, `openai_compatible`, `last_ok`, `latency_ms`, `capabilities{json_object,json_schema,tools,vision}`.
+Копия: `data/stillworks-llm-up.json` (`generated_at` 2026-12-31T01:21:48Z).
+
+Уникальные базы там — все уже в нашем списке §1 (`api.free.ai`, `text.pollinations.ai/openai`, OVH, `api.kilo.ai/api/gateway`, `api.llm7.io/v1`).
+Нового подтверждено: **`kilo-auto/small` → 200 `OK`**; `reflection/beam-contributor` → 200 с пустым `content`; LLM7 через этот пульс дал 429 на все три id (`mistral-Nemo-Instruct-2407`, `gemma4:31b`, `gpt-oss:20b`).
+
+### aichat.fyi — keyless через SHA-256 PoW (новое 2026-12-31)
+
+`https://aichat.fyi/v1` (+ `/v1/messages`, `/openrouter/v1`, `/mcp`) — без ключа и без регистрации, но нужен заголовок proof-of-work (`proxy.mjs`).
+`/v1/models` → 200; чат с `auto` → **503 `model_unavailable`** (`available_models: []`) — воркеров нет.
+
 ### apiaifree.com — ещё один keyless `free-ai` (новое 2026-12-31)
 
 `https://api.apiaifree.com/v1/chat/completions`, модель `free-ai`, **без ключа**. 3 запроса подряд → 200;
@@ -536,6 +550,8 @@ curl -sS http://95.216.194.135:11434/v1/chat/completions \
 ## 5. Каталоги-источники
 
 - https://github.com/ons96/free-llm-index — `free_llm_providers.json` (86 провайдеров, signup_method, модели, rpm/rpd)
+- https://stillworks.supercapybara.com/api/llm/up — JSON-пульс 50 keyless-эндпоинтов (перепроверка каждый час)
+- https://freeinference.dev/data/providers.json — 53 провайдера (верифицировано 2026-12-30), копия в `data/`
 - https://grexlabs.in/free-anonymous-api — 20 keyless `:free` моделей (наш лучший по числу моделей анонимный каталог)
 - https://dev.to/kiyoru365/8-no-signup-no-key-free-llm-apis-tested-late-2026-live-http-200-benchmarks-rate-limits-and-3ipo — замеры 8 no-key API (лимиты на IP)
 - https://llms.free/apis — 9 verified-free API (ключ после регистрации); https://freellmapi.co/free-llm-api-no-signup
