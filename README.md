@@ -601,6 +601,26 @@ Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/open
 
 Сводка по 21 станции: `https://kiwigeorgemini.github.io/checkin-garden/data/sites.json`.
 
+## 2a. Keyless «веб-чаты» с прямым протоколом (без ключа, не OpenAI-совместимые)
+
+Протоколы вытащены из исходников `xtekky/gpt4free g4f/Provider/free/*` (а не перебором) и проверены
+живым запросом с уникальным nonce. Скрипт: `scripts/keyless_web_chats.py`.
+
+| Сервис | Запрос | Ответ (проверка) | Особенности |
+|---|---|---|---|
+| **PhindAI** ★ | `GET https://phindai.org/` → вынуть `"nonce":"…"` → `POST https://phindai.org/wp-json/phind/v1/chat` `{"message":"…"}` с `X-WP-Nonce` | **200 `{"response":"OK-4fkdu"}`** | `plan: free`, **30 запросов/сутки на IP**, `logged_in:false` — без аккаунта; отвечает на любой промпт точно |
+| **DeepAI** ★ | `POST https://api.deepai.org/hacking_is_a_serious_crime` (form-urlencoded, `chatHistory`, `hacker_is_stinky=very_stinky`) | **200 `OK-4fkdu`** | нужен **`api-key: tryit-<RAND>-<md5³>`** — минтится на клиенте из UA (`hackers_become_a_little_stinkier_every_time_they_hack`), аккаунт не нужен; чат + `image_generator`/`image_editor` tools; `api.deepai.org/api/text2img` (form) тоже |
+| **Yqcloud / binjie.fun** | `POST https://api.binjie.fun/api/generateStream` `{"prompt":"…","userId":"#/chat/1","network":true,"withoutContext":true,"stream":false}` | **200 `OK-4fkdu`** | чат-фронт `chat9.yqcloud.top`, отвечает текстом без ключа |
+| **ChatJimmy** (Taalas) | `POST https://chatjimmy.ai/api/chat` `{"messages":[…],"chatOptions":{"selectedModel":"llama3.1-8B","systemPrompt":"","topK":8},"attachment":null}` | **200**: «What is the capital of France?» → `Paris` | `GET /api/models` → `llama3.1-8B` (`owned_by: Taalas Inc.`, 1 сервер). В ответе хвост `<\|stats\|>{…}` (ttft, decode_tokens, decode_rate) — вырезать регэкспом. **Промпт-верность слабая**: на «Reply with exactly: X» отвечает отговоркой, на простых вопросах — нормально. Есть готовый прокси `peanutsplash/chatjimmy2api` (Vercel/Edge) для OpenAI-фасада |
+
+Не работают (проверено):
+- **Quillbot AI-chat** `POST quillbot.com/api/ai-chat/chat/conversation/<uuid>` → `429 LOGIN_REQUIRED "Sign in to continue"` (было keyless, теперь гейт).
+- **Teach-anything.com** `/api/generate` → 405 (сменили метод/URL).
+- **chat-gpt-oss.com** `/api/message` → отдаёт HTML-редирект (домен переехал), SSL-цепочка при этом битая.
+- **Microsoft Copilot** — WS `wss://copilot.microsoft.com/c/api/chat?api-version=2` поднимается без токена (`start` → `currentConversationId`, `remainingTurns: 1000`), но вместо ответа модели отдаёт «### Copilot moved to a new app…» (заглушка миграции приложения); 200/WS-подключение работает, полезного текста нет.
+- **Opera Aria** — 3-шаговый anonymous-signup (`client_credentials` → `/external/anonymous/signup` → `grant_type=auth_token`), но `client_secret` в текущей ревизии g4f не проходит (`401 invalid_client`); сам хост `composer.opera-api.com` жив.
+- **Qwen** (chat.qwen.ai) — по коду g4f нужны `bx-ua`/HAR-заголовки браузера + `POST /api/v2/chats/new`, `/api/v2/chat/completions?chat_id=…`, `chat_mode: guest`; у нас `chat.qwen.ai/api...` отдаёт 504 alibaba-ga.
+
 ## 2b. Публичные демо-эндпоинты: Hugging Face Spaces (`scripts/hf_space_chat.py`, `hf_space_chat2.py`)
 
 Подсказка Duck.ai «публичные демо-эндпоинты» проверена: у тысяч chat-демо на `*.hf.space`
