@@ -17,6 +17,17 @@
 | **Bilibili Index-Translate** | `https://index-translate.bilibili.com/v1` | публичный API без ключа; нужен браузерный `User-Agent`/`Origin`/`Referer` | `Index-Translate-35B-A3B` (перевод `你好世界` → `Hello, world!`), всего 11 моделей (Index-Nailong-9B/2B 262K, Index-Homura, Echo-S2TT/S2ST) |
 | **Pollinations (classic)** | `https://text.pollinations.ai/openai` | без ключа; `openai-fast` | `openai-fast` (отдаётся как `gpt-6-luna-classic`); tools из региона → 403 |
 
+### OpenCode Zen: гейт `edit`-слота + квота по egress-IP (новое 2026-12-31)
+
+Из [trefeon/pi-freeflow](https://github.com/trefeon/pi-freeflow) (28 бесплатных моделей: 9 Zen + 10 Kilo + 1 Cline + 8 OVH, ctx до 1M) — уточнения гейта:
+
+- **Слот `edit` обязателен** и должен быть в CLI-форме `{filePath, oldString, newString}`. С иной схемой (hashline/replace/patch) DeepSeek-модели отвечают `429 FreeUsageLimitError`, даже когда модель и остальные tools здоровы. В `scripts/zen_probe.py` набор TOOLS расширен до `bash` + `read` + `edit`.
+- Для Zen-линии нужен **Bun 1.1+** (нативный TLS): Node-fetch может ломаться; `PI_FREEFLOW_ZEN_TRANSPORT=node` — форс Node.
+- **Квота Zen считается по egress IP.** Свой пул релеев: [trefeon/warp-relay-pool](https://github.com/trefeon/warp-relay-pool) — 5 Cloudflare WARP-выходов на 512 МБ VPS (~1.8 MiB RAM на узел), автоповорот узла по 429, порт отвечает на `CONNECT` (нужно для Zen/Bun TLS). N IP = N квот.
+- Для **Kilo** нельзя посылать placeholder `Bearer kilo-free` → `401 INVALID_TOKEN`; Kilo и OVH уходят вообще без `Authorization`.
+- **Cline** — отдельный бесплатный канал: браузерный WorkOS device-flow логин (`/freeflow cline login`), модель `cline/nemotron-3.5-super-vl` (1M ctx, NVIDIA), промо-ротация по аккаунтам, дневной лимит на аккаунт с перекатом на следующий слот.
+- Наш IP сейчас: `429 FreeUsageLimitError` на `big-pickle` и `deepseek-v4.1-flash-free` с обоих base (`/zen/v1/chat/completions` и `/inference/v1/chat/completions`).
+
 ### 5-й проход Shodan (2026-12-31): koboldcpp
 
 Запрос `"koboldcpp"` → 7 новых IP; портскан нашёл 3 открытых `/v1`:

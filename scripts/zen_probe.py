@@ -23,6 +23,7 @@ def canonical_session(seed):
 TOOLS = [
  {"type":"function","function":{"name":"bash","description":"Run a shell command in the project workspace.","parameters":{"type":"object","properties":{"command":{"type":"string","description":"The command to run."},"description":{"type":"string","description":"What the command does."}},"required":["command"],"additionalProperties":False}}},
  {"type":"function","function":{"name":"read","description":"Read a file from the filesystem.","parameters":{"type":"object","properties":{"filePath":{"type":"string","description":"Absolute path of the file to read."},"offset":{"type":"integer","description":"Line number to start reading from."},"limit":{"type":"integer","description":"Maximum number of lines to read."}},"required":["filePath"],"additionalProperties":False}}},
+ {"type":"function","function":{"name":"edit","description":"Edit a file by replacing an exact string.","parameters":{"type":"object","properties":{"filePath":{"type":"string","description":"Absolute path of the file."},"oldString":{"type":"string","description":"Exact text to replace."},"newString":{"type":"string","description":"Replacement text."}},"required":["filePath","oldString","newString"],"additionalProperties":False}}},
 ]
 
 def call(model, prompt="Reply with exactly: OK", session=None, max_tokens=40):
