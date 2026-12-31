@@ -3191,5 +3191,26 @@
   "paper": "blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama (1139 открытых Ollama)",
   "ports_map": "Ollama 11434 | vLLM 8000 | llama.cpp 8000,8080 | LM Studio 1234 | GPT4All 4891 | LangChain 8000",
   "note": "порт 4891 (GPT4All) мы НЕ сканировали — добавить в следующую волну"
+ },
+ "shodan_pass10_2026_12_31": {
+  "script": "scripts/portscan4.py (порт GPT4All 4891 × 219 IP + 14 портов × 9 новых хостов)",
+  "raw": "data/pscan_wave10.txt",
+  "hits": 30,
+  "fully_open_stack": {
+   "157.245.193.55": "4000/3000/3001 LiteLLM, 11434 Ollama(21, есть :cloud), 1234 LM Studio, 8080 (gpt-4o/whisper/tts/sd), 8000 Qwen3-32B-FP8, 5001 koboldcpp — всё 200",
+   "207.148.73.210": "то же: 11434 (llama3.3:70b…), 1234, 8080, 8000 Qwen3-Coder-30B-A3B, 4000/3000/3001, 5001",
+   "45.32.114.54": "11434 (17), 1234, 8080, 8000 Qwen3-32B-FP8, 4000/3000/3001, 5001"
+  },
+  "nonce": "OK-2b414 — gpt-4o, Qwen3-32B-FP8, llama3:8b, llama3.3:70b, dolphin-mixtral:8x7b, gpt-6.2-astra → 200",
+  "opencode_zen_bearer_public": {
+   "source": "centopw/RRouter docs/FREE_MODE.md — анонимный Bearer public для 11 free-моделей",
+   "models_url": "https://opencode.ai/inference/v1/models (144, 11 free): big-pickle, deepseek-v4.1-flash-free, nemotron-3.5-lightning-free, nemotron-3.5-super-vl-free, mimo-v2.6-flash-free, iceman-free, jev-1.13-free, hy4-flash-free, muse-ember-1.1-free, flint-v1.1-free, crux-alpha-free",
+   "status": "с нашего IP 429 FreeUsageLimitError retry-after 3748"
+  },
+  "workers_dev_401": [
+   "dorai-cloud-api.hrhabib.workers.dev/v1",
+   "void-ai-proxy.jacoboliverrevellangel.workers.dev/v1"
+  ],
+  "port4891": "только 47.237.106.163 (401)"
  }
 }

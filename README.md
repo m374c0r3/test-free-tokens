@@ -315,6 +315,47 @@ FLOPMesh 429 (3 ключа/24 ч на сеть), HopeXAI 503 (троттлинг
 
 Итого по открытым портам: **~151 открытый `/v1` с рабочим чатом** (было 121).
 
+### 9-й проход Shodan (2026-12-31, ночь): `scripts/portscan3.py` — 30 новых портов × 219 IP
+
+Порты: `7000, 7001, 8003, 8004, 8010, 8020, 8100, 8500, 8777, 9002, 9997, 10100, 11000, 12000, 15000, 20000, 25000, 30000, 3001, 5150, 6000, 6001, 8070, 8095, 8110, 8188, 8887, 9999, 11435, 12345`.
+Вывод: **40 хитов, 11 с чатом 200** (`data/pscan_wave9.txt`). Новое:
+
+| Хост | Модели | Проверка |
+|---|---|---|
+| **`121.11.248.22:8500`** ★ новый keyless llama.cpp | `DeepSeek-V4-Flash-0731` (1 модель) | уникальный промпт → **200 `OK-ef152`** |
+| `217.77.11.55:8188` (и `:11434`, `:8000`) | 6 моделей Ollama: `llama3.1:8b`, `llama3.2:3b`, `qwen2.5:7b`, `mistral:7b`, `deepseek-r1:8b` | 200 (`I am here.`) |
+| `192.222.55.165:8095` | `mobile-intent-router-lfm25.gguf` | **200 `OK-ef152`** |
+| `157.245.193.55:3001` / `207.148.73.210:3001` / `45.32.114.54:3001` | LiteLLM 57–62 модели (`gpt-6.2-astra`, …) | 200 |
+| `192.12.16.116/198.19/199.68/201.208:3001`, `192.48.80.108:3001` | 16-модельные пулы | 200 `OK` |
+| `16.192.216.87:30000`, `56.228.34.255:3001` | 442 модели `cc/claude-opus-4-7`… | каталог 200, чат **404** `No active credentials for provider: claude` |
+| `47.237.106.163` | тот же прокси теперь на **35+ портах** (5001…30000, включая 4891) | 401 `Invalid proxy server token` |
+
+### 10-й проход: порт GPT4All `4891` (из Cisco-отчёта) + полный обход новых хостов (`scripts/portscan4.py`)
+
+Источник гипотезы — `blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama`
+(1139 открытых Ollama; карта портов: Ollama 11434 · vLLM 8000 · llama.cpp 8000/8080 · LM Studio 1234 · **GPT4All 4891** · LangChain 8000).
+Порт `4891` на наших IP дал только `47.237.106.163` (401). Зато полный обход 14 портов на 9 новых хостах дал **почти весь стек открытым**:
+
+`157.245.193.55` — `:4000` (60 моделей), `:3000` (61), `:3001` (59), `:11434` (21 Ollama, включая `:cloud`-теги `deepseek-v4-pro:cloud`, `glm-4-flash:cloud`),
+`:1234` (7 LM Studio), `:8080` (8: `gpt-4`, `gpt-4o`, `whisper-1`, `stablediffusion`, `tts-1`), `:8000` (`Qwen/Qwen3-32B-FP8`), `:5001` (koboldcpp) — **все 200**.
+`207.148.73.210` — `:11434` (21, `llama3.3:70b`, `dolphin-mixtral:8x7b`, …), `:1234` (5), `:8080` (9), `:8000` (`Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8`), `:4000/3000/3001`, `:5001`.
+`45.32.114.54` — `:11434` (17), `:1234` (5), `:8080` (9), `:8000` (`Qwen/Qwen3-32B-FP8`), `:4000/3000/3001`, `:5001`.
+Сводка (уникальный промпт `OK-2b414`): `157.245.193.55:8080 gpt-4o` → 200, `:8000 Qwen/Qwen3-32B-FP8` → 200,
+`:11434 llama3:8b` → 200, `207.148.73.210:11434 llama3.3:70b` → 200, `45.32.114.54:11434 dolphin-mixtral:8x7b` → 200, `157.245.193.55:3000 gpt-6.2-astra` → 200.
+
+### OpenCode Zen: анонимный `Bearer public` найден в исходниках (`centopw/RRouter docs/FREE_MODE.md`)
+
+В `docs/FREE_MODE.md` проекта RRrouter прямо описан keyless-режим OpenCode: «anonymous keyless `Bearer public` send» к
+`https://opencode.ai/inference/openai/v1/chat/completions` для 11 бесплатных моделей (правило: `cost.text.input.price == 0 && output == 0`).
+Живой каталог `https://opencode.ai/inference/v1/models` (200, 144 модели, 11 free): `big-pickle`, `deepseek-v4.1-flash-free`,
+`nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl-free`, `mimo-v2.6-flash-free`, `iceman-free`, `jev-1.13-free`, `hy4-flash-free`,
+`muse-ember-1.1-free`, `flint-v1.1-free`, `crux-alpha-free`.
+**С нашего IP чат по `Bearer public` → 429 `FreeUsageLimitError`, `retry-after: 3748`** (лимит на IP, сброс ~через час);
+`jev-1.13-free`/`systemone` говорят на другом диалекте (не chat-completions). Т.е. канал рабочий, но нужен не «занятый» IP.
+
+Ещё из того же GitHub-поиска (`workers.dev chat/completions keyless`): `dorai-cloud-api.hrhabib.workers.dev/v1` → 401 `missing bearer token`;
+`void-ai-proxy.jacoboliverrevellangel.workers.dev/v1/chat/completions` → 401 `unauthorized`; `keylessai.thryx.workers.dev` — NXDOMAIN.
+
 ### 8-й проход: готовые списки открытых Ollama/LM Studio (`vibheksoni/secrets-wtf`, 2026-12-31)
 
 `raw.githubusercontent.com/vibheksoni/secrets-wtf/main/data/hosts/{ollama,lmstudio}.json` — 94 + 87 = **181 endpoint**.
