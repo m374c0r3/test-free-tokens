@@ -49,6 +49,11 @@ ROUTES = [
     ("koboldcpp-108", "http://108.181.152.142:5001/v1/chat/completions", "koboldcpp/TheDrummer_Cydonia-24B-v4.3-Q4_K_M", {}),
     ("litellm-192", "http://192.12.16.116:8000/v1/chat/completions", "gpt-5.2-pro", {}),
     ("ollama-95", "http://95.216.194.135:11434/v1/chat/completions", "gpt-oss:20b", {}),
+    ("zerovai", "https://0vai.vercel.app/api/v1/chat/completions", "void-v1-flash", {}),
+    ("grexlabs", "https://www.grexlabs.in/api/v1/chat/completions", "deepseek/deepseek-v4:free",
+     {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+      "Accept": "application/json", "Referer": "https://www.grexlabs.in/free-anonymous-api"}),
+    ("keysapiai", "https://api.keysapiaifree.com/v1/chat/completions", "free-ai", {}),
 ]
 
 def flopmesh():
@@ -62,19 +67,38 @@ def flopmesh():
                 {"Authorization": "Bearer " + key})
     return c, ok_text(b)
 
+def hopexai():
+    import urllib.request
+    code, body = post("https://hopexfreeai.vercel.app/api/keys", {})
+    if code not in (200, 201):
+        return code, body[:120]
+    try:
+        key = json.loads(body)["api_key"]
+    except Exception:
+        return code, body[:120]
+    c, b = post("https://hopexfreeai.vercel.app/v1/chat/completions",
+                {"model": "hopexai",
+                 "messages": [{"role": "user", "content": "Reply with exactly: OK"}], "max_tokens": 120},
+                {"Authorization": "Bearer " + key}, timeout=90)
+    return c, ok_text(b)
+
 def main():
     rows = []
     for rid, url, model, hdrs in ROUTES:
         t0 = time.time()
+        mt = 300 if rid == "zerovai" else (60 if rid == "grexlabs" else 20)  # reasoning/флор: нужен бюджет
         code, body = post(url, {"model": model,
                                 "messages": [{"role": "user", "content": "Reply with exactly: OK"}],
-                                "max_tokens": 20}, hdrs, timeout=90)
+                                "max_tokens": mt}, hdrs, timeout=90)
         rows.append((rid, code, round(time.time() - t0, 1), ok_text(body)))
         print(f"{rid:<18} {code:<4} {rows[-1][2]:>5}s  {rows[-1][3]}", flush=True)
         time.sleep(1)
     c, t = flopmesh()
     rows.append(("flopmesh-mint", c, 0, t))
     print(f"{'flopmesh-mint':<18} {c:<4}        {t}")
+    c, t = hopexai()
+    rows.append(("hopexai-mint", c, 0, t))
+    print(f"{'hopexai-mint':<18} {c:<4}        {t}")
     good = sum(1 for r in rows if r[1] == 200)
     print(f"\nИТОГО: {good}/{len(rows)} отвечают 200")
 
