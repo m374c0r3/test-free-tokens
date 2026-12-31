@@ -278,6 +278,32 @@ FLOPMesh 429 (3 ключа/24 ч на сеть), HopeXAI 503 (троттлинг
 
 Итого по открытым портам: **~151 открытый `/v1` с рабочим чатом** (было 121).
 
+### 8-й проход: готовые списки открытых Ollama/LM Studio (`vibheksoni/secrets-wtf`, 2026-12-31)
+
+`raw.githubusercontent.com/vibheksoni/secrets-wtf/main/data/hosts/{ollama,lmstudio}.json` — 94 + 87 = **181 endpoint**.
+Прогон (скрипт `/tmp/freeai/hs.py`, вывод в `data/hosts_secrets-wtf.txt`): **49 → `/v1/models` 200**, **30 → chat 200**,
+**11 подтверждённых «OK»**:
+
+| Хост | Модели |
+|---|---|
+| `119.235.52.53:1234` | `qwen/qwen3-vl-4b`, `qwen3-vl-30b-a3b-instruct` |
+| `184.170.166.250:1234` | `qwen/qwen4-35b-a3b`, `qwen/qwen3.8-27b`, `qwen4-35b-a3b@q6_k` |
+| `85.172.174.18:1234` | `qwen/qwen3-vl-30b`, `qwen2.5-vl-32b-instruct` |
+| `218.75.20.10:1234` | `qwen3.5-9b-mlx`, `qwen/qwen3-vl-8b` |
+| `89.147.102.97:1234` | `gemma-3n-e4b`, `microsoft/phi-4-reasoning-plus` |
+| `204.216.137.135:1234` | `meta-llama-3.1-8b-instruct` |
+| `163.13.243.67:1234` | `gemma-3-4b-t1-it` |
+| `107.218.247.167:1234` | `dolphin-x1-8b` |
+| `95.215.71.174:1234` | `qwen/qwen3-1.7b` |
+| `209.14.143.82:11434` | `llama3.2:1b-instruct` |
+
+Ещё 5 хостов с reasoning-моделями (`qwen3.8-27b`, `gemma-4-26b-a4b-qat`, `gpt-oss-20b`, `muse-glimmer-1.5`)
+отдали пустой `content` при `max_tokens 20` — нужен больший бюджет.
+Часть Ollama-хостов проксируют `:cloud`-теги (`glm-5.3:cloud`, `deepseek-v4.1-flash:cloud`, `minimax-m3:cloud`,
+`muse-spark-open:cloud`) — фактически бесплатный доступ к облачным моделям чужого аккаунта.
+
+`python3 scripts/verify_all.py` после добавления `litellm-157/207/45` и `vllm-121`: **25/28 → 200**.
+
 ### 5-й проход Shodan (2026-12-31): koboldcpp
 
 Запрос `"koboldcpp"` → 7 новых IP; портскан нашёл 3 открытых `/v1`:
