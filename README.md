@@ -667,6 +667,24 @@ Base `https://opencode.ai/zen/v1` (альт. `https://opencode.ai/inference/open
 Плюс сам репозиторий ведёт `docs/免鉴权大模型服务清单.md` (список без-ключевых сервисов) и `docs/opencode-free-lane.md`
 (разбор бесплатного лейна OpenCode) — полезные источники для будущих проходов.
 
+### `saya-ch/keyless-llm` → `providers.json`: проверка их live-списка (2026-12-31)
+
+Их `providers.json` (10 источников, все keyless-кандидаты) дал две новые проверки:
+
+- **`ch.at/v1`** («принимает любое имя модели, `/models` не отдаёт список») — сейчас **`500 request_failed`**
+  на `POST /v1/chat/completions` с любой моделью (`gpt-4o-mini`, `gpt-4o`, `gpt-5.4-mini`, `claude-sonnet-5`,
+  `deepseek-v4`, `openai-fast`), в деталях — `Request failed with status 429 ... gpt-4o-mini/helicone/ptb`:
+  у них внутри Helicone-деплой, который лёг. `GET /v1/models` отвечает эхом «Q: v1/models / A:».
+- **`vireonix.ai/v1`** — `/api/limits` жив (100% input/output, сброс через час), но чат по-прежнему
+  `502 {"error":{"message":"Vireonix is temporarily unavailable…"}}`.
+- LLM7: их лимит уточнён — «анонимно 10 req/min, только `tier=turbo` (5 моделей: `gpt-oss:20b`,
+  `minimax-m2.7`, `mistral-Nemo`, `codestral`, `nemotron-3-nano:30b`)», `pro`-набор требует оплаченный токен.
+- Kilo: их список free-моделей совпал с нашим (15 id, из них `kilo-auto/free`, `kilo-auto/small`,
+  `reflection/beam-free`, `openrouter/free` — без суффикса `:free`).
+
+Их же `docs/免鉴权大模型服务清单.md` (замеры 2026-10-25) подтверждает наши выводы: Kilo 11/15,
+Pollinations — только `openai-fast`, BlockRun 503 по ёмкости, OVH 2 RPM, OpenCode匿名 429.
+
 ### Ключ нужен, но каталог публичный — новые из `g4f/Provider/extra` (2026-12-31)
 
 Из свежих ревизий `xtekky/gpt4free` (`g4f/Provider/extra/*.py`), у всех `needs_auth = True`,

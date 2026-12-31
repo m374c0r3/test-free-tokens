@@ -3367,5 +3367,13 @@
    "docs/免鉴权大模型服务清单.md",
    "docs/opencode-free-lane.md"
   ]
+ },
+ "saya_keyless_providers_check_2026_12_31": {
+  "providers_json": "saya-ch/keyless-llm providers.json — 10 keyless-кандидатов",
+  "chat_at": "https://ch.at/v1 — POST /chat/completions -> 500 request_failed (внутри Helicone 429 gpt-4o-mini/helicone/ptb); /models отвечает эхом 'Q: v1/models A:'",
+  "vireonix": "/api/limits 200 (100%/100%, resets_at +1ч), чат 502 temporarily unavailable",
+  "llm7": "анонимно 10 req/min, только tier=turbo: gpt-oss:20b, minimax-m2.7, mistral-Nemo, codestral, nemotron-3-nano:30b",
+  "kilo": "их список совпал: kilo-auto/free, kilo-auto/small, reflection/beam-free, openrouter/free + :free id",
+  "their_md": "docs/免鉴权大模型服务清单.md (2026-10-25): Kilo 11/15, Pollinations только openai-fast, BlockRun 503, OVH 2 RPM, OpenCode anon 429; 已阵亡: Qwen Code free OAuth (2026-04-15), Gemini CLI free (2026-06-18), GitHub Models 关停, Cerebras→30天试用, Roo Code/Continue"
  }
 }
