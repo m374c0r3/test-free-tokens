@@ -2852,5 +2852,66 @@
    "ai-gateway.vercel.sh/v1 (572)"
   ],
   "signup_requirement_counts": "registration: aethercomputee, kado, kiosapi, moark(phone), opentyphoon, hackrouter, aihubmix, bazaarlink; no: bf16, clod, inferbase, orcarouter, plugsky, runcrate, trueopen, vaaya, jina (но ключ всё равно нужен)"
+ },
+ "cloudflare_ai_playground_keyless_ws": {
+  "endpoint": "wss://playground.ai.cloudflare.com/agents/playground/<room>?_pk=<uuid>  (room = 'playground-'+25 случайных hex, pk = uuid)",
+  "protocol": [
+   "WsParty/PartySocket, RPC над cf_agent",
+   "1) {\"type\":\"cf_agent_stream_resume_request\",\"probeId\":\"p1\"}",
+   "2) {\"type\":\"rpc\",\"id\":\"getm\",\"method\":\"getModels\",\"args\":[]}  -> список моделей",
+   "3) {\"type\":\"rpc\",\"id\":\"cfg1\",\"method\":\"setConfig\",\"args\":[{\"model\":\"@cf/...\",\"temperature\":0,\"stream\":true}]}",
+   "4) {\"id\":\"<chatId>\",\"init\":{\"method\":\"POST\",\"body\":\"{\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"parts\\\":[{\\\"type\\\":\\\"text\\\",\\\"text\\\":\\\"Reply with exactly: OK\\\"}],\\\"id\\\":\\\"m1\\\"}],\\\"trigger\\\":\\\"submit-message\\\"}\"},\"type\":\"cf_agent_use_chat_request\"}",
+   "Ответ: кадры cf_agent_use_chat_response, body.type = start | start-step | reasoning-start/delta | text-delta | finish"
+  ],
+  "models_26": [
+   "@cf/thinkingmachines/inkling-2-small",
+   "@cf/openai/gpt-oss-120b",
+   "@cf/cloudflare/clairic-flash",
+   "@cf/meta/llama-guard-3-8b",
+   "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+   "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+   "@cf/zai-org/glm-5.3",
+   "@cf/utter-project/eurollm-9b-it",
+   "@cf/cloudflare/clef",
+   "@cf/zai-org/glm-4.7-flash",
+   "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "@cf/ibm-granite/granite-4.0-h-micro",
+   "@cf/cloudflare/clairic",
+   "@cf/cloudflare/clef-2",
+   "@cf/swiss-ai/apertus-v1.5-8b",
+   "@cf/cloudflare/clef-omni",
+   "@cf/qwen/qwen2.5-coder-32b-instruct",
+   "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+   "@cf/google/gemma-4-26b-a4b-it",
+   "@cf/mistralai/mistral-small-3.1-24b-instruct",
+   "@cf/meta/llama-3.2-11b-vision-instruct",
+   "@cf/daily-co/phonellm-mini-alpha-2",
+   "@cf/qwen/qwen3.8-27b",
+   "@cf/openai/gpt-oss-20b",
+   "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "@cf/cloudflare/clef-flash"
+  ],
+  "verified_200_ok": [
+   "@cf/openai/gpt-oss-120b",
+   "@cf/openai/gpt-oss-20b",
+   "@cf/thinkingmachines/inkling-2-small",
+   "@cf/zai-org/glm-4.7-flash",
+   "@cf/qwen/qwen3.8-27b",
+   "@cf/google/gemma-4-26b-a4b-it",
+   "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "@cf/qwen/qwen2.5-coder-32b-instruct",
+   "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "@cf/ibm-granite/granite-4.0-h-micro",
+   "@cf/mistralai/mistral-small-3.1-24b-instruct",
+   "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+   "@cf/daily-co/phonellm-mini-alpha-2",
+   "@cf/mistral/mistral-7b-instruct-v0.2-lora"
+  ],
+  "flow_control": "модели с ответом :cloudflare/clef*, deepseek-v4.1-flash-1214, glm-5.3, eurollm, apertus-v1.5-8b, llama-3.2-11b-vision, llama-guard-3-8b отдают путь с '(3021: rate limiting: inference request per min rate reached)' — нужен интервал > 1 rps между запросами к разным моделям.",
+  "scripts": [
+   "scripts/cf_playground_chat.mjs <model>",
+   "scripts/cf_playground_models.mjs"
+  ],
+  "note": "Работает из обычного Node/curl (TLS не режет!), но именно за WebSocket-протокол. Без ключа, без аккаунта; Playwright/Chromium не обязателен (OmniRoute думал иначе)."
  }
 }
